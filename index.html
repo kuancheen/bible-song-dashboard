@@ -33,6 +33,11 @@
       </thead>
       <tbody id="rows"></tbody>
     </table>
+  <h2 style="margin-top:32px;font-size:1.1rem">📱 YouTube Shorts</h2>
+  <table>
+    <thead><tr><th>Channel</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Active</th><th>Views</th></tr></thead>
+    <tbody id="shorts-rows"></tbody>
+  </table>
   </div>
   <script>
     fetch('data.json').then(r => r.json()).then(d => {
@@ -43,6 +48,8 @@
         ['Total Views', s.total_views],
         ['Phase 1 (Initial)', s.phase_1],
         ['Phase 2 (Swapped)', s.phase_2],
+        ['Shorts', (d.shorts_summary && d.shorts_summary.total_shorts) || 0],
+        ['Shorts Views', (d.shorts_summary && d.shorts_summary.total_views) || 0],
       ].map(([k,v]) => `<div class="card"><div class="label">${k}</div><div class="val">${v}</div></div>`).join('');
       document.getElementById('rows').innerHTML = d.videos.map(v => `
         <tr>
@@ -54,6 +61,20 @@
           <td>${v.views}</td>
         </tr>
       `).join('');
+      const shortsEl = document.getElementById('shorts-rows');
+      if (shortsEl && d.shorts) {
+        shortsEl.innerHTML = d.shorts.map(s => `
+          <tr>
+            <td>${s.channel}</td>
+            <td>${s.title}</td>
+            <td>${s.duration_s}s</td>
+            <td><a href="https://youtube.com/shorts/${s.video_id}" target="_blank">${s.video_id}</a></td>
+            <td><span class="pill">${s.ab_order}</span></td>
+            <td><span class="pill ok">Cover ${s.active_cover}</span></td>
+            <td>${s.views}</td>
+          </tr>
+        `).join('');
+      }
     });
   </script>
 </body>

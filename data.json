@@ -1,10 +1,14 @@
 {
-  "generated_at": "2026-12-16T09:02:34+00:00",
+  "generated_at": "2026-12-16T09:08:55+00:00",
   "summary": {
     "total_videos": 6,
     "total_views": 15,
     "phase_1": 6,
     "phase_2": 0
+  },
+  "shorts_summary": {
+    "total_shorts": 3,
+    "total_views": 4
   },
   "videos": [
     {
@@ -54,6 +58,35 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 2
+    }
+  ],
+  "shorts": [
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "01:001:01.01 Genesis 1:1-8 The Formation of Heaven and Earth",
+      "duration_s": 35.5,
+      "video_id": "VMjGWi85ck8",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "HWIR: 01:001:01.02 Genesis 1:1-8 The Formation of Heaven and Earth",
+      "duration_s": 33.3,
+      "video_id": "kwnqkrspftE",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 4
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "19:001:01.01 Psalms 1:1-6 Passage from Psalms 1:1-6",
+      "duration_s": 27.0,
+      "video_id": "y9BRco1z1os",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0
     }
   ]
 }
