@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T09:08:55+00:00",
+  "generated_at": "2026-12-16T21:00:01+00:00",
   "summary": {
     "total_videos": 6,
-    "total_views": 15,
+    "total_views": 16,
     "phase_1": 6,
     "phase_2": 0
   },
   "shorts_summary": {
     "total_shorts": 3,
-    "total_views": 4
+    "total_views": 14
   },
   "videos": [
     {
@@ -57,7 +57,7 @@
       "video_id": "k80jnGclPX4",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 2
+      "views": 3
     }
   ],
   "shorts": [
@@ -68,7 +68,7 @@
       "video_id": "VMjGWi85ck8",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 0
+      "views": 9
     },
     {
       "channel": "his_word_in_rhythm",
@@ -77,7 +77,7 @@
       "video_id": "kwnqkrspftE",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 4
+      "views": 5
     },
     {
       "channel": "his_word_in_rhythm",
