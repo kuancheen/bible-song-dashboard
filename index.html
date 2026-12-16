@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bible Song Factory — YouTube A/B & Analytics</title>
+  <style>
+    :root { --bg:#0b0f17; --card:#131a26; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --ok:#3fb950; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); padding:24px; }
+    .wrap { max-width:1100px; margin:0 auto; }
+    h1 { margin:0 0 6px; font-size:1.6rem; }
+    .sub { color:var(--muted); margin-bottom:20px; font-size:0.9rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:24px; }
+    .card { background:var(--card); border:1px solid #243044; border-radius:10px; padding:14px 16px; }
+    .label { color:var(--muted); font-size:0.8rem; text-transform:uppercase; letter-spacing:.04em; }
+    .val { font-size:1.5rem; font-weight:700; margin-top:4px; }
+    table { width:100%; border-collapse:collapse; background:var(--card); border-radius:10px; overflow:hidden; }
+    th, td { padding:10px 12px; text-align:left; border-bottom:1px solid #243044; font-size:0.88rem; }
+    th { color:var(--muted); font-weight:600; }
+    a { color:var(--accent); text-decoration:none; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:0.75rem; background:#1f2a3d; }
+    .pill.ok { color:var(--ok); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Bible Song Factory — YouTube A/B &amp; Analytics</h1>
+    <div class="sub" id="updated">Loading...</div>
+    <div class="grid" id="summary"></div>
+    <table>
+      <thead>
+        <tr><th>Channel</th><th>Title</th><th>Video</th><th>Order</th><th>Active</th><th>Views</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <script>
+    fetch('data.json').then(r => r.json()).then(d => {
+      document.getElementById('updated').textContent = 'Updated: ' + d.generated_at;
+      const s = d.summary;
+      document.getElementById('summary').innerHTML = [
+        ['Enriched Videos', s.total_videos],
+        ['Total Views', s.total_views],
+        ['Phase 1 (Initial)', s.phase_1],
+        ['Phase 2 (Swapped)', s.phase_2],
+      ].map(([k,v]) => `<div class="card"><div class="label">${k}</div><div class="val">${v}</div></div>`).join('');
+      document.getElementById('rows').innerHTML = d.videos.map(v => `
+        <tr>
+          <td>${v.channel}</td>
+          <td>${v.title}</td>
+          <td><a href="https://youtu.be/${v.video_id}" target="_blank">${v.video_id}</a></td>
+          <td><span class="pill">${v.ab_order}</span></td>
+          <td><span class="pill ok">Cover ${v.active_cover}</span></td>
+          <td>${v.views}</td>
+        </tr>
+      `).join('');
+    });
+  </script>
+</body>
+</html>
