@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T01:39:53+00:00",
+  "generated_at": "2026-12-16T09:02:34+00:00",
   "summary": {
-    "total_videos": 1,
-    "total_views": 0,
-    "phase_1": 1,
+    "total_videos": 6,
+    "total_views": 15,
+    "phase_1": 6,
     "phase_2": 0
   },
   "videos": [
@@ -13,7 +13,47 @@
       "video_id": "rPhC0uwnpwg",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 7
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "19:001:01.01 Psalms 1:1-6 Passage from Psalms 1:1-6",
+      "video_id": "PSUAGLCj3jg",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 1
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+      "video_id": "GQWBNJ6uZ6M",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 2
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "HWIR: 01:001:01.02 Genesis 1:1-8 The Formation of Heaven and Earth",
+      "video_id": "NZYA7znPbl8",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 1
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "HWIR: 19:001:01.02 Psalms 1:1-6 Passage from Psalms 1:1-6",
+      "video_id": "g9kBrrx6s3E",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 2
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+      "video_id": "k80jnGclPX4",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 2
     }
   ]
 }
