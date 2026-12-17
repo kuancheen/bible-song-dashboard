@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T21:00:01+00:00",
+  "generated_at": "2026-12-17T04:31:23+00:00",
   "summary": {
     "total_videos": 6,
-    "total_views": 16,
+    "total_views": 0,
     "phase_1": 6,
     "phase_2": 0
   },
   "shorts_summary": {
     "total_shorts": 3,
-    "total_views": 14
+    "total_views": 0
   },
   "videos": [
     {
@@ -17,7 +17,7 @@
       "video_id": "rPhC0uwnpwg",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 7
+      "views": 0
     },
     {
       "channel": "his_word_in_rhythm",
@@ -25,7 +25,7 @@
       "video_id": "PSUAGLCj3jg",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 1
+      "views": 0
     },
     {
       "channel": "his_word_in_rhythm",
@@ -33,7 +33,7 @@
       "video_id": "GQWBNJ6uZ6M",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 2
+      "views": 0
     },
     {
       "channel": "his_word_in_rhythm",
@@ -41,7 +41,7 @@
       "video_id": "NZYA7znPbl8",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 1
+      "views": 0
     },
     {
       "channel": "his_word_in_rhythm",
@@ -49,7 +49,7 @@
       "video_id": "g9kBrrx6s3E",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 2
+      "views": 0
     },
     {
       "channel": "his_word_in_rhythm",
@@ -57,7 +57,7 @@
       "video_id": "k80jnGclPX4",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 3
+      "views": 0
     }
   ],
   "shorts": [
@@ -68,7 +68,7 @@
       "video_id": "VMjGWi85ck8",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 9
+      "views": 0
     },
     {
       "channel": "his_word_in_rhythm",
@@ -77,7 +77,7 @@
       "video_id": "kwnqkrspftE",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 5
+      "views": 0
     },
     {
       "channel": "his_word_in_rhythm",
@@ -88,5 +88,306 @@
       "active_cover": "B",
       "views": 0
     }
-  ]
+  ],
+  "suno_staging": [],
+  "db_status": {
+    "long_form": [
+      {
+        "code": "HWIR",
+        "total": 5641,
+        "ready_for_suno": 5358,
+        "suno_submitted": 10,
+        "audio_ready": 0,
+        "rendered": 18,
+        "yt_uploaded": 4,
+        "yt_enriched": 6,
+        "failed": 0,
+        "cancelled": 245
+      },
+      {
+        "code": "HWIRK",
+        "total": 5641,
+        "ready_for_suno": 5358,
+        "suno_submitted": 0,
+        "audio_ready": 37,
+        "rendered": 1,
+        "yt_uploaded": 0,
+        "yt_enriched": 0,
+        "failed": 0,
+        "cancelled": 245
+      },
+      {
+        "code": "SFHW",
+        "total": 5642,
+        "ready_for_suno": 5359,
+        "suno_submitted": 0,
+        "audio_ready": 37,
+        "rendered": 0,
+        "yt_uploaded": 0,
+        "yt_enriched": 0,
+        "failed": 0,
+        "cancelled": 246
+      },
+      {
+        "code": "SFHWK",
+        "total": 5642,
+        "ready_for_suno": 5359,
+        "suno_submitted": 37,
+        "audio_ready": 0,
+        "rendered": 0,
+        "yt_uploaded": 0,
+        "yt_enriched": 0,
+        "failed": 0,
+        "cancelled": 246
+      }
+    ],
+    "shorts": [
+      {
+        "code": "HWIR",
+        "total": 3,
+        "audio_cut": 0,
+        "rendered": 0,
+        "yt_uploaded": 0,
+        "yt_enriched": 3,
+        "failed": 0
+      },
+      {
+        "code": "HWIRK",
+        "total": 0,
+        "audio_cut": 0,
+        "rendered": 0,
+        "yt_uploaded": 0,
+        "yt_enriched": 0,
+        "failed": 0
+      },
+      {
+        "code": "SFHW",
+        "total": 0,
+        "audio_cut": 0,
+        "rendered": 0,
+        "yt_uploaded": 0,
+        "yt_enriched": 0,
+        "failed": 0
+      },
+      {
+        "code": "SFHWK",
+        "total": 0,
+        "audio_cut": 0,
+        "rendered": 0,
+        "yt_uploaded": 0,
+        "yt_enriched": 0,
+        "failed": 0
+      }
+    ]
+  },
+  "pipeline_peek": {
+    "long_form": {
+      "ready_for_suno": [
+        {
+          "code": "SFHW",
+          "id": 22554,
+          "title": "SFHW: 40:001:03.02 Matthew 1:18-25 God With Us Still",
+          "suno_clip_id": null,
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 22555,
+          "title": "SFHWK: 40:001:03.02 Matthew 1:18-25 God With Us Today",
+          "suno_clip_id": null,
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 10305,
+          "title": "19:004:01.01 Psalms 4:1-8 The Formation of Heaven and Earth",
+          "suno_clip_id": null,
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIRK",
+          "id": 10306,
+          "title": "19:004:01.01 Psalms 4:1-8 God Makes the World",
+          "suno_clip_id": null,
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHW",
+          "id": 10307,
+          "title": "19:004:01.01 Psalms 4:1-8 Songs in the Night",
+          "suno_clip_id": null,
+          "youtube_video_id": null
+        }
+      ],
+      "suno_submitted": [
+        {
+          "code": "SFHWK",
+          "id": 24,
+          "title": "01:001:01.01 Genesis 1:1-8 God Made Day and Night",
+          "suno_clip_id": "a1aa0dd6-51b7-4426-a0af-9206dd0ccd82",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 22511,
+          "title": "01:001:01.02 Genesis 1:1-8 God Made Day and Night",
+          "suno_clip_id": "cd03685f-0e50-4ed1-aa12-5327810a8feb",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 10292,
+          "title": "19:001:01.01 Psalms 1:1-6 The Happy Tree Song",
+          "suno_clip_id": "d1752da3-0320-412a-b3c6-ce0313b8e593",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 22519,
+          "title": "19:001:01.02 Psalms 1:1-6 The Happy Tree Song",
+          "suno_clip_id": "a0d43fda-5d23-4d4c-8c16-0ce80170daf2",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 12428,
+          "title": "23:001:01.01 Isaiah 1:1-5 Listening to God's Big Love",
+          "suno_clip_id": "e281c300-5a54-4c6e-a8af-e5ce67fe797d",
+          "youtube_video_id": null
+        }
+      ],
+      "rendered": [
+        {
+          "code": "HWIRK",
+          "id": 22,
+          "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
+          "suno_clip_id": "20c2bd8b-3fb8-43bf-8a3c-b9a19d2f3203",
+          "youtube_video_id": "8Pk8YIK2CCY"
+        },
+        {
+          "code": "HWIR",
+          "id": 10293,
+          "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
+          "suno_clip_id": "18c917a7-e25a-4e43-a2ee-8618569497af",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 22528,
+          "title": "HWIR: 19:002:01.02 Psalms 2:1-9 The Righteous Judgment of God",
+          "suno_clip_id": "8beb0ffd-75fc-4e91-a1cd-f13dd851ecef",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 12429,
+          "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
+          "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 22532,
+          "title": "HWIR: 23:001:02.02 Isaiah 1:6-10 The Righteous Judgment of God",
+          "suno_clip_id": "8ce2d3a6-d01e-44e6-9795-86159941d4b4",
+          "youtube_video_id": null
+        }
+      ],
+      "yt_uploaded": [
+        {
+          "code": "HWIR",
+          "id": 22512,
+          "title": "HWIR: 01:001:02.02 Genesis 1:9-14 The Formation of Heaven and Earth",
+          "suno_clip_id": "5de20f36-6f1e-41ae-bd9c-d2c979074209",
+          "youtube_video_id": "Y-rtmKNOthA"
+        },
+        {
+          "code": "HWIR",
+          "id": 25,
+          "title": "01:001:02.01 Genesis 1:9-14 The Formation of Heaven and Earth",
+          "suno_clip_id": "5e6d2b9e-0b90-474c-834b-93c811f4e00a",
+          "youtube_video_id": "eJTQK19TXhI"
+        },
+        {
+          "code": "HWIR",
+          "id": 22524,
+          "title": "HWIR: 40:001:01.02 Matthew 1:1-8 Passage from Matthew 1:1-8",
+          "suno_clip_id": "b7118549-ec34-4936-beca-5bac685bdfc8",
+          "youtube_video_id": "9qr_tn3SAYA"
+        },
+        {
+          "code": "HWIR",
+          "id": 17177,
+          "title": "40:001:01.01 Matthew 1:1-8 Passage from Matthew 1:1-8",
+          "suno_clip_id": "7325b566-5ce5-459b-9e72-02d89fe4f27b",
+          "youtube_video_id": "U5CNSQ5WcrI"
+        }
+      ],
+      "yt_enriched": [
+        {
+          "code": "HWIR",
+          "id": 22520,
+          "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+          "suno_clip_id": "a469ea97-a313-4de8-84c6-d9d941494020",
+          "youtube_video_id": "k80jnGclPX4"
+        },
+        {
+          "code": "HWIR",
+          "id": 12425,
+          "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+          "suno_clip_id": "1a2ebf30-5f58-414a-a570-775d3e6d4090",
+          "youtube_video_id": "GQWBNJ6uZ6M"
+        },
+        {
+          "code": "HWIR",
+          "id": 22516,
+          "title": "HWIR: 19:001:01.02 Psalms 1:1-6 Passage from Psalms 1:1-6",
+          "suno_clip_id": "f7ad71be-3088-4c6e-9138-a73367318f80",
+          "youtube_video_id": "g9kBrrx6s3E"
+        },
+        {
+          "code": "HWIR",
+          "id": 10289,
+          "title": "19:001:01.01 Psalms 1:1-6 Passage from Psalms 1:1-6",
+          "suno_clip_id": "57782fc4-ca51-463e-b263-a74c8d5b7c5b",
+          "youtube_video_id": "PSUAGLCj3jg"
+        },
+        {
+          "code": "HWIR",
+          "id": 22508,
+          "title": "HWIR: 01:001:01.02 Genesis 1:1-8 The Formation of Heaven and Earth",
+          "suno_clip_id": "52611ebd-5c2a-4473-b9e5-661067829058",
+          "youtube_video_id": "NZYA7znPbl8"
+        }
+      ]
+    },
+    "shorts": {
+      "audio_cut": [],
+      "rendered": [],
+      "yt_uploaded": [],
+      "yt_enriched": [
+        {
+          "code": "HWIR",
+          "id": 3,
+          "title": "19:001:01.01 Psalms 1:1-6 Passage from Psalms 1:1-6",
+          "suno_clip_id": "57782fc4-ca51-463e-b263-a74c8d5b7c5b",
+          "youtube_video_id": "y9BRco1z1os"
+        },
+        {
+          "code": "HWIR",
+          "id": 2,
+          "title": "HWIR: 01:001:01.02 Genesis 1:1-8 The Formation of Heaven and Earth",
+          "suno_clip_id": "52611ebd-5c2a-4473-b9e5-661067829058",
+          "youtube_video_id": "kwnqkrspftE"
+        },
+        {
+          "code": "HWIR",
+          "id": 1,
+          "title": "01:001:01.01 Genesis 1:1-8 The Formation of Heaven and Earth",
+          "suno_clip_id": "fe9535d2-d4e4-4f61-bf83-5bbb6809aa6a",
+          "youtube_video_id": "VMjGWi85ck8"
+        }
+      ]
+    }
+  }
 }
