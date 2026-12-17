@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T04:31:23+00:00",
+  "generated_at": "2026-12-17T21:00:09+00:00",
   "summary": {
-    "total_videos": 6,
-    "total_views": 0,
-    "phase_1": 6,
+    "total_videos": 7,
+    "total_views": 19,
+    "phase_1": 7,
     "phase_2": 0
   },
   "shorts_summary": {
     "total_shorts": 3,
-    "total_views": 0
+    "total_views": 16
   },
   "videos": [
     {
@@ -17,6 +17,14 @@
       "video_id": "rPhC0uwnpwg",
       "ab_order": "AB",
       "active_cover": "A",
+      "views": 9
+    },
+    {
+      "channel": "his_word_in_rhythm_kids",
+      "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
+      "video_id": "obGsimynAl0",
+      "ab_order": "BA",
+      "active_cover": "B",
       "views": 0
     },
     {
@@ -25,7 +33,7 @@
       "video_id": "PSUAGLCj3jg",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 1
     },
     {
       "channel": "his_word_in_rhythm",
@@ -33,7 +41,7 @@
       "video_id": "GQWBNJ6uZ6M",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm",
@@ -41,7 +49,7 @@
       "video_id": "NZYA7znPbl8",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm",
@@ -49,7 +57,7 @@
       "video_id": "g9kBrrx6s3E",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm",
@@ -57,7 +65,7 @@
       "video_id": "k80jnGclPX4",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 3
     }
   ],
   "shorts": [
@@ -68,7 +76,7 @@
       "video_id": "VMjGWi85ck8",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 0
+      "views": 11
     },
     {
       "channel": "his_word_in_rhythm",
@@ -77,7 +85,7 @@
       "video_id": "kwnqkrspftE",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 5
     },
     {
       "channel": "his_word_in_rhythm",
@@ -95,11 +103,11 @@
       {
         "code": "HWIR",
         "total": 5641,
-        "ready_for_suno": 5358,
-        "suno_submitted": 10,
+        "ready_for_suno": 5356,
+        "suno_submitted": 12,
         "audio_ready": 0,
-        "rendered": 18,
-        "yt_uploaded": 4,
+        "rendered": 16,
+        "yt_uploaded": 6,
         "yt_enriched": 6,
         "failed": 0,
         "cancelled": 245
@@ -107,12 +115,12 @@
       {
         "code": "HWIRK",
         "total": 5641,
-        "ready_for_suno": 5358,
-        "suno_submitted": 0,
-        "audio_ready": 37,
-        "rendered": 1,
-        "yt_uploaded": 0,
-        "yt_enriched": 0,
+        "ready_for_suno": 5356,
+        "suno_submitted": 2,
+        "audio_ready": 34,
+        "rendered": 2,
+        "yt_uploaded": 1,
+        "yt_enriched": 1,
         "failed": 0,
         "cancelled": 245
       },
@@ -120,8 +128,8 @@
         "code": "SFHW",
         "total": 5642,
         "ready_for_suno": 5359,
-        "suno_submitted": 0,
-        "audio_ready": 37,
+        "suno_submitted": 2,
+        "audio_ready": 35,
         "rendered": 0,
         "yt_uploaded": 0,
         "yt_enriched": 0,
@@ -132,9 +140,9 @@
         "code": "SFHWK",
         "total": 5642,
         "ready_for_suno": 5359,
-        "suno_submitted": 37,
-        "audio_ready": 0,
-        "rendered": 0,
+        "suno_submitted": 0,
+        "audio_ready": 36,
+        "rendered": 1,
         "yt_uploaded": 0,
         "yt_enriched": 0,
         "failed": 0,
@@ -198,84 +206,70 @@
           "youtube_video_id": null
         },
         {
-          "code": "HWIR",
-          "id": 10305,
-          "title": "19:004:01.01 Psalms 4:1-8 The Formation of Heaven and Earth",
+          "code": "SFHW",
+          "id": 10307,
+          "title": "19:004:01.01 Psalms 4:1-8 Songs in the Night",
           "suno_clip_id": null,
           "youtube_video_id": null
         },
         {
-          "code": "HWIRK",
-          "id": 10306,
-          "title": "19:004:01.01 Psalms 4:1-8 God Makes the World",
+          "code": "SFHWK",
+          "id": 10308,
+          "title": "19:004:01.01 Psalms 4:1-8 God Puts Joy Inside",
           "suno_clip_id": null,
           "youtube_video_id": null
         },
         {
           "code": "SFHW",
-          "id": 10307,
-          "title": "19:004:01.01 Psalms 4:1-8 Songs in the Night",
+          "id": 22578,
+          "title": "SFHW: 19:004:01.02 Psalms 4:1-8 Songs in the Night",
           "suno_clip_id": null,
           "youtube_video_id": null
         }
       ],
       "suno_submitted": [
         {
-          "code": "SFHWK",
-          "id": 24,
-          "title": "01:001:01.01 Genesis 1:1-8 God Made Day and Night",
-          "suno_clip_id": "a1aa0dd6-51b7-4426-a0af-9206dd0ccd82",
+          "code": "SFHW",
+          "id": 23,
+          "title": "01:001:01.01 Genesis 1:1-8 Breath Upon The Deep",
+          "suno_clip_id": "ef60845e-5398-4e86-a3ee-3215a4bcc507",
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 22511,
-          "title": "01:001:01.02 Genesis 1:1-8 God Made Day and Night",
-          "suno_clip_id": "cd03685f-0e50-4ed1-aa12-5327810a8feb",
+          "code": "SFHW",
+          "id": 22510,
+          "title": "SFHW: 01:001:01.02 Genesis 1:1-8 Let There Be Light",
+          "suno_clip_id": "37d5f13b-37be-4b6d-a4fd-3c62473252f8",
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 10292,
-          "title": "19:001:01.01 Psalms 1:1-6 The Happy Tree Song",
-          "suno_clip_id": "d1752da3-0320-412a-b3c6-ce0313b8e593",
+          "code": "HWIR",
+          "id": 17185,
+          "title": "40:001:03.01 Matthew 1:18-25 Passage from Matthew 1:18-25",
+          "suno_clip_id": "88946a3b-943d-4bac-9704-2d5a424386fe",
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 22519,
-          "title": "19:001:01.02 Psalms 1:1-6 The Happy Tree Song",
-          "suno_clip_id": "a0d43fda-5d23-4d4c-8c16-0ce80170daf2",
+          "code": "HWIR",
+          "id": 22552,
+          "title": "HWIR: 40:001:03.02 Matthew 1:18-25 Passage from Matthew 1:18-25",
+          "suno_clip_id": "2ababfbe-5aa9-4b24-bfaa-02cdbdaf567b",
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 12428,
-          "title": "23:001:01.01 Isaiah 1:1-5 Listening to God's Big Love",
-          "suno_clip_id": "e281c300-5a54-4c6e-a8af-e5ce67fe797d",
+          "code": "HWIR",
+          "id": 37,
+          "title": "01:001:05.01 Genesis 1:27-31 Praise and Adoration to the Lord",
+          "suno_clip_id": "68dacb26-d193-4ab4-8ef2-cb10b1eb9000",
           "youtube_video_id": null
         }
       ],
       "rendered": [
         {
-          "code": "HWIRK",
-          "id": 22,
-          "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
-          "suno_clip_id": "20c2bd8b-3fb8-43bf-8a3c-b9a19d2f3203",
-          "youtube_video_id": "8Pk8YIK2CCY"
-        },
-        {
-          "code": "HWIR",
-          "id": 10293,
-          "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
-          "suno_clip_id": "18c917a7-e25a-4e43-a2ee-8618569497af",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 22528,
-          "title": "HWIR: 19:002:01.02 Psalms 2:1-9 The Righteous Judgment of God",
-          "suno_clip_id": "8beb0ffd-75fc-4e91-a1cd-f13dd851ecef",
+          "code": "SFHWK",
+          "id": 24,
+          "title": "01:001:01.01 Genesis 1:1-8 God Made Day and Night",
+          "suno_clip_id": "a1aa0dd6-51b7-4426-a0af-9206dd0ccd82",
           "youtube_video_id": null
         },
         {
@@ -291,9 +285,37 @@
           "title": "HWIR: 23:001:02.02 Isaiah 1:6-10 The Righteous Judgment of God",
           "suno_clip_id": "8ce2d3a6-d01e-44e6-9795-86159941d4b4",
           "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 17181,
+          "title": "40:001:02.01 Matthew 1:9-17 Passage from Matthew 1:9-17",
+          "suno_clip_id": "48be3093-4427-41ca-a448-ac085b465f76",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 22536,
+          "title": "HWIR: 40:001:02.02 Matthew 1:9-17 Passage from Matthew 1:9-17",
+          "suno_clip_id": "0c7d91f3-749c-4e0a-b642-3e38cfa2d88f",
+          "youtube_video_id": null
         }
       ],
       "yt_uploaded": [
+        {
+          "code": "HWIR",
+          "id": 22528,
+          "title": "HWIR: 19:002:01.02 Psalms 2:1-9 The Righteous Judgment of God",
+          "suno_clip_id": "8beb0ffd-75fc-4e91-a1cd-f13dd851ecef",
+          "youtube_video_id": "yUObT-cNOak"
+        },
+        {
+          "code": "HWIR",
+          "id": 10293,
+          "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
+          "suno_clip_id": "18c917a7-e25a-4e43-a2ee-8618569497af",
+          "youtube_video_id": "YWczNDXlfoI"
+        },
         {
           "code": "HWIR",
           "id": 22512,
@@ -302,25 +324,18 @@
           "youtube_video_id": "Y-rtmKNOthA"
         },
         {
+          "code": "HWIRK",
+          "id": 26,
+          "title": "01:001:02.01 Genesis 1:9-14 God Makes the World",
+          "suno_clip_id": "a236abe2-8213-4988-8cbb-a58593a21d8a",
+          "youtube_video_id": "nz3vEf3PhNE"
+        },
+        {
           "code": "HWIR",
           "id": 25,
           "title": "01:001:02.01 Genesis 1:9-14 The Formation of Heaven and Earth",
           "suno_clip_id": "5e6d2b9e-0b90-474c-834b-93c811f4e00a",
           "youtube_video_id": "eJTQK19TXhI"
-        },
-        {
-          "code": "HWIR",
-          "id": 22524,
-          "title": "HWIR: 40:001:01.02 Matthew 1:1-8 Passage from Matthew 1:1-8",
-          "suno_clip_id": "b7118549-ec34-4936-beca-5bac685bdfc8",
-          "youtube_video_id": "9qr_tn3SAYA"
-        },
-        {
-          "code": "HWIR",
-          "id": 17177,
-          "title": "40:001:01.01 Matthew 1:1-8 Passage from Matthew 1:1-8",
-          "suno_clip_id": "7325b566-5ce5-459b-9e72-02d89fe4f27b",
-          "youtube_video_id": "U5CNSQ5WcrI"
         }
       ],
       "yt_enriched": [
