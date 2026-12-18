@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T01:55:50+00:00",
+  "generated_at": "2026-12-18T08:00:14+00:00",
   "summary": {
     "total_videos": 7,
-    "total_views": 23,
+    "total_views": 26,
     "phase_1": 7,
     "phase_2": 0
   },
@@ -41,7 +41,7 @@
       "video_id": "GQWBNJ6uZ6M",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 2
+      "views": 4
     },
     {
       "channel": "his_word_in_rhythm",
@@ -65,7 +65,7 @@
       "video_id": "k80jnGclPX4",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 4
+      "views": 5
     }
   ],
   "shorts": [
@@ -100,7 +100,7 @@
       "channel": "his_word_in_rhythm_kids",
       "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
       "duration_s": 30.9,
-      "video_id": "7ohcWxwqPW4",
+      "video_id": "N1DH3C7X5XM",
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0
@@ -109,7 +109,7 @@
       "channel": "his_word_in_rhythm",
       "title": "HWIR: 19:001:01.02 Psalms 1:1-6 Passage from Psalms 1:1-6",
       "duration_s": 30.8,
-      "video_id": "hzSVpPhADiA",
+      "video_id": "zZ4nPYANMBE",
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0
@@ -118,7 +118,7 @@
       "channel": "his_word_in_rhythm",
       "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
       "duration_s": 27.2,
-      "video_id": "_JP6FF7-GgY",
+      "video_id": "VYwBZ8ZWEng",
       "ab_order": "BA",
       "active_cover": "B",
       "views": 0
@@ -127,7 +127,7 @@
       "channel": "his_word_in_rhythm",
       "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
       "duration_s": 33.0,
-      "video_id": "Gzr7PIxdtN8",
+      "video_id": "PhXXZZeDauw",
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0
@@ -153,8 +153,8 @@
         "total": 5641,
         "ready_for_suno": 5356,
         "suno_submitted": 2,
-        "audio_ready": 34,
-        "rendered": 2,
+        "audio_ready": 31,
+        "rendered": 5,
         "yt_uploaded": 1,
         "yt_enriched": 1,
         "failed": 0,
@@ -163,9 +163,9 @@
       {
         "code": "SFHW",
         "total": 5642,
-        "ready_for_suno": 5359,
+        "ready_for_suno": 5357,
         "suno_submitted": 2,
-        "audio_ready": 35,
+        "audio_ready": 37,
         "rendered": 0,
         "yt_uploaded": 0,
         "yt_enriched": 0,
@@ -175,10 +175,10 @@
       {
         "code": "SFHWK",
         "total": 5642,
-        "ready_for_suno": 5359,
-        "suno_submitted": 0,
-        "audio_ready": 29,
-        "rendered": 8,
+        "ready_for_suno": 5357,
+        "suno_submitted": 2,
+        "audio_ready": 35,
+        "rendered": 2,
         "yt_uploaded": 0,
         "yt_enriched": 0,
         "failed": 0,
@@ -191,8 +191,8 @@
         "total": 6,
         "audio_cut": 0,
         "rendered": 0,
-        "yt_uploaded": 3,
-        "yt_enriched": 3,
+        "yt_uploaded": 0,
+        "yt_enriched": 6,
         "failed": 0
       },
       {
@@ -200,8 +200,8 @@
         "total": 1,
         "audio_cut": 0,
         "rendered": 0,
-        "yt_uploaded": 1,
-        "yt_enriched": 0,
+        "yt_uploaded": 0,
+        "yt_enriched": 1,
         "failed": 0
       },
       {
@@ -242,42 +242,28 @@
           "youtube_video_id": null
         },
         {
-          "code": "SFHW",
-          "id": 10307,
-          "title": "19:004:01.01 Psalms 4:1-8 Songs in the Night",
+          "code": "HWIR",
+          "id": 12445,
+          "title": "23:001:06.01 Isaiah 1:29-31 The Righteous Judgment of God",
           "suno_clip_id": null,
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 10308,
-          "title": "19:004:01.01 Psalms 4:1-8 God Puts Joy Inside",
+          "code": "HWIRK",
+          "id": 12446,
+          "title": "23:001:06.01 Isaiah 1:29-31 God's Warning",
           "suno_clip_id": null,
           "youtube_video_id": null
         },
         {
           "code": "SFHW",
-          "id": 22578,
-          "title": "SFHW: 19:004:01.02 Psalms 4:1-8 Songs in the Night",
+          "id": 12447,
+          "title": "23:001:06.01 Isaiah 1:29-31 Ashes of Our Own Making",
           "suno_clip_id": null,
           "youtube_video_id": null
         }
       ],
       "suno_submitted": [
-        {
-          "code": "SFHW",
-          "id": 23,
-          "title": "01:001:01.01 Genesis 1:1-8 Breath Upon The Deep",
-          "suno_clip_id": "ef60845e-5398-4e86-a3ee-3215a4bcc507",
-          "youtube_video_id": null
-        },
-        {
-          "code": "SFHW",
-          "id": 22510,
-          "title": "SFHW: 01:001:01.02 Genesis 1:1-8 Let There Be Light",
-          "suno_clip_id": "37d5f13b-37be-4b6d-a4fd-3c62473252f8",
-          "youtube_video_id": null
-        },
         {
           "code": "HWIR",
           "id": 17185,
@@ -298,6 +284,20 @@
           "title": "01:001:05.01 Genesis 1:27-31 Praise and Adoration to the Lord",
           "suno_clip_id": "68dacb26-d193-4ab4-8ef2-cb10b1eb9000",
           "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 22572,
+          "title": "HWIR: 01:001:05.02 Genesis 1:27-31 Praise and Adoration to the Lord",
+          "suno_clip_id": "c9e22593-89bc-49fa-bdfb-28bd44ce7d11",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 10305,
+          "title": "19:004:01.01 Psalms 4:1-8 The Formation of Heaven and Earth",
+          "suno_clip_id": "9d221e25-e7f9-4e22-8a1c-cbfb88bb3fab",
+          "youtube_video_id": null
         }
       ],
       "rendered": [
@@ -309,10 +309,10 @@
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 10292,
-          "title": "19:001:01.01 Psalms 1:1-6 The Happy Tree Song",
-          "suno_clip_id": "d1752da3-0320-412a-b3c6-ce0313b8e593",
+          "code": "HWIRK",
+          "id": 10290,
+          "title": "19:001:01.01 Psalms 1:1-6 Bible Story: Psalms 1:1-6",
+          "suno_clip_id": "9ddfe13c-3606-4845-a446-1a3429452278",
           "youtube_video_id": null
         },
         {
@@ -323,17 +323,17 @@
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 10296,
-          "title": "19:002:01.01 Psalms 2:1-9 Gods Chosen King",
-          "suno_clip_id": "b90fb236-c29a-4dcd-a56b-f1b2657a1efd",
-          "youtube_video_id": null
-        },
-        {
           "code": "HWIR",
           "id": 12429,
           "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
           "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 22532,
+          "title": "HWIR: 23:001:02.02 Isaiah 1:6-10 The Righteous Judgment of God",
+          "suno_clip_id": "8ce2d3a6-d01e-44e6-9795-86159941d4b4",
           "youtube_video_id": null
         }
       ],
@@ -415,37 +415,29 @@
     "shorts": {
       "audio_cut": [],
       "rendered": [],
-      "yt_uploaded": [
+      "yt_uploaded": [],
+      "yt_enriched": [
         {
           "code": "HWIR",
           "id": 7,
           "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
           "suno_clip_id": "a469ea97-a313-4de8-84c6-d9d941494020",
-          "youtube_video_id": "Gzr7PIxdtN8"
+          "youtube_video_id": "PhXXZZeDauw"
         },
         {
           "code": "HWIR",
           "id": 6,
           "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
           "suno_clip_id": "1a2ebf30-5f58-414a-a570-775d3e6d4090",
-          "youtube_video_id": "_JP6FF7-GgY"
+          "youtube_video_id": "VYwBZ8ZWEng"
         },
         {
           "code": "HWIR",
           "id": 5,
           "title": "HWIR: 19:001:01.02 Psalms 1:1-6 Passage from Psalms 1:1-6",
           "suno_clip_id": "f7ad71be-3088-4c6e-9138-a73367318f80",
-          "youtube_video_id": "hzSVpPhADiA"
+          "youtube_video_id": "zZ4nPYANMBE"
         },
-        {
-          "code": "HWIRK",
-          "id": 4,
-          "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
-          "suno_clip_id": "20c2bd8b-3fb8-43bf-8a3c-b9a19d2f3203",
-          "youtube_video_id": "7ohcWxwqPW4"
-        }
-      ],
-      "yt_enriched": [
         {
           "code": "HWIR",
           "id": 3,
@@ -454,18 +446,11 @@
           "youtube_video_id": "y9BRco1z1os"
         },
         {
-          "code": "HWIR",
-          "id": 2,
-          "title": "HWIR: 01:001:01.02 Genesis 1:1-8 The Formation of Heaven and Earth",
-          "suno_clip_id": "52611ebd-5c2a-4473-b9e5-661067829058",
-          "youtube_video_id": "kwnqkrspftE"
-        },
-        {
-          "code": "HWIR",
-          "id": 1,
-          "title": "01:001:01.01 Genesis 1:1-8 The Formation of Heaven and Earth",
-          "suno_clip_id": "fe9535d2-d4e4-4f61-bf83-5bbb6809aa6a",
-          "youtube_video_id": "VMjGWi85ck8"
+          "code": "HWIRK",
+          "id": 4,
+          "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
+          "suno_clip_id": "20c2bd8b-3fb8-43bf-8a3c-b9a19d2f3203",
+          "youtube_video_id": "N1DH3C7X5XM"
         }
       ]
     }
