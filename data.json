@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T21:00:09+00:00",
+  "generated_at": "2026-12-18T01:55:50+00:00",
   "summary": {
     "total_videos": 7,
-    "total_views": 19,
+    "total_views": 23,
     "phase_1": 7,
     "phase_2": 0
   },
   "shorts_summary": {
-    "total_shorts": 3,
+    "total_shorts": 7,
     "total_views": 16
   },
   "videos": [
@@ -33,7 +33,7 @@
       "video_id": "PSUAGLCj3jg",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 1
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm",
@@ -49,7 +49,7 @@
       "video_id": "NZYA7znPbl8",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 2
+      "views": 3
     },
     {
       "channel": "his_word_in_rhythm",
@@ -57,7 +57,7 @@
       "video_id": "g9kBrrx6s3E",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 2
+      "views": 3
     },
     {
       "channel": "his_word_in_rhythm",
@@ -65,7 +65,7 @@
       "video_id": "k80jnGclPX4",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 3
+      "views": 4
     }
   ],
   "shorts": [
@@ -94,6 +94,42 @@
       "video_id": "y9BRco1z1os",
       "ab_order": "BA",
       "active_cover": "B",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm_kids",
+      "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
+      "duration_s": 30.9,
+      "video_id": "7ohcWxwqPW4",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "HWIR: 19:001:01.02 Psalms 1:1-6 Passage from Psalms 1:1-6",
+      "duration_s": 30.8,
+      "video_id": "hzSVpPhADiA",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+      "duration_s": 27.2,
+      "video_id": "_JP6FF7-GgY",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+      "duration_s": 33.0,
+      "video_id": "Gzr7PIxdtN8",
+      "ab_order": "AB",
+      "active_cover": "A",
       "views": 0
     }
   ],
@@ -141,8 +177,8 @@
         "total": 5642,
         "ready_for_suno": 5359,
         "suno_submitted": 0,
-        "audio_ready": 36,
-        "rendered": 1,
+        "audio_ready": 29,
+        "rendered": 8,
         "yt_uploaded": 0,
         "yt_enriched": 0,
         "failed": 0,
@@ -152,19 +188,19 @@
     "shorts": [
       {
         "code": "HWIR",
-        "total": 3,
+        "total": 6,
         "audio_cut": 0,
         "rendered": 0,
-        "yt_uploaded": 0,
+        "yt_uploaded": 3,
         "yt_enriched": 3,
         "failed": 0
       },
       {
         "code": "HWIRK",
-        "total": 0,
+        "total": 1,
         "audio_cut": 0,
         "rendered": 0,
-        "yt_uploaded": 0,
+        "yt_uploaded": 1,
         "yt_enriched": 0,
         "failed": 0
       },
@@ -273,31 +309,31 @@
           "youtube_video_id": null
         },
         {
+          "code": "SFHWK",
+          "id": 10292,
+          "title": "19:001:01.01 Psalms 1:1-6 The Happy Tree Song",
+          "suno_clip_id": "d1752da3-0320-412a-b3c6-ce0313b8e593",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 28,
+          "title": "01:001:02.01 Genesis 1:9-14 Land and Lights Shine Bright",
+          "suno_clip_id": "e1e119ba-30b1-46ba-ba3f-832faa478494",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 10296,
+          "title": "19:002:01.01 Psalms 2:1-9 Gods Chosen King",
+          "suno_clip_id": "b90fb236-c29a-4dcd-a56b-f1b2657a1efd",
+          "youtube_video_id": null
+        },
+        {
           "code": "HWIR",
           "id": 12429,
           "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
           "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 22532,
-          "title": "HWIR: 23:001:02.02 Isaiah 1:6-10 The Righteous Judgment of God",
-          "suno_clip_id": "8ce2d3a6-d01e-44e6-9795-86159941d4b4",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 17181,
-          "title": "40:001:02.01 Matthew 1:9-17 Passage from Matthew 1:9-17",
-          "suno_clip_id": "48be3093-4427-41ca-a448-ac085b465f76",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 22536,
-          "title": "HWIR: 40:001:02.02 Matthew 1:9-17 Passage from Matthew 1:9-17",
-          "suno_clip_id": "0c7d91f3-749c-4e0a-b642-3e38cfa2d88f",
           "youtube_video_id": null
         }
       ],
@@ -379,7 +415,36 @@
     "shorts": {
       "audio_cut": [],
       "rendered": [],
-      "yt_uploaded": [],
+      "yt_uploaded": [
+        {
+          "code": "HWIR",
+          "id": 7,
+          "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+          "suno_clip_id": "a469ea97-a313-4de8-84c6-d9d941494020",
+          "youtube_video_id": "Gzr7PIxdtN8"
+        },
+        {
+          "code": "HWIR",
+          "id": 6,
+          "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+          "suno_clip_id": "1a2ebf30-5f58-414a-a570-775d3e6d4090",
+          "youtube_video_id": "_JP6FF7-GgY"
+        },
+        {
+          "code": "HWIR",
+          "id": 5,
+          "title": "HWIR: 19:001:01.02 Psalms 1:1-6 Passage from Psalms 1:1-6",
+          "suno_clip_id": "f7ad71be-3088-4c6e-9138-a73367318f80",
+          "youtube_video_id": "hzSVpPhADiA"
+        },
+        {
+          "code": "HWIRK",
+          "id": 4,
+          "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
+          "suno_clip_id": "20c2bd8b-3fb8-43bf-8a3c-b9a19d2f3203",
+          "youtube_video_id": "7ohcWxwqPW4"
+        }
+      ],
       "yt_enriched": [
         {
           "code": "HWIR",
