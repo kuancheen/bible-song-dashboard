@@ -65,6 +65,7 @@
         ['Phase 1 (Initial)', s.phase_1],
         ['Phase 2 (Swapped)', s.phase_2],
         ['Shorts', (d.shorts_summary && d.shorts_summary.total_shorts) || 0],
+        ['Battle Shorts', (d.battle_summary && d.battle_summary.total_battles) || 0],
         ['Shorts Views', (d.shorts_summary && d.shorts_summary.total_views) || 0],
       ].map(([k,v]) => `<div class="card"><div class="label">${k}</div><div class="val">${v}</div></div>`).join('');
       document.getElementById('rows').innerHTML = d.videos.map(v => `
@@ -77,6 +78,18 @@
           <td>${v.views}</td>
         </tr>
       `).join('');
+      const battleEl = document.getElementById('battle-rows');
+      if (battleEl && d.battle_shorts) {
+        battleEl.innerHTML = d.battle_shorts.map(b => `
+          <tr>
+            <td>${b.channel}</td>
+            <td>#${String(b.battle_number).padStart(4, '0')}</td>
+            <td>${b.segment_id}</td>
+            <td>${b.status}</td>
+            <td>${b.youtube_video_id ? `<a href="https://youtube.com/shorts/${b.youtube_video_id}" target="_blank">${b.youtube_video_id}</a>` : '-'}</td>
+          </tr>
+        `).join('');
+      }
       const shortsEl = document.getElementById('shorts-rows');
       if (shortsEl && d.shorts) {
         shortsEl.innerHTML = d.shorts.map(s => `
