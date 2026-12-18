@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:00:14+00:00",
+  "generated_at": "2026-12-18T08:51:27+00:00",
   "summary": {
     "total_videos": 7,
     "total_views": 26,
@@ -8,7 +8,7 @@
   },
   "shorts_summary": {
     "total_shorts": 7,
-    "total_views": 16
+    "total_views": 23
   },
   "videos": [
     {
@@ -85,7 +85,7 @@
       "video_id": "kwnqkrspftE",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 5
+      "views": 12
     },
     {
       "channel": "his_word_in_rhythm",
@@ -153,8 +153,8 @@
         "total": 5641,
         "ready_for_suno": 5356,
         "suno_submitted": 2,
-        "audio_ready": 31,
-        "rendered": 5,
+        "audio_ready": 28,
+        "rendered": 8,
         "yt_uploaded": 1,
         "yt_enriched": 1,
         "failed": 0,
@@ -177,8 +177,8 @@
         "total": 5642,
         "ready_for_suno": 5357,
         "suno_submitted": 2,
-        "audio_ready": 35,
-        "rendered": 2,
+        "audio_ready": 33,
+        "rendered": 4,
         "yt_uploaded": 0,
         "yt_enriched": 0,
         "failed": 0,
@@ -323,17 +323,17 @@
           "youtube_video_id": null
         },
         {
-          "code": "HWIR",
-          "id": 12429,
-          "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
-          "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
+          "code": "HWIRK",
+          "id": 10294,
+          "title": "19:002:01.01 Psalms 2:1-9 God's Warning",
+          "suno_clip_id": "9159a95d-63c5-4f53-98c2-6f2303191274",
           "youtube_video_id": null
         },
         {
           "code": "HWIR",
-          "id": 22532,
-          "title": "HWIR: 23:001:02.02 Isaiah 1:6-10 The Righteous Judgment of God",
-          "suno_clip_id": "8ce2d3a6-d01e-44e6-9795-86159941d4b4",
+          "id": 12429,
+          "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
+          "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
           "youtube_video_id": null
         }
       ],
