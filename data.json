@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T21:00:09+00:00",
+  "generated_at": "2026-12-19T21:00:09+00:00",
   "summary": {
-    "total_videos": 11,
-    "total_views": 27,
-    "phase_1": 11,
+    "total_videos": 15,
+    "total_views": 32,
+    "phase_1": 15,
     "phase_2": 0
   },
   "battle_shorts": [
@@ -11,22 +11,22 @@
       "channel": "his_word_in_rhythm",
       "battle_number": 4,
       "segment_id": "40:001:01",
-      "status": "rendered",
-      "youtube_video_id": null
+      "status": "yt_enriched",
+      "youtube_video_id": "NWfC7ikkuUQ"
     },
     {
       "channel": "his_word_in_rhythm",
       "battle_number": 3,
       "segment_id": "23:001:01",
-      "status": "rendered",
-      "youtube_video_id": null
+      "status": "yt_enriched",
+      "youtube_video_id": "JkxKiZbWZBI"
     },
     {
       "channel": "his_word_in_rhythm",
       "battle_number": 2,
       "segment_id": "19:001:01",
-      "status": "rendered",
-      "youtube_video_id": null
+      "status": "yt_enriched",
+      "youtube_video_id": "4esuvk0YL60"
     },
     {
       "channel": "his_word_in_rhythm",
@@ -40,8 +40,8 @@
     "total_battles": 4
   },
   "shorts_summary": {
-    "total_shorts": 11,
-    "total_views": 529
+    "total_shorts": 19,
+    "total_views": 557
   },
   "videos": [
     {
@@ -50,7 +50,7 @@
       "video_id": "rPhC0uwnpwg",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 9
+      "views": 10
     },
     {
       "channel": "his_word_in_rhythm_kids",
@@ -61,11 +61,27 @@
       "views": 0
     },
     {
+      "channel": "songs_from_his_word",
+      "title": "01:001:01.01 Genesis 1:1-8 Breath Upon The Deep",
+      "video_id": "2qRApbFpVg8",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
       "channel": "songs_from_his_word_kids",
       "title": "01:001:01.01 Genesis 1:1-8 God Made Day and Night",
       "video_id": "dUWbp8vCRdc",
       "ab_order": "BA",
       "active_cover": "B",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "01:001:02.01 Genesis 1:9-14 The Formation of Heaven and Earth",
+      "video_id": "eJTQK19TXhI",
+      "ab_order": "AB",
+      "active_cover": "A",
       "views": 0
     },
     {
@@ -85,6 +101,22 @@
       "views": 0
     },
     {
+      "channel": "songs_from_his_word",
+      "title": "19:001:01.01 Psalms 1:1-6 Rooted By The River",
+      "video_id": "qXkLsYUxhFc",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word_kids",
+      "title": "19:001:01.01 Psalms 1:1-6 The Happy Tree Song",
+      "video_id": "xvSd1lM-I50",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0
+    },
+    {
       "channel": "his_word_in_rhythm",
       "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
       "video_id": "GQWBNJ6uZ6M",
@@ -98,7 +130,7 @@
       "video_id": "U5CNSQ5WcrI",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm",
@@ -106,7 +138,7 @@
       "video_id": "NZYA7znPbl8",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 3
+      "views": 4
     },
     {
       "channel": "his_word_in_rhythm",
@@ -122,7 +154,7 @@
       "video_id": "k80jnGclPX4",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 7
+      "views": 8
     },
     {
       "channel": "his_word_in_rhythm",
@@ -141,7 +173,7 @@
       "video_id": "VMjGWi85ck8",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 20
+      "views": 26
     },
     {
       "channel": "his_word_in_rhythm",
@@ -150,7 +182,7 @@
       "video_id": "kwnqkrspftE",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 250
+      "views": 267
     },
     {
       "channel": "his_word_in_rhythm",
@@ -159,7 +191,7 @@
       "video_id": "y9BRco1z1os",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 259
+      "views": 262
     },
     {
       "channel": "his_word_in_rhythm_kids",
@@ -186,7 +218,7 @@
       "video_id": "VYwBZ8ZWEng",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 0
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm",
@@ -232,6 +264,78 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0
+    },
+    {
+      "channel": "songs_from_his_word_kids",
+      "title": "01:001:01.01 Genesis 1:1-8 God Made Day and Night",
+      "duration_s": 20.0,
+      "video_id": "5eLknZc8304",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm_kids",
+      "title": "19:001:01.01 Psalms 1:1-6 Bible Story: Psalms 1:1-6",
+      "duration_s": 21.5,
+      "video_id": "bJLJ9SU58KQ",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word_kids",
+      "title": "19:001:01.01 Psalms 1:1-6 The Happy Tree Song",
+      "duration_s": 20.1,
+      "video_id": "Qbdt6H-OlSI",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word_kids",
+      "title": "01:001:02.01 Genesis 1:9-14 Land and Lights Shine Bright",
+      "duration_s": 26.4,
+      "video_id": "_kCTg8EXXX8",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "HWIR: 01:001:02.02 Genesis 1:9-14 The Formation of Heaven and Earth",
+      "duration_s": 29.7,
+      "video_id": "vNfPrl7WjHs",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
+      "duration_s": 31.5,
+      "video_id": "Hv4k-3RpBAw",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm_kids",
+      "title": "19:002:01.01 Psalms 2:1-9 God's Warning",
+      "duration_s": 25.5,
+      "video_id": "EWjB4CVBFTc",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word_kids",
+      "title": "19:002:01.01 Psalms 2:1-9 Gods Chosen King",
+      "duration_s": 26.6,
+      "video_id": "k7eVxmm46tY",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0
     }
   ],
   "suno_staging": [],
@@ -239,21 +343,21 @@
     "long_form": [
       {
         "code": "HWIR",
-        "total": 5642,
-        "ready_for_suno": 5355,
-        "suno_submitted": 14,
+        "total": 5643,
+        "ready_for_suno": 5354,
+        "suno_submitted": 16,
         "audio_ready": 0,
-        "rendered": 16,
-        "yt_uploaded": 4,
-        "yt_enriched": 8,
+        "rendered": 14,
+        "yt_uploaded": 5,
+        "yt_enriched": 9,
         "failed": 0,
         "cancelled": 245
       },
       {
         "code": "HWIRK",
-        "total": 5642,
-        "ready_for_suno": 5355,
-        "suno_submitted": 4,
+        "total": 5643,
+        "ready_for_suno": 5354,
+        "suno_submitted": 6,
         "audio_ready": 28,
         "rendered": 6,
         "yt_uploaded": 2,
@@ -263,25 +367,25 @@
       },
       {
         "code": "SFHW",
-        "total": 5643,
-        "ready_for_suno": 5356,
-        "suno_submitted": 4,
-        "audio_ready": 37,
-        "rendered": 0,
-        "yt_uploaded": 0,
-        "yt_enriched": 0,
+        "total": 5644,
+        "ready_for_suno": 5355,
+        "suno_submitted": 6,
+        "audio_ready": 27,
+        "rendered": 6,
+        "yt_uploaded": 2,
+        "yt_enriched": 2,
         "failed": 0,
         "cancelled": 246
       },
       {
         "code": "SFHWK",
-        "total": 5643,
-        "ready_for_suno": 5356,
-        "suno_submitted": 4,
-        "audio_ready": 33,
-        "rendered": 2,
-        "yt_uploaded": 1,
-        "yt_enriched": 1,
+        "total": 5644,
+        "ready_for_suno": 5355,
+        "suno_submitted": 6,
+        "audio_ready": 27,
+        "rendered": 6,
+        "yt_uploaded": 2,
+        "yt_enriched": 2,
         "failed": 0,
         "cancelled": 246
       }
@@ -289,20 +393,20 @@
     "shorts": [
       {
         "code": "HWIR",
-        "total": 9,
+        "total": 14,
         "audio_cut": 0,
-        "rendered": 0,
+        "rendered": 3,
         "yt_uploaded": 0,
-        "yt_enriched": 9,
+        "yt_enriched": 11,
         "failed": 0
       },
       {
         "code": "HWIRK",
-        "total": 2,
+        "total": 4,
         "audio_cut": 0,
         "rendered": 0,
         "yt_uploaded": 0,
-        "yt_enriched": 2,
+        "yt_enriched": 4,
         "failed": 0
       },
       {
@@ -316,11 +420,11 @@
       },
       {
         "code": "SFHWK",
-        "total": 0,
+        "total": 4,
         "audio_cut": 0,
         "rendered": 0,
         "yt_uploaded": 0,
-        "yt_enriched": 0,
+        "yt_enriched": 4,
         "failed": 0
       }
     ]
@@ -344,22 +448,22 @@
         },
         {
           "code": "HWIR",
-          "id": 17197,
-          "title": "40:002:02.01 Matthew 2:8-12 Passage from Matthew 2:8-12",
+          "id": 45,
+          "title": "01:002:02.01 Genesis 2:8-14 Passage from Genesis 2:8-14",
           "suno_clip_id": null,
           "youtube_video_id": null
         },
         {
           "code": "HWIRK",
-          "id": 17198,
-          "title": "40:002:02.01 Matthew 2:8-12 Bible Story: Matthew 2:8-12",
+          "id": 46,
+          "title": "01:002:02.01 Genesis 2:8-14 Bible Story: Genesis 2:8-14",
           "suno_clip_id": null,
           "youtube_video_id": null
         },
         {
           "code": "SFHW",
-          "id": 17199,
-          "title": "40:002:02.01 Matthew 2:8-12 Led By The Star",
+          "id": 47,
+          "title": "01:002:02.01 Genesis 2:8-14 Rivers of Ancient Grace",
           "suno_clip_id": null,
           "youtube_video_id": null
         }
@@ -404,20 +508,6 @@
       "rendered": [
         {
           "code": "HWIR",
-          "id": 12429,
-          "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
-          "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 22532,
-          "title": "HWIR: 23:001:02.02 Isaiah 1:6-10 The Righteous Judgment of God",
-          "suno_clip_id": "8ce2d3a6-d01e-44e6-9795-86159941d4b4",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
           "id": 17181,
           "title": "40:001:02.01 Matthew 1:9-17 Passage from Matthew 1:9-17",
           "suno_clip_id": "48be3093-4427-41ca-a448-ac085b465f76",
@@ -436,9 +526,37 @@
           "title": "01:001:03.01 Genesis 1:15-21 Passage from Genesis 1:15-21",
           "suno_clip_id": "be5f7d76-c2b2-471a-8209-9a4d1ca2fc53",
           "youtube_video_id": null
+        },
+        {
+          "code": "HWIRK",
+          "id": 30,
+          "title": "01:001:03.01 Genesis 1:15-21 Bible Story: Genesis 1:15-21",
+          "suno_clip_id": "a7de2f37-31b2-49b1-b926-af2cef7b02f5",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHW",
+          "id": 31,
+          "title": "01:001:03.01 Genesis 1:15-21 Architect of Endless Light",
+          "suno_clip_id": "32544bd2-8901-4dbc-b247-07ac4bd2fb77",
+          "youtube_video_id": null
         }
       ],
       "yt_uploaded": [
+        {
+          "code": "HWIR",
+          "id": 22532,
+          "title": "HWIR: 23:001:02.02 Isaiah 1:6-10 The Righteous Judgment of God",
+          "suno_clip_id": "8ce2d3a6-d01e-44e6-9795-86159941d4b4",
+          "youtube_video_id": "P3Eg7xYtIpo"
+        },
+        {
+          "code": "HWIR",
+          "id": 12429,
+          "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
+          "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
+          "youtube_video_id": "4djqHoRWAVI"
+        },
         {
           "code": "HWIR",
           "id": 22528,
@@ -447,35 +565,28 @@
           "youtube_video_id": "yUObT-cNOak"
         },
         {
-          "code": "HWIRK",
-          "id": 10294,
-          "title": "19:002:01.01 Psalms 2:1-9 God's Warning",
-          "suno_clip_id": "9159a95d-63c5-4f53-98c2-6f2303191274",
-          "youtube_video_id": "7NuaWxhpJ0o"
-        },
-        {
-          "code": "HWIR",
-          "id": 10293,
-          "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
-          "suno_clip_id": "18c917a7-e25a-4e43-a2ee-8618569497af",
-          "youtube_video_id": "YWczNDXlfoI"
-        },
-        {
-          "code": "HWIR",
-          "id": 22512,
-          "title": "HWIR: 01:001:02.02 Genesis 1:9-14 The Formation of Heaven and Earth",
-          "suno_clip_id": "5de20f36-6f1e-41ae-bd9c-d2c979074209",
-          "youtube_video_id": "Y-rtmKNOthA"
-        },
-        {
           "code": "SFHWK",
-          "id": 28,
-          "title": "01:001:02.01 Genesis 1:9-14 Land and Lights Shine Bright",
-          "suno_clip_id": "e1e119ba-30b1-46ba-ba3f-832faa478494",
-          "youtube_video_id": "X9kfg3FfkpU"
+          "id": 10296,
+          "title": "19:002:01.01 Psalms 2:1-9 Gods Chosen King",
+          "suno_clip_id": "b90fb236-c29a-4dcd-a56b-f1b2657a1efd",
+          "youtube_video_id": "zQZr8t9lOac"
+        },
+        {
+          "code": "SFHW",
+          "id": 10295,
+          "title": "19:002:01.01 Psalms 2:1-9 Crown of Holy Zion",
+          "suno_clip_id": "2d58c1cf-ad60-49c1-9978-270d67c8fb0d",
+          "youtube_video_id": "bYJwNT6Ld1E"
         }
       ],
       "yt_enriched": [
+        {
+          "code": "HWIR",
+          "id": 25,
+          "title": "01:001:02.01 Genesis 1:9-14 The Formation of Heaven and Earth",
+          "suno_clip_id": "5e6d2b9e-0b90-474c-834b-93c811f4e00a",
+          "youtube_video_id": "eJTQK19TXhI"
+        },
         {
           "code": "HWIR",
           "id": 22524,
@@ -503,55 +614,70 @@
           "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
           "suno_clip_id": "1a2ebf30-5f58-414a-a570-775d3e6d4090",
           "youtube_video_id": "GQWBNJ6uZ6M"
-        },
-        {
-          "code": "HWIR",
-          "id": 22516,
-          "title": "HWIR: 19:001:01.02 Psalms 1:1-6 Passage from Psalms 1:1-6",
-          "suno_clip_id": "f7ad71be-3088-4c6e-9138-a73367318f80",
-          "youtube_video_id": "g9kBrrx6s3E"
         }
       ]
     },
     "shorts": {
       "audio_cut": [],
-      "rendered": [],
+      "rendered": [
+        {
+          "code": "HWIR",
+          "id": 20,
+          "title": "HWIR: 19:002:01.02 Psalms 2:1-9 The Righteous Judgment of God",
+          "suno_clip_id": "8beb0ffd-75fc-4e91-a1cd-f13dd851ecef",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 21,
+          "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
+          "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 22,
+          "title": "HWIR: 23:001:02.02 Isaiah 1:6-10 The Righteous Judgment of God",
+          "suno_clip_id": "8ce2d3a6-d01e-44e6-9795-86159941d4b4",
+          "youtube_video_id": null
+        }
+      ],
       "yt_uploaded": [],
       "yt_enriched": [
         {
+          "code": "SFHWK",
+          "id": 19,
+          "title": "19:002:01.01 Psalms 2:1-9 Gods Chosen King",
+          "suno_clip_id": "b90fb236-c29a-4dcd-a56b-f1b2657a1efd",
+          "youtube_video_id": "k7eVxmm46tY"
+        },
+        {
           "code": "HWIRK",
-          "id": 11,
-          "title": "01:001:02.01 Genesis 1:9-14 God Makes the World",
-          "suno_clip_id": "a236abe2-8213-4988-8cbb-a58593a21d8a",
-          "youtube_video_id": "uX-IYH0l5RA"
+          "id": 18,
+          "title": "19:002:01.01 Psalms 2:1-9 God's Warning",
+          "suno_clip_id": "9159a95d-63c5-4f53-98c2-6f2303191274",
+          "youtube_video_id": "EWjB4CVBFTc"
         },
         {
           "code": "HWIR",
-          "id": 10,
-          "title": "01:001:02.01 Genesis 1:9-14 The Formation of Heaven and Earth",
-          "suno_clip_id": "5e6d2b9e-0b90-474c-834b-93c811f4e00a",
-          "youtube_video_id": "CDLIeeEJ9LY"
+          "id": 17,
+          "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
+          "suno_clip_id": "18c917a7-e25a-4e43-a2ee-8618569497af",
+          "youtube_video_id": "Hv4k-3RpBAw"
         },
         {
           "code": "HWIR",
-          "id": 9,
-          "title": "HWIR: 40:001:01.02 Matthew 1:1-8 Passage from Matthew 1:1-8",
-          "suno_clip_id": "b7118549-ec34-4936-beca-5bac685bdfc8",
-          "youtube_video_id": "pzBuCb7KXfI"
+          "id": 16,
+          "title": "HWIR: 01:001:02.02 Genesis 1:9-14 The Formation of Heaven and Earth",
+          "suno_clip_id": "5de20f36-6f1e-41ae-bd9c-d2c979074209",
+          "youtube_video_id": "vNfPrl7WjHs"
         },
         {
-          "code": "HWIR",
-          "id": 8,
-          "title": "40:001:01.01 Matthew 1:1-8 Passage from Matthew 1:1-8",
-          "suno_clip_id": "7325b566-5ce5-459b-9e72-02d89fe4f27b",
-          "youtube_video_id": "HixXABDJXgg"
-        },
-        {
-          "code": "HWIR",
-          "id": 7,
-          "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
-          "suno_clip_id": "a469ea97-a313-4de8-84c6-d9d941494020",
-          "youtube_video_id": "PhXXZZeDauw"
+          "code": "SFHWK",
+          "id": 15,
+          "title": "01:001:02.01 Genesis 1:9-14 Land and Lights Shine Bright",
+          "suno_clip_id": "e1e119ba-30b1-46ba-ba3f-832faa478494",
+          "youtube_video_id": "_kCTg8EXXX8"
         }
       ]
     }
