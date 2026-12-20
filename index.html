@@ -42,7 +42,7 @@
   <h2 style="margin-top:32px;font-size:1.1rem">🎧 Suno 00_staging</h2>
   <div class="cards" id="suno-staging"></div>
 
-  <h2 style="margin-top:32px;font-size:1.1rem">📊 DB Status (Long-Form &amp; Shorts)</h2>
+  <h2 style="margin-top:32px;font-size:1.1rem">📊 DB Status (Long-Form, Shorts &amp; Battle Shorts)</h2>
   <table>
     <thead><tr><th>Channel</th><th>Ready</th><th>Suno</th><th>Audio</th><th>Rendered</th><th>YT Up</th><th>YT Enrich</th><th>Failed</th><th>Cancelled</th><th>Total</th></tr></thead>
     <tbody id="db-lf-rows"></tbody>
@@ -50,6 +50,16 @@
   <table style="margin-top:12px">
     <thead><tr><th>Shorts Channel</th><th>Audio Cut</th><th>Rendered</th><th>YT Up</th><th>YT Enrich</th><th>Failed</th><th>Total</th></tr></thead>
     <tbody id="db-sh-rows"></tbody>
+  </table>
+  <table style="margin-top:12px">
+    <thead><tr><th>Battle Shorts</th><th>Rendered</th><th>YT Up</th><th>YT Enrich</th><th>Failed</th><th>Total</th></tr></thead>
+    <tbody id="db-bs-rows"></tbody>
+  </table>
+
+  <h2 style="margin-top:32px;font-size:1.1rem">🧭 In-Progress Pipeline Matrix</h2>
+  <table>
+    <thead><tr><th>Sched</th><th>Segment</th><th>Ch</th><th>Clip 01</th><th>Clip 02</th><th>Short 1</th><th>Short 2</th><th>Battle Short</th></tr></thead>
+    <tbody id="in-progress-rows"></tbody>
   </table>
 
   <h2 style="margin-top:32px;font-size:1.1rem">🔍 Pipeline Peek (Next 5 per Stage)</h2>
@@ -118,6 +128,24 @@
         document.getElementById('db-sh-rows').innerHTML = sh.map(r => `
           <tr><td><b>${r.code}</b></td><td>${r.audio_cut}</td><td>${r.rendered}</td><td>${r.yt_uploaded}</td><td>${r.yt_enriched}</td><td>${r.failed}</td><td><b>${r.total}</b></td></tr>
         `).join('');
+        const bs = d.db_status.battle_shorts || [];
+        document.getElementById('db-bs-rows').innerHTML = bs.map(r => `
+          <tr><td><b>${r.code}</b></td><td>${r.rendered}</td><td>${r.yt_uploaded}</td><td>${r.yt_enriched}</td><td>${r.failed}</td><td><b>${r.total}</b></td></tr>
+        `).join('');
+      }
+      if (d.in_progress_matrix && document.getElementById('in-progress-rows')) {
+        document.getElementById('in-progress-rows').innerHTML = d.in_progress_matrix.map(r => `
+          <tr>
+            <td>${r.sched ?? '—'}</td>
+            <td>${r.segment_id}</td>
+            <td><span class="pill">${r.code}</span></td>
+            <td>${r.p01}</td>
+            <td>${r.p02}</td>
+            <td>${r.s01}</td>
+            <td>${r.s02}</td>
+            <td>${r.battle}</td>
+          </tr>
+        `).join('');
       }
       if (d.pipeline_peek && document.getElementById('pipeline-peek')) {
         const renderSection = (title, stages, isShorts) => {
@@ -134,7 +162,8 @@
         };
         document.getElementById('pipeline-peek').innerHTML =
           renderSection('Long-Form', d.pipeline_peek.long_form || {}, false) +
-          renderSection('Shorts (9:16)', d.pipeline_peek.shorts || {}, true);
+          renderSection('Shorts (9:16)', d.pipeline_peek.shorts || {}, true) +
+          renderSection('Battle Shorts (9:16)', d.pipeline_peek.battle_shorts || {}, true);
       }
     });
   </script>
