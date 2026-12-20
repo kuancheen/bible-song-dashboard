@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:28:31+00:00",
+  "generated_at": "2026-12-20T14:42:32+00:00",
   "summary": {
     "total_videos": 15,
     "total_views": 34,
@@ -62,7 +62,7 @@
   },
   "shorts_summary": {
     "total_shorts": 23,
-    "total_views": 1467
+    "total_views": 1466
   },
   "videos": [
     {
@@ -257,7 +257,7 @@
       "video_id": "HixXABDJXgg",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 216
+      "views": 215
     },
     {
       "channel": "his_word_in_rhythm",
@@ -460,8 +460,8 @@
         "total": 5645,
         "ready_for_suno": 5355,
         "suno_submitted": 8,
-        "audio_ready": 19,
-        "rendered": 13,
+        "audio_ready": 18,
+        "rendered": 14,
         "yt_uploaded": 2,
         "yt_enriched": 2,
         "failed": 0,
@@ -1226,7 +1226,7 @@
       "sched": 20,
       "segment_id": "40:002:01",
       "code": "SFHWK",
-      "p01": "17196 (audio_ready)",
+      "p01": "17196 (rendered)",
       "p02": "22587 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
