@@ -30,13 +30,13 @@
     <h2 style="margin-top:24px;font-size:1.1rem">🎵 Long-Form Videos</h2>
     <table>
       <thead>
-        <tr><th>Channel</th><th>Title</th><th>Video</th><th>Order</th><th>Active</th><th>Views</th></tr>
+        <tr><th>Channel</th><th>Title</th><th>Video</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th></tr>
       </thead>
       <tbody id="rows"></tbody>
     </table>
   <h2 style="margin-top:32px;font-size:1.1rem">📱 YouTube Shorts</h2>
   <table>
-    <thead><tr><th>Channel</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Active</th><th>Views</th></tr></thead>
+    <thead><tr><th>Channel</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th></tr></thead>
     <tbody id="shorts-rows"></tbody>
   </table>
 
@@ -92,6 +92,7 @@
           <td><a href="https://youtu.be/${v.video_id}" target="_blank">${v.video_id}</a></td>
           <td><span class="pill">${v.ab_order}</span></td>
           <td><span class="pill ok">Cover ${v.active_cover}</span></td>
+          <td><span class="pill">${v.pub_status || '-'}</span></td>
           <td>${v.views}</td>
         </tr>
       `).join('');
@@ -117,6 +118,7 @@
             <td><a href="https://youtube.com/shorts/${s.video_id}" target="_blank">${s.video_id}</a></td>
             <td><span class="pill">${s.ab_order}</span></td>
             <td><span class="pill ok">Cover ${s.active_cover}</span></td>
+            <td><span class="pill">${s.pub_status || '-'}</span></td>
             <td>${s.views}</td>
           </tr>
         `).join('');

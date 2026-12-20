@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:42:32+00:00",
+  "generated_at": "2026-12-20T14:43:01+00:00",
   "summary": {
     "total_videos": 15,
     "total_views": 34,
@@ -62,7 +62,7 @@
   },
   "shorts_summary": {
     "total_shorts": 23,
-    "total_views": 1466
+    "total_views": 1467
   },
   "videos": [
     {
@@ -71,6 +71,7 @@
       "video_id": "rPhC0uwnpwg",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 10
     },
     {
@@ -79,6 +80,7 @@
       "video_id": "obGsimynAl0",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Published",
       "views": 0
     },
     {
@@ -87,6 +89,7 @@
       "video_id": "2qRApbFpVg8",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -95,6 +98,7 @@
       "video_id": "dUWbp8vCRdc",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-20)",
       "views": 0
     },
     {
@@ -103,6 +107,7 @@
       "video_id": "eJTQK19TXhI",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 0
     },
     {
@@ -111,6 +116,7 @@
       "video_id": "PSUAGLCj3jg",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 2
     },
     {
@@ -119,6 +125,7 @@
       "video_id": "xNKHbn5lxhI",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-20)",
       "views": 0
     },
     {
@@ -127,6 +134,7 @@
       "video_id": "qXkLsYUxhFc",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -135,6 +143,7 @@
       "video_id": "xvSd1lM-I50",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -143,6 +152,7 @@
       "video_id": "GQWBNJ6uZ6M",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 4
     },
     {
@@ -151,6 +161,7 @@
       "video_id": "U5CNSQ5WcrI",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 2
     },
     {
@@ -159,6 +170,7 @@
       "video_id": "NZYA7znPbl8",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 4
     },
     {
@@ -167,6 +179,7 @@
       "video_id": "g9kBrrx6s3E",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 3
     },
     {
@@ -175,6 +188,7 @@
       "video_id": "k80jnGclPX4",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 9
     },
     {
@@ -183,6 +197,7 @@
       "video_id": "9qr_tn3SAYA",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 0
     }
   ],
@@ -194,6 +209,7 @@
       "video_id": "VMjGWi85ck8",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Published",
       "views": 16
     },
     {
@@ -203,6 +219,7 @@
       "video_id": "kwnqkrspftE",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 317
     },
     {
@@ -212,6 +229,7 @@
       "video_id": "y9BRco1z1os",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Published",
       "views": 265
     },
     {
@@ -221,6 +239,7 @@
       "video_id": "N1DH3C7X5XM",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 0
     },
     {
@@ -230,6 +249,7 @@
       "video_id": "zZ4nPYANMBE",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 326
     },
     {
@@ -239,6 +259,7 @@
       "video_id": "VYwBZ8ZWEng",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Published",
       "views": 268
     },
     {
@@ -248,6 +269,7 @@
       "video_id": "PhXXZZeDauw",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 59
     },
     {
@@ -257,7 +279,8 @@
       "video_id": "HixXABDJXgg",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 215
+      "pub_status": "Published",
+      "views": 216
     },
     {
       "channel": "his_word_in_rhythm",
@@ -266,6 +289,7 @@
       "video_id": "pzBuCb7KXfI",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 0
     },
     {
@@ -275,6 +299,7 @@
       "video_id": "CDLIeeEJ9LY",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Published",
       "views": 0
     },
     {
@@ -284,6 +309,7 @@
       "video_id": "uX-IYH0l5RA",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
       "views": 0
     },
     {
@@ -293,6 +319,7 @@
       "video_id": "5eLknZc8304",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -302,6 +329,7 @@
       "video_id": "bJLJ9SU58KQ",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -311,6 +339,7 @@
       "video_id": "Qbdt6H-OlSI",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -320,6 +349,7 @@
       "video_id": "_kCTg8EXXX8",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -329,6 +359,7 @@
       "video_id": "vNfPrl7WjHs",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -338,6 +369,7 @@
       "video_id": "Hv4k-3RpBAw",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -347,6 +379,7 @@
       "video_id": "EWjB4CVBFTc",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -356,6 +389,7 @@
       "video_id": "k7eVxmm46tY",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
       "views": 0
     },
     {
@@ -365,6 +399,7 @@
       "video_id": "WL8sG9-eWSQ",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-22)",
       "views": 0
     },
     {
@@ -374,6 +409,7 @@
       "video_id": "qsNC_rOJO78",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-22)",
       "views": 0
     },
     {
@@ -383,6 +419,7 @@
       "video_id": "GOmsCZRFjbs",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-22)",
       "views": 0
     },
     {
@@ -392,6 +429,7 @@
       "video_id": "_2L3skR4Rqg",
       "ab_order": "BA",
       "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-22)",
       "views": 0
     }
   ],
