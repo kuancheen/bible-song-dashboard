@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T14:43:01+00:00",
+  "generated_at": "2026-12-20T21:00:07+00:00",
   "summary": {
-    "total_videos": 15,
-    "total_views": 34,
-    "phase_1": 15,
+    "total_videos": 31,
+    "total_views": 39,
+    "phase_1": 31,
     "phase_2": 0
   },
   "battle_shorts": [
@@ -61,8 +61,8 @@
     "total_battles": 7
   },
   "shorts_summary": {
-    "total_shorts": 23,
-    "total_views": 1467
+    "total_shorts": 22,
+    "total_views": 1643
   },
   "videos": [
     {
@@ -98,7 +98,7 @@
       "video_id": "dUWbp8vCRdc",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-20)",
+      "pub_status": "Published",
       "views": 0
     },
     {
@@ -107,6 +107,33 @@
       "video_id": "eJTQK19TXhI",
       "ab_order": "AB",
       "active_cover": "A",
+      "pub_status": "Published",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm_kids",
+      "title": "01:001:02.01 Genesis 1:9-14 God Makes the World",
+      "video_id": "nz3vEf3PhNE",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word",
+      "title": "01:001:02.01 Genesis 1:9-14 Gathered Waters Green Earth",
+      "video_id": "xlT_Z6cQraw",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-21)",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word_kids",
+      "title": "01:001:02.01 Genesis 1:9-14 Land and Lights Shine Bright",
+      "video_id": "X9kfg3FfkpU",
+      "ab_order": "BA",
+      "active_cover": "B",
       "pub_status": "Published",
       "views": 0
     },
@@ -125,13 +152,49 @@
       "video_id": "xNKHbn5lxhI",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-20)",
+      "pub_status": "Published",
       "views": 0
     },
     {
       "channel": "songs_from_his_word",
       "title": "19:001:01.01 Psalms 1:1-6 Rooted By The River",
-      "video_id": "qXkLsYUxhFc",
+      "video_id": "fJy9ZGvh1zY",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-22)",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word_kids",
+      "title": "19:001:01.01 Psalms 1:1-6 The Happy Tree Song",
+      "video_id": "_Y-9SS_6GMs",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-22)",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
+      "video_id": "YWczNDXlfoI",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published",
+      "views": 3
+    },
+    {
+      "channel": "his_word_in_rhythm_kids",
+      "title": "19:002:01.01 Psalms 2:1-9 God's Warning",
+      "video_id": "7NuaWxhpJ0o",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word",
+      "title": "19:002:01.01 Psalms 2:1-9 Crown of Holy Zion",
+      "video_id": "bYJwNT6Ld1E",
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Scheduled (2026-12-21)",
@@ -139,8 +202,8 @@
     },
     {
       "channel": "songs_from_his_word_kids",
-      "title": "19:001:01.01 Psalms 1:1-6 The Happy Tree Song",
-      "video_id": "xvSd1lM-I50",
+      "title": "19:002:01.01 Psalms 2:1-9 Gods Chosen King",
+      "video_id": "zQZr8t9lOac",
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Scheduled (2026-12-21)",
@@ -156,6 +219,33 @@
       "views": 4
     },
     {
+      "channel": "his_word_in_rhythm_kids",
+      "title": "23:001:01.01 Isaiah 1:1-5 Bible Story: Isaiah 1:1-5",
+      "video_id": "Ya6Td5ve5t8",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-22)",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word",
+      "title": "23:001:01.01 Isaiah 1:1-5 Heavens Listen and Earth Weep",
+      "video_id": "VZ95dFSMowg",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-22)",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word_kids",
+      "title": "23:001:01.01 Isaiah 1:1-5 Listening to God's Big Love",
+      "video_id": "LiWi_2a2D_c",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-22)",
+      "views": 0
+    },
+    {
       "channel": "his_word_in_rhythm",
       "title": "40:001:01.01 Matthew 1:1-8 Passage from Matthew 1:1-8",
       "video_id": "U5CNSQ5WcrI",
@@ -165,6 +255,33 @@
       "views": 2
     },
     {
+      "channel": "his_word_in_rhythm_kids",
+      "title": "40:001:01.01 Matthew 1:1-8 Bible Story: Matthew 1:1-8",
+      "video_id": "YKAyace1w08",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-22)",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word",
+      "title": "40:001:01.01 Matthew 1:1-8 The Tapestry of Grace",
+      "video_id": "zj3Zx3n-4GM",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2026-12-22)",
+      "views": 0
+    },
+    {
+      "channel": "songs_from_his_word_kids",
+      "title": "40:001:01.01 Matthew 1:1-8 God Keeps Every Promise",
+      "video_id": "rA0W5Sg_TAo",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-22)",
+      "views": 0
+    },
+    {
       "channel": "his_word_in_rhythm",
       "title": "HWIR: 01:001:01.02 Genesis 1:1-8 The Formation of Heaven and Earth",
       "video_id": "NZYA7znPbl8",
@@ -172,6 +289,24 @@
       "active_cover": "A",
       "pub_status": "Published",
       "views": 4
+    },
+    {
+      "channel": "his_word_in_rhythm_kids",
+      "title": "HWIRK: 01:001:01.02 Genesis 1:1-8 God Makes the World",
+      "video_id": "UUGKTFWnfv8",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2026-12-22)",
+      "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "HWIR: 01:001:02.02 Genesis 1:9-14 The Formation of Heaven and Earth",
+      "video_id": "Y-rtmKNOthA",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published",
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm",
@@ -199,6 +334,15 @@
       "active_cover": "A",
       "pub_status": "Published",
       "views": 0
+    },
+    {
+      "channel": "his_word_in_rhythm",
+      "title": "HWIR: 19:002:01.02 Psalms 2:1-9 The Righteous Judgment of God",
+      "video_id": "yUObT-cNOak",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published",
+      "views": 0
     }
   ],
   "shorts": [
@@ -210,7 +354,7 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 16
+      "views": 18
     },
     {
       "channel": "his_word_in_rhythm",
@@ -220,7 +364,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 317
+      "views": 316
     },
     {
       "channel": "his_word_in_rhythm",
@@ -230,7 +374,7 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 265
+      "views": 266
     },
     {
       "channel": "his_word_in_rhythm_kids",
@@ -250,7 +394,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 326
+      "views": 463
     },
     {
       "channel": "his_word_in_rhythm",
@@ -260,7 +404,7 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 268
+      "views": 294
     },
     {
       "channel": "his_word_in_rhythm",
@@ -270,7 +414,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 59
+      "views": 57
     },
     {
       "channel": "his_word_in_rhythm",
@@ -280,7 +424,7 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 216
+      "views": 227
     },
     {
       "channel": "his_word_in_rhythm",
@@ -360,7 +504,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Scheduled (2026-12-21)",
-      "views": 0
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm",
@@ -414,16 +558,6 @@
     },
     {
       "channel": "songs_from_his_word",
-      "title": "19:001:01.01 Psalms 1:1-6 Rooted By The River",
-      "duration_s": 25.4,
-      "video_id": "GOmsCZRFjbs",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-22)",
-      "views": 0
-    },
-    {
-      "channel": "songs_from_his_word",
       "title": "01:001:02.01 Genesis 1:9-14 Gathered Waters Green Earth",
       "duration_s": 23.0,
       "video_id": "_2L3skR4Rqg",
@@ -459,37 +593,37 @@
     "long_form": [
       {
         "code": "HWIR",
-        "total": 5644,
-        "ready_for_suno": 5353,
-        "suno_submitted": 18,
+        "total": 5645,
+        "ready_for_suno": 5352,
+        "suno_submitted": 20,
         "audio_ready": 0,
         "rendered": 14,
-        "yt_uploaded": 5,
-        "yt_enriched": 9,
+        "yt_uploaded": 2,
+        "yt_enriched": 12,
         "failed": 0,
         "cancelled": 245
       },
       {
         "code": "HWIRK",
-        "total": 5644,
-        "ready_for_suno": 5354,
-        "suno_submitted": 8,
-        "audio_ready": 19,
-        "rendered": 14,
-        "yt_uploaded": 2,
-        "yt_enriched": 2,
+        "total": 5645,
+        "ready_for_suno": 5352,
+        "suno_submitted": 12,
+        "audio_ready": 17,
+        "rendered": 11,
+        "yt_uploaded": 1,
+        "yt_enriched": 7,
         "failed": 0,
         "cancelled": 245
       },
       {
         "code": "SFHW",
-        "total": 5645,
-        "ready_for_suno": 5355,
-        "suno_submitted": 8,
+        "total": 5646,
+        "ready_for_suno": 5354,
+        "suno_submitted": 10,
         "audio_ready": 18,
-        "rendered": 14,
-        "yt_uploaded": 2,
-        "yt_enriched": 2,
+        "rendered": 12,
+        "yt_uploaded": 0,
+        "yt_enriched": 6,
         "failed": 0,
         "cancelled": 246
       },
@@ -499,9 +633,9 @@
         "ready_for_suno": 5355,
         "suno_submitted": 8,
         "audio_ready": 18,
-        "rendered": 14,
-        "yt_uploaded": 2,
-        "yt_enriched": 2,
+        "rendered": 12,
+        "yt_uploaded": 0,
+        "yt_enriched": 6,
         "failed": 0,
         "cancelled": 246
       }
@@ -518,27 +652,27 @@
       },
       {
         "code": "HWIRK",
-        "total": 4,
+        "total": 6,
         "audio_cut": 0,
-        "rendered": 0,
+        "rendered": 2,
         "yt_uploaded": 0,
         "yt_enriched": 4,
         "failed": 0
       },
       {
         "code": "SFHW",
-        "total": 4,
+        "total": 5,
         "audio_cut": 0,
-        "rendered": 1,
+        "rendered": 3,
         "yt_uploaded": 0,
-        "yt_enriched": 3,
+        "yt_enriched": 2,
         "failed": 0
       },
       {
         "code": "SFHWK",
-        "total": 4,
+        "total": 5,
         "audio_cut": 0,
-        "rendered": 0,
+        "rendered": 1,
         "yt_uploaded": 0,
         "yt_enriched": 4,
         "failed": 0
@@ -585,9 +719,9 @@
       "segment_id": "01:001:01",
       "code": "HWIRK",
       "p01": "22 (yt_enriched)",
-      "p02": "22509 (audio_ready)",
+      "p02": "22509 (yt_enriched)",
       "s01": "4 (yt_enriched)",
-      "s02": "\u2014",
+      "s02": "27 (rendered)",
       "battle": "\u2014"
     },
     {
@@ -626,7 +760,7 @@
       "code": "SFHW",
       "p01": "10291 (yt_enriched)",
       "p02": "22518 (audio_ready)",
-      "s01": "24 (yt_enriched)",
+      "s01": "24 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -644,9 +778,9 @@
       "sched": 3,
       "segment_id": "23:001:01",
       "code": "HWIRK",
-      "p01": "12426 (rendered)",
+      "p01": "12426 (yt_enriched)",
       "p02": "22521 (audio_ready)",
-      "s01": "\u2014",
+      "s01": "28 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -654,9 +788,9 @@
       "sched": 3,
       "segment_id": "23:001:01",
       "code": "SFHW",
-      "p01": "12427 (rendered)",
+      "p01": "12427 (yt_enriched)",
       "p02": "22522 (audio_ready)",
-      "s01": "\u2014",
+      "s01": "29 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -664,9 +798,9 @@
       "sched": 3,
       "segment_id": "23:001:01",
       "code": "SFHWK",
-      "p01": "12428 (rendered)",
+      "p01": "12428 (yt_enriched)",
       "p02": "22523 (audio_ready)",
-      "s01": "\u2014",
+      "s01": "30 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -674,7 +808,7 @@
       "sched": 4,
       "segment_id": "40:001:01",
       "code": "HWIRK",
-      "p01": "17178 (rendered)",
+      "p01": "17178 (yt_enriched)",
       "p02": "22525 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -684,7 +818,7 @@
       "sched": 4,
       "segment_id": "40:001:01",
       "code": "SFHW",
-      "p01": "17179 (rendered)",
+      "p01": "17179 (yt_enriched)",
       "p02": "22526 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -694,7 +828,7 @@
       "sched": 4,
       "segment_id": "40:001:01",
       "code": "SFHWK",
-      "p01": "17180 (rendered)",
+      "p01": "17180 (yt_enriched)",
       "p02": "22527 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -704,7 +838,7 @@
       "sched": 5,
       "segment_id": "01:001:02",
       "code": "HWIRK",
-      "p01": "26 (yt_uploaded)",
+      "p01": "26 (yt_enriched)",
       "p02": "22513 (audio_ready)",
       "s01": "11 (yt_enriched)",
       "s02": "\u2014",
@@ -714,7 +848,7 @@
       "sched": 5,
       "segment_id": "01:001:02",
       "code": "SFHW",
-      "p01": "27 (yt_uploaded)",
+      "p01": "27 (yt_enriched)",
       "p02": "22514 (audio_ready)",
       "s01": "25 (yt_enriched)",
       "s02": "\u2014",
@@ -724,7 +858,7 @@
       "sched": 5,
       "segment_id": "01:001:02",
       "code": "SFHWK",
-      "p01": "28 (yt_uploaded)",
+      "p01": "28 (yt_enriched)",
       "p02": "22515 (audio_ready)",
       "s01": "15 (yt_enriched)",
       "s02": "\u2014",
@@ -734,8 +868,8 @@
       "sched": 6,
       "segment_id": "19:002:01",
       "code": "HWIR",
-      "p01": "10293 (yt_uploaded)",
-      "p02": "22528 (yt_uploaded)",
+      "p01": "10293 (yt_enriched)",
+      "p02": "22528 (yt_enriched)",
       "s01": "17 (yt_enriched)",
       "s02": "20 (yt_enriched)",
       "battle": "#0006 (rendered)"
@@ -744,7 +878,7 @@
       "sched": 6,
       "segment_id": "19:002:01",
       "code": "HWIRK",
-      "p01": "10294 (yt_uploaded)",
+      "p01": "10294 (yt_enriched)",
       "p02": "22529 (audio_ready)",
       "s01": "18 (yt_enriched)",
       "s02": "\u2014",
@@ -754,7 +888,7 @@
       "sched": 6,
       "segment_id": "19:002:01",
       "code": "SFHW",
-      "p01": "10295 (yt_uploaded)",
+      "p01": "10295 (yt_enriched)",
       "p02": "22530 (audio_ready)",
       "s01": "26 (rendered)",
       "s02": "\u2014",
@@ -764,7 +898,7 @@
       "sched": 6,
       "segment_id": "19:002:01",
       "code": "SFHWK",
-      "p01": "10296 (yt_uploaded)",
+      "p01": "10296 (yt_enriched)",
       "p02": "22531 (audio_ready)",
       "s01": "19 (yt_enriched)",
       "s02": "\u2014",
@@ -784,7 +918,7 @@
       "sched": 7,
       "segment_id": "23:001:02",
       "code": "HWIRK",
-      "p01": "12430 (rendered)",
+      "p01": "12430 (yt_uploaded)",
       "p02": "22533 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -984,8 +1118,8 @@
       "sched": 12,
       "segment_id": "40:001:03",
       "code": "HWIRK",
-      "p01": "\u2014",
-      "p02": "22553 (audio_ready)",
+      "p01": "17186 (suno_submitted)",
+      "p02": "22553 (suno_submitted)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1429,18 +1563,41 @@
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
+    },
+    {
+      "sched": 26,
+      "segment_id": "19:005:01",
+      "code": "HWIR",
+      "p01": "10313 (suno_submitted)",
+      "p02": "22606 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 26,
+      "segment_id": "19:005:01",
+      "code": "HWIRK",
+      "p01": "10314 (suno_submitted)",
+      "p02": "22607 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 26,
+      "segment_id": "19:005:01",
+      "code": "SFHW",
+      "p01": "10315 (suno_submitted)",
+      "p02": "22608 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
     }
   ],
   "pipeline_peek": {
     "long_form": {
       "ready_for_suno": [
-        {
-          "code": "HWIRK",
-          "id": 17186,
-          "title": "40:001:03.01 Matthew 1:18-25 Bible Story: Matthew 1:18-25",
-          "suno_clip_id": null,
-          "youtube_video_id": null
-        },
         {
           "code": "SFHW",
           "id": 17187,
@@ -1468,6 +1625,13 @@
           "title": "SFHWK: 40:001:03.02 Matthew 1:18-25 God With Us Today",
           "suno_clip_id": null,
           "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 10316,
+          "title": "19:005:01.01 Psalms 5:1-7 Morning Prayer Joy",
+          "suno_clip_id": null,
+          "youtube_video_id": null
         }
       ],
       "suno_submitted": [
@@ -1479,10 +1643,24 @@
           "youtube_video_id": null
         },
         {
+          "code": "HWIRK",
+          "id": 17186,
+          "title": "40:001:03.01 Matthew 1:18-25 Bible Story: Matthew 1:18-25",
+          "suno_clip_id": "580de913-78c4-4bae-8675-af7935c9e1c9",
+          "youtube_video_id": null
+        },
+        {
           "code": "HWIR",
           "id": 22552,
           "title": "HWIR: 40:001:03.02 Matthew 1:18-25 Passage from Matthew 1:18-25",
           "suno_clip_id": "2ababfbe-5aa9-4b24-bfaa-02cdbdaf567b",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIRK",
+          "id": 22553,
+          "title": "HWIRK: 40:001:03.02 Matthew 1:18-25 Bible Story: Matthew 1:18-25",
+          "suno_clip_id": "c88c1851-2688-433a-8217-ff6ea4227b08",
           "youtube_video_id": null
         },
         {
@@ -1491,56 +1669,42 @@
           "title": "01:001:05.01 Genesis 1:27-31 Praise and Adoration to the Lord",
           "suno_clip_id": "68dacb26-d193-4ab4-8ef2-cb10b1eb9000",
           "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 22572,
-          "title": "HWIR: 01:001:05.02 Genesis 1:27-31 Praise and Adoration to the Lord",
-          "suno_clip_id": "c9e22593-89bc-49fa-bdfb-28bd44ce7d11",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 10305,
-          "title": "19:004:01.01 Psalms 4:1-8 The Formation of Heaven and Earth",
-          "suno_clip_id": "9d221e25-e7f9-4e22-8a1c-cbfb88bb3fab",
-          "youtube_video_id": null
         }
       ],
       "rendered": [
         {
-          "code": "HWIRK",
-          "id": 12426,
-          "title": "23:001:01.01 Isaiah 1:1-5 Bible Story: Isaiah 1:1-5",
-          "suno_clip_id": "8fe85640-a21e-45a0-b720-85235273e32d",
-          "youtube_video_id": null
-        },
-        {
           "code": "SFHW",
-          "id": 12427,
-          "title": "23:001:01.01 Isaiah 1:1-5 Heavens Listen and Earth Weep",
-          "suno_clip_id": "23a30355-f1e6-4652-92fa-f84298a937d3",
+          "id": 12431,
+          "title": "23:001:02.01 Isaiah 1:6-10 Mercy Amid The Ruins",
+          "suno_clip_id": "5720421a-828d-4b8b-a037-2352a92b8bbc",
           "youtube_video_id": null
         },
         {
           "code": "SFHWK",
-          "id": 12428,
-          "title": "23:001:01.01 Isaiah 1:1-5 Listening to God's Big Love",
-          "suno_clip_id": "e281c300-5a54-4c6e-a8af-e5ce67fe797d",
+          "id": 12432,
+          "title": "23:001:02.01 Isaiah 1:6-10 Safe in Gods Great Love",
+          "suno_clip_id": "5de331f2-6cdc-4166-a97d-47a6a06163cc",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 17181,
+          "title": "40:001:02.01 Matthew 1:9-17 Passage from Matthew 1:9-17",
+          "suno_clip_id": "48be3093-4427-41ca-a448-ac085b465f76",
           "youtube_video_id": null
         },
         {
           "code": "HWIRK",
-          "id": 17178,
-          "title": "40:001:01.01 Matthew 1:1-8 Bible Story: Matthew 1:1-8",
-          "suno_clip_id": "b1c8f21f-e1f1-405a-aef2-16fd15b6c490",
+          "id": 17182,
+          "title": "40:001:02.01 Matthew 1:9-17 Bible Story: Matthew 1:9-17",
+          "suno_clip_id": "66334851-2005-4224-bea0-92509c94ef8e",
           "youtube_video_id": null
         },
         {
           "code": "SFHW",
-          "id": 17179,
-          "title": "40:001:01.01 Matthew 1:1-8 The Tapestry of Grace",
-          "suno_clip_id": "90278531-9cb3-4a88-8fc6-2f086078a84e",
+          "id": 17183,
+          "title": "40:001:02.01 Matthew 1:9-17 The Ledger of Grace",
+          "suno_clip_id": "5951cb3e-c31a-48da-82a3-eae4a04d476a",
           "youtube_video_id": null
         }
       ],
@@ -1553,12 +1717,21 @@
           "youtube_video_id": "P3Eg7xYtIpo"
         },
         {
+          "code": "HWIRK",
+          "id": 12430,
+          "title": "23:001:02.01 Isaiah 1:6-10 God's Warning",
+          "suno_clip_id": "2b59c885-4d4b-4b47-99dd-60bf547f9172",
+          "youtube_video_id": "Nx76wuEyuew"
+        },
+        {
           "code": "HWIR",
           "id": 12429,
           "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
           "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
           "youtube_video_id": "4djqHoRWAVI"
-        },
+        }
+      ],
+      "yt_enriched": [
         {
           "code": "HWIR",
           "id": 22528,
@@ -1579,43 +1752,20 @@
           "title": "19:002:01.01 Psalms 2:1-9 Crown of Holy Zion",
           "suno_clip_id": "2d58c1cf-ad60-49c1-9978-270d67c8fb0d",
           "youtube_video_id": "bYJwNT6Ld1E"
-        }
-      ],
-      "yt_enriched": [
+        },
         {
-          "code": "HWIR",
-          "id": 25,
-          "title": "01:001:02.01 Genesis 1:9-14 The Formation of Heaven and Earth",
-          "suno_clip_id": "5e6d2b9e-0b90-474c-834b-93c811f4e00a",
-          "youtube_video_id": "eJTQK19TXhI"
+          "code": "HWIRK",
+          "id": 10294,
+          "title": "19:002:01.01 Psalms 2:1-9 God's Warning",
+          "suno_clip_id": "9159a95d-63c5-4f53-98c2-6f2303191274",
+          "youtube_video_id": "7NuaWxhpJ0o"
         },
         {
           "code": "HWIR",
-          "id": 22524,
-          "title": "HWIR: 40:001:01.02 Matthew 1:1-8 Passage from Matthew 1:1-8",
-          "suno_clip_id": "b7118549-ec34-4936-beca-5bac685bdfc8",
-          "youtube_video_id": "9qr_tn3SAYA"
-        },
-        {
-          "code": "HWIR",
-          "id": 17177,
-          "title": "40:001:01.01 Matthew 1:1-8 Passage from Matthew 1:1-8",
-          "suno_clip_id": "7325b566-5ce5-459b-9e72-02d89fe4f27b",
-          "youtube_video_id": "U5CNSQ5WcrI"
-        },
-        {
-          "code": "HWIR",
-          "id": 22520,
-          "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
-          "suno_clip_id": "a469ea97-a313-4de8-84c6-d9d941494020",
-          "youtube_video_id": "k80jnGclPX4"
-        },
-        {
-          "code": "HWIR",
-          "id": 12425,
-          "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
-          "suno_clip_id": "1a2ebf30-5f58-414a-a570-775d3e6d4090",
-          "youtube_video_id": "GQWBNJ6uZ6M"
+          "id": 10293,
+          "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
+          "suno_clip_id": "18c917a7-e25a-4e43-a2ee-8618569497af",
+          "youtube_video_id": "YWczNDXlfoI"
         }
       ]
     },
@@ -1623,24 +1773,38 @@
       "audio_cut": [],
       "rendered": [
         {
+          "code": "HWIRK",
+          "id": 27,
+          "title": "HWIRK: 01:001:01.02 Genesis 1:1-8 God Makes the World",
+          "suno_clip_id": "ded5aff6-2799-4f3d-86d8-512d842ca81a",
+          "youtube_video_id": null
+        },
+        {
           "code": "SFHW",
-          "id": 26,
-          "title": "19:002:01.01 Psalms 2:1-9 Crown of Holy Zion",
-          "suno_clip_id": "2d58c1cf-ad60-49c1-9978-270d67c8fb0d",
+          "id": 24,
+          "title": "19:001:01.01 Psalms 1:1-6 Rooted By The River",
+          "suno_clip_id": "f9f5cce0-c79d-46f9-9b40-26ace07d1638",
           "youtube_video_id": null
         },
         {
-          "code": "HWIR",
-          "id": 21,
-          "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
-          "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
+          "code": "HWIRK",
+          "id": 28,
+          "title": "23:001:01.01 Isaiah 1:1-5 Bible Story: Isaiah 1:1-5",
+          "suno_clip_id": "8fe85640-a21e-45a0-b720-85235273e32d",
           "youtube_video_id": null
         },
         {
-          "code": "HWIR",
-          "id": 22,
-          "title": "HWIR: 23:001:02.02 Isaiah 1:6-10 The Righteous Judgment of God",
-          "suno_clip_id": "8ce2d3a6-d01e-44e6-9795-86159941d4b4",
+          "code": "SFHW",
+          "id": 29,
+          "title": "23:001:01.01 Isaiah 1:1-5 Heavens Listen and Earth Weep",
+          "suno_clip_id": "23a30355-f1e6-4652-92fa-f84298a937d3",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 30,
+          "title": "23:001:01.01 Isaiah 1:1-5 Listening to God's Big Love",
+          "suno_clip_id": "e281c300-5a54-4c6e-a8af-e5ce67fe797d",
           "youtube_video_id": null
         }
       ],
