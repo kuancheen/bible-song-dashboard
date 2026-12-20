@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T13:45:53+00:00",
+  "generated_at": "2026-12-20T14:28:31+00:00",
   "summary": {
     "total_videos": 15,
-    "total_views": 0,
+    "total_views": 34,
     "phase_1": 15,
     "phase_2": 0
   },
@@ -62,7 +62,7 @@
   },
   "shorts_summary": {
     "total_shorts": 23,
-    "total_views": 0
+    "total_views": 1467
   },
   "videos": [
     {
@@ -71,7 +71,7 @@
       "video_id": "rPhC0uwnpwg",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 10
     },
     {
       "channel": "his_word_in_rhythm_kids",
@@ -111,7 +111,7 @@
       "video_id": "PSUAGLCj3jg",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm_kids",
@@ -143,7 +143,7 @@
       "video_id": "GQWBNJ6uZ6M",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 4
     },
     {
       "channel": "his_word_in_rhythm",
@@ -151,7 +151,7 @@
       "video_id": "U5CNSQ5WcrI",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 2
     },
     {
       "channel": "his_word_in_rhythm",
@@ -159,7 +159,7 @@
       "video_id": "NZYA7znPbl8",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 4
     },
     {
       "channel": "his_word_in_rhythm",
@@ -167,7 +167,7 @@
       "video_id": "g9kBrrx6s3E",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 3
     },
     {
       "channel": "his_word_in_rhythm",
@@ -175,7 +175,7 @@
       "video_id": "k80jnGclPX4",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 9
     },
     {
       "channel": "his_word_in_rhythm",
@@ -194,7 +194,7 @@
       "video_id": "VMjGWi85ck8",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 0
+      "views": 16
     },
     {
       "channel": "his_word_in_rhythm",
@@ -203,7 +203,7 @@
       "video_id": "kwnqkrspftE",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 317
     },
     {
       "channel": "his_word_in_rhythm",
@@ -212,7 +212,7 @@
       "video_id": "y9BRco1z1os",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 0
+      "views": 265
     },
     {
       "channel": "his_word_in_rhythm_kids",
@@ -230,7 +230,7 @@
       "video_id": "zZ4nPYANMBE",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 326
     },
     {
       "channel": "his_word_in_rhythm",
@@ -239,7 +239,7 @@
       "video_id": "VYwBZ8ZWEng",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 0
+      "views": 268
     },
     {
       "channel": "his_word_in_rhythm",
@@ -248,7 +248,7 @@
       "video_id": "PhXXZZeDauw",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0
+      "views": 59
     },
     {
       "channel": "his_word_in_rhythm",
@@ -257,7 +257,7 @@
       "video_id": "HixXABDJXgg",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 0
+      "views": 216
     },
     {
       "channel": "his_word_in_rhythm",
@@ -448,8 +448,8 @@
         "total": 5645,
         "ready_for_suno": 5355,
         "suno_submitted": 8,
-        "audio_ready": 19,
-        "rendered": 13,
+        "audio_ready": 18,
+        "rendered": 14,
         "yt_uploaded": 2,
         "yt_enriched": 2,
         "failed": 0,
@@ -1216,7 +1216,7 @@
       "sched": 20,
       "segment_id": "40:002:01",
       "code": "SFHW",
-      "p01": "17195 (audio_ready)",
+      "p01": "17195 (rendered)",
       "p02": "22586 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
