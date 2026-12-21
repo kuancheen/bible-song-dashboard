@@ -18,8 +18,18 @@
     th, td { padding:10px 12px; text-align:left; border-bottom:1px solid #243044; font-size:0.88rem; }
     th { color:var(--muted); font-weight:600; }
     a { color:var(--accent); text-decoration:none; }
-    .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:0.75rem; background:#1f2a3d; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:0.75rem; font-weight:600; background:#1f2a3d; border:1px solid #334155; color:var(--text); }
     .pill.ok { color:var(--ok); }
+    .pill.cover-a { background:#0f2e1d; border-color:#2ea043; color:#7ee787; }
+    .pill.cover-b { background:#2e210b; border-color:#d29922; color:#f2cc60; }
+    .pill.ch-hwir { background:#0c2d48; border-color:#388bfd; color:#79c0ff; }
+    .pill.ch-hwirk { background:#271a45; border-color:#8957e5; color:#d2a8ff; }
+    .pill.ch-sfhw { background:#0b2f36; border-color:#2dd4bf; color:#5eead4; }
+    .pill.ch-sfhwk { background:#3b1427; border-color:#db61a2; color:#ff9bce; }
+    .table-wrap { overflow-x:auto; max-width:100%; }
+    @media (forced-colors: active) {
+      .pill { border:1px solid CanvasText; color:CanvasText; background:Canvas; }
+    }
   </style>
 </head>
 <body>
@@ -85,13 +95,18 @@
         ['Battle Shorts', (d.battle_summary && d.battle_summary.total_battles) || 0],
         ['Shorts Views', (d.shorts_summary && d.shorts_summary.total_views) || 0],
       ].map(([k,v]) => `<div class="card"><div class="label">${k}</div><div class="val">${v}</div></div>`).join('');
+      const chPill = c => `<span class="pill ch-${String(c || '').toLowerCase()}">${c}</span>`;
+      const coverPill = cov => {
+        const c = String(cov || 'A').toUpperCase();
+        return `<span class="pill ${c === 'B' ? 'cover-b' : 'cover-a'}">Cover ${c}</span>`;
+      };
       document.getElementById('rows').innerHTML = d.videos.map(v => `
         <tr>
-          <td>${v.channel}</td>
+          <td>${chPill(v.channel)}</td>
           <td>${v.title}</td>
           <td><a href="https://youtu.be/${v.video_id}" target="_blank">${v.video_id}</a></td>
           <td><span class="pill">${v.ab_order}</span></td>
-          <td><span class="pill ok">Cover ${v.active_cover}</span></td>
+          <td>${coverPill(v.active_cover)}</td>
           <td><span class="pill">${v.pub_status || '-'}</span></td>
           <td>${v.views}</td>
         </tr>
@@ -100,13 +115,13 @@
       if (battleEl && d.battle_shorts) {
         battleEl.innerHTML = d.battle_shorts.map(b => `
           <tr>
-            <td>${b.channel}</td>
+            <td>${chPill(b.channel)}</td>
             <td>#${String(b.battle_number).padStart(4, '0')}</td>
             <td>${b.segment_id}</td>
             <td>${b.status}</td>
             <td>${b.youtube_video_id ? `<a href="https://youtube.com/shorts/${b.youtube_video_id}" target="_blank">${b.youtube_video_id}</a>` : '-'}</td>
             <td><span class="pill">${b.ab_order || 'AB'}</span></td>
-            <td><span class="pill ok">Cover ${b.active_cover || 'A'}</span></td>
+            <td>${coverPill(b.active_cover)}</td>
             <td><span class="pill">${b.pub_status || '-'}</span></td>
             <td>${b.views ?? 0}</td>
           </tr>
@@ -116,12 +131,12 @@
       if (shortsEl && d.shorts) {
         shortsEl.innerHTML = d.shorts.map(s => `
           <tr>
-            <td>${s.channel}</td>
+            <td>${chPill(s.channel)}</td>
             <td>${s.title}</td>
             <td>${s.duration_s}s</td>
             <td><a href="https://youtube.com/shorts/${s.video_id}" target="_blank">${s.video_id}</a></td>
             <td><span class="pill">${s.ab_order}</span></td>
-            <td><span class="pill ok">Cover ${s.active_cover}</span></td>
+            <td>${coverPill(s.active_cover)}</td>
             <td><span class="pill">${s.pub_status || '-'}</span></td>
             <td>${s.views}</td>
           </tr>
@@ -135,15 +150,15 @@
       if (d.db_status) {
         const lf = d.db_status.long_form || [];
         document.getElementById('db-lf-rows').innerHTML = lf.map(r => `
-          <tr><td><b>${r.code}</b></td><td>${r.ready_for_suno}</td><td>${r.suno_submitted}</td><td>${r.audio_ready}</td><td>${r.rendered}</td><td>${r.yt_uploaded}</td><td>${r.yt_enriched}</td><td>${r.failed}</td><td>${r.cancelled}</td><td><b>${r.total}</b></td></tr>
+          <tr><td>${chPill(r.code)}</td><td>${r.ready_for_suno}</td><td>${r.suno_submitted}</td><td>${r.audio_ready}</td><td>${r.rendered}</td><td>${r.yt_uploaded}</td><td>${r.yt_enriched}</td><td>${r.failed}</td><td>${r.cancelled}</td><td><b>${r.total}</b></td></tr>
         `).join('');
         const sh = d.db_status.shorts || [];
         document.getElementById('db-sh-rows').innerHTML = sh.map(r => `
-          <tr><td><b>${r.code}</b></td><td>${r.audio_cut}</td><td>${r.rendered}</td><td>${r.yt_uploaded}</td><td>${r.yt_enriched}</td><td>${r.failed}</td><td><b>${r.total}</b></td></tr>
+          <tr><td>${chPill(r.code)}</td><td>${r.audio_cut}</td><td>${r.rendered}</td><td>${r.yt_uploaded}</td><td>${r.yt_enriched}</td><td>${r.failed}</td><td><b>${r.total}</b></td></tr>
         `).join('');
         const bs = d.db_status.battle_shorts || [];
         document.getElementById('db-bs-rows').innerHTML = bs.map(r => `
-          <tr><td><b>${r.code}</b></td><td>${r.rendered}</td><td>${r.yt_uploaded}</td><td>${r.yt_enriched}</td><td>${r.failed}</td><td><b>${r.total}</b></td></tr>
+          <tr><td>${chPill(r.code)}</td><td>${r.rendered}</td><td>${r.yt_uploaded}</td><td>${r.yt_enriched}</td><td>${r.failed}</td><td><b>${r.total}</b></td></tr>
         `).join('');
       }
       if (d.in_progress_matrix && document.getElementById('in-progress-rows')) {
@@ -151,7 +166,7 @@
           <tr>
             <td>${r.sched ?? '—'}</td>
             <td>${r.segment_id}</td>
-            <td><span class="pill">${r.code}</span></td>
+            <td>${chPill(r.code)}</td>
             <td>${r.p01}</td>
             <td>${r.p02}</td>
             <td>${r.s01}</td>
@@ -168,7 +183,7 @@
                 const link = it.youtube_video_id
                   ? `<a href="${isShorts ? 'https://youtube.com/shorts/' : 'https://youtu.be/'}${it.youtube_video_id}" target="_blank">YouTube</a>`
                   : (it.suno_clip_id ? `<a href="https://suno.com/song/${it.suno_clip_id}" target="_blank">Suno</a>` : '—');
-                return `<tr><td><span class="pill">${it.code}</span></td><td>#${it.id}</td><td>${it.title}</td><td>${link}</td></tr>`;
+                return `<tr><td>${chPill(it.code)}</td><td>#${it.id}</td><td>${it.title}</td><td>${link}</td></tr>`;
               }).join('') : `<tr><td colspan="4" style="color:#64748b">(none)</td></tr>`;
               return `<div style="margin-bottom:10px"><div style="font-size:0.8rem;color:#94a3b8;margin-bottom:4px">${st}</div><table><tbody>${rows}</tbody></table></div>`;
             }).join('');

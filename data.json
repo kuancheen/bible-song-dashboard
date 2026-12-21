@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T03:51:58+00:00",
+  "generated_at": "2026-12-21T11:47:16+00:00",
   "summary": {
     "total_videos": 31,
-    "total_views": 44,
+    "total_views": 0,
     "phase_1": 31,
     "phase_2": 0
   },
@@ -22,10 +22,10 @@
       "channel": "HWIR",
       "battle_number": 6,
       "segment_id": "19:002:01",
-      "status": "rendered",
-      "youtube_video_id": null,
-      "ab_order": "AB",
-      "active_cover": "A",
+      "status": "yt_uploaded",
+      "youtube_video_id": "bsVuKqsU6Xs",
+      "ab_order": "BA",
+      "active_cover": "B",
       "views": 0,
       "pub_status": "-"
     },
@@ -38,7 +38,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0,
-      "pub_status": "Scheduled (2026-12-22)"
+      "pub_status": "-"
     },
     {
       "channel": "HWIR",
@@ -46,10 +46,10 @@
       "segment_id": "40:001:01",
       "status": "yt_enriched",
       "youtube_video_id": "NWfC7ikkuUQ",
-      "ab_order": "AB",
-      "active_cover": "A",
+      "ab_order": "BA",
+      "active_cover": "B",
       "views": 0,
-      "pub_status": "Scheduled (2026-12-21)"
+      "pub_status": "-"
     },
     {
       "channel": "HWIR",
@@ -59,8 +59,8 @@
       "youtube_video_id": "JkxKiZbWZBI",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 2,
-      "pub_status": "Scheduled (2026-12-21)"
+      "views": 0,
+      "pub_status": "-"
     },
     {
       "channel": "HWIR",
@@ -68,10 +68,10 @@
       "segment_id": "19:001:01",
       "status": "yt_enriched",
       "youtube_video_id": "4esuvk0YL60",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "views": 1,
-      "pub_status": "Scheduled (2026-12-21)"
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0,
+      "pub_status": "-"
     },
     {
       "channel": "HWIR",
@@ -81,16 +81,27 @@
       "youtube_video_id": "2mGkKOcN0M8",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 1,
-      "pub_status": "Published"
+      "views": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "HWIRK",
+      "battle_number": 1,
+      "segment_id": "01:001:01",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0,
+      "pub_status": "-"
     }
   ],
   "battle_summary": {
-    "total_battles": 7
+    "total_battles": 8
   },
   "shorts_summary": {
     "total_shorts": 22,
-    "total_views": 1672
+    "total_views": 0
   },
   "videos": [
     {
@@ -99,8 +110,8 @@
       "video_id": "rPhC0uwnpwg",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 10
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIRK",
@@ -108,7 +119,7 @@
       "video_id": "obGsimynAl0",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -117,7 +128,7 @@
       "video_id": "2qRApbFpVg8",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -126,7 +137,7 @@
       "video_id": "dUWbp8vCRdc",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -135,7 +146,7 @@
       "video_id": "eJTQK19TXhI",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -144,7 +155,7 @@
       "video_id": "nz3vEf3PhNE",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -153,7 +164,7 @@
       "video_id": "xlT_Z6cQraw",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -162,7 +173,7 @@
       "video_id": "X9kfg3FfkpU",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -171,8 +182,8 @@
       "video_id": "PSUAGLCj3jg",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 2
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIRK",
@@ -180,7 +191,7 @@
       "video_id": "xNKHbn5lxhI",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -189,7 +200,7 @@
       "video_id": "fJy9ZGvh1zY",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -198,7 +209,7 @@
       "video_id": "_Y-9SS_6GMs",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -207,8 +218,8 @@
       "video_id": "YWczNDXlfoI",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 5
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIRK",
@@ -216,8 +227,8 @@
       "video_id": "7NuaWxhpJ0o",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
-      "views": 2
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "SFHW",
@@ -225,7 +236,7 @@
       "video_id": "bYJwNT6Ld1E",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -234,7 +245,7 @@
       "video_id": "zQZr8t9lOac",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -243,8 +254,8 @@
       "video_id": "GQWBNJ6uZ6M",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 4
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIRK",
@@ -252,7 +263,7 @@
       "video_id": "Ya6Td5ve5t8",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -261,7 +272,7 @@
       "video_id": "VZ95dFSMowg",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -270,7 +281,7 @@
       "video_id": "LiWi_2a2D_c",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -279,8 +290,8 @@
       "video_id": "U5CNSQ5WcrI",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 2
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIRK",
@@ -288,7 +299,7 @@
       "video_id": "YKAyace1w08",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -297,7 +308,7 @@
       "video_id": "zj3Zx3n-4GM",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -306,7 +317,7 @@
       "video_id": "rA0W5Sg_TAo",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -315,8 +326,8 @@
       "video_id": "NZYA7znPbl8",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 4
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIRK",
@@ -324,7 +335,7 @@
       "video_id": "UUGKTFWnfv8",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -333,8 +344,8 @@
       "video_id": "Y-rtmKNOthA",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 2
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -342,8 +353,8 @@
       "video_id": "g9kBrrx6s3E",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 3
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -351,8 +362,8 @@
       "video_id": "k80jnGclPX4",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 9
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -360,7 +371,7 @@
       "video_id": "9qr_tn3SAYA",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -369,8 +380,8 @@
       "video_id": "yUObT-cNOak",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 1
+      "pub_status": "-",
+      "views": 0
     }
   ],
   "shorts": [
@@ -381,8 +392,8 @@
       "video_id": "VMjGWi85ck8",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
-      "views": 27
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -391,8 +402,8 @@
       "video_id": "kwnqkrspftE",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 319
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -401,8 +412,8 @@
       "video_id": "y9BRco1z1os",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
-      "views": 272
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIRK",
@@ -411,8 +422,8 @@
       "video_id": "N1DH3C7X5XM",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 3
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -421,8 +432,8 @@
       "video_id": "zZ4nPYANMBE",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 467
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -431,8 +442,8 @@
       "video_id": "VYwBZ8ZWEng",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
-      "views": 298
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -441,8 +452,8 @@
       "video_id": "PhXXZZeDauw",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 57
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -451,8 +462,8 @@
       "video_id": "HixXABDJXgg",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
-      "views": 229
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -461,7 +472,7 @@
       "video_id": "pzBuCb7KXfI",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -481,7 +492,7 @@
       "video_id": "uX-IYH0l5RA",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -491,7 +502,7 @@
       "video_id": "5eLknZc8304",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -511,7 +522,7 @@
       "video_id": "Qbdt6H-OlSI",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -521,7 +532,7 @@
       "video_id": "_kCTg8EXXX8",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -541,7 +552,7 @@
       "video_id": "Hv4k-3RpBAw",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -561,7 +572,7 @@
       "video_id": "k7eVxmm46tY",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -581,7 +592,7 @@
       "video_id": "qsNC_rOJO78",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -591,7 +602,7 @@
       "video_id": "_2L3skR4Rqg",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-22)",
+      "pub_status": "-",
       "views": 0
     }
   ],
@@ -623,8 +634,8 @@
         "code": "HWIR",
         "total": 5645,
         "ready_for_suno": 5352,
-        "suno_submitted": 20,
-        "audio_ready": 0,
+        "suno_submitted": 0,
+        "audio_ready": 20,
         "rendered": 3,
         "yt_uploaded": 13,
         "yt_enriched": 12,
@@ -635,10 +646,10 @@
         "code": "HWIRK",
         "total": 5645,
         "ready_for_suno": 5352,
-        "suno_submitted": 12,
-        "audio_ready": 14,
-        "rendered": 9,
-        "yt_uploaded": 6,
+        "suno_submitted": 0,
+        "audio_ready": 23,
+        "rendered": 11,
+        "yt_uploaded": 7,
         "yt_enriched": 7,
         "failed": 0,
         "cancelled": 245
@@ -647,10 +658,10 @@
         "code": "SFHW",
         "total": 5646,
         "ready_for_suno": 5354,
-        "suno_submitted": 10,
-        "audio_ready": 15,
-        "rendered": 9,
-        "yt_uploaded": 6,
+        "suno_submitted": 0,
+        "audio_ready": 23,
+        "rendered": 10,
+        "yt_uploaded": 7,
         "yt_enriched": 6,
         "failed": 0,
         "cancelled": 246
@@ -659,9 +670,9 @@
         "code": "SFHWK",
         "total": 5645,
         "ready_for_suno": 5355,
-        "suno_submitted": 8,
-        "audio_ready": 18,
-        "rendered": 6,
+        "suno_submitted": 0,
+        "audio_ready": 25,
+        "rendered": 7,
         "yt_uploaded": 6,
         "yt_enriched": 6,
         "failed": 0,
@@ -680,18 +691,18 @@
       },
       {
         "code": "HWIRK",
-        "total": 6,
+        "total": 8,
         "audio_cut": 0,
-        "rendered": 2,
+        "rendered": 4,
         "yt_uploaded": 0,
         "yt_enriched": 4,
         "failed": 0
       },
       {
         "code": "SFHW",
-        "total": 5,
+        "total": 7,
         "audio_cut": 0,
-        "rendered": 3,
+        "rendered": 5,
         "yt_uploaded": 0,
         "yt_enriched": 2,
         "failed": 0
@@ -710,15 +721,15 @@
       {
         "code": "HWIR",
         "total": 7,
-        "rendered": 2,
-        "yt_uploaded": 0,
+        "rendered": 1,
+        "yt_uploaded": 1,
         "yt_enriched": 5,
         "failed": 0
       },
       {
         "code": "HWIRK",
-        "total": 0,
-        "rendered": 0,
+        "total": 1,
+        "rendered": 1,
         "yt_uploaded": 0,
         "yt_enriched": 0,
         "failed": 0
@@ -750,7 +761,7 @@
       "p02": "22509 (yt_enriched)",
       "s01": "4 (yt_enriched)",
       "s02": "27 (rendered)",
-      "battle": "\u2014"
+      "battle": "#0001 (rendered)"
     },
     {
       "sched": 1,
@@ -777,9 +788,9 @@
       "segment_id": "19:001:01",
       "code": "HWIRK",
       "p01": "10290 (yt_enriched)",
-      "p02": "22517 (rendered)",
+      "p02": "22517 (yt_uploaded)",
       "s01": "13 (yt_enriched)",
-      "s02": "\u2014",
+      "s02": "31 (rendered)",
       "battle": "\u2014"
     },
     {
@@ -787,9 +798,9 @@
       "segment_id": "19:001:01",
       "code": "SFHW",
       "p01": "10291 (yt_enriched)",
-      "p02": "22518 (rendered)",
+      "p02": "22518 (yt_uploaded)",
       "s01": "24 (rendered)",
-      "s02": "\u2014",
+      "s02": "32 (rendered)",
       "battle": "\u2014"
     },
     {
@@ -837,8 +848,8 @@
       "segment_id": "40:001:01",
       "code": "HWIRK",
       "p01": "17178 (yt_enriched)",
-      "p02": "22525 (audio_ready)",
-      "s01": "\u2014",
+      "p02": "22525 (rendered)",
+      "s01": "33 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -847,8 +858,8 @@
       "segment_id": "40:001:01",
       "code": "SFHW",
       "p01": "17179 (yt_enriched)",
-      "p02": "22526 (audio_ready)",
-      "s01": "\u2014",
+      "p02": "22526 (rendered)",
+      "s01": "34 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -900,14 +911,14 @@
       "p02": "22528 (yt_enriched)",
       "s01": "17 (yt_enriched)",
       "s02": "20 (yt_enriched)",
-      "battle": "#0006 (rendered)"
+      "battle": "#0006 (yt_uploaded)"
     },
     {
       "sched": 6,
       "segment_id": "19:002:01",
       "code": "HWIRK",
       "p01": "10294 (yt_enriched)",
-      "p02": "22529 (audio_ready)",
+      "p02": "22529 (rendered)",
       "s01": "18 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -917,7 +928,7 @@
       "segment_id": "19:002:01",
       "code": "SFHW",
       "p01": "10295 (yt_enriched)",
-      "p02": "22530 (audio_ready)",
+      "p02": "22530 (rendered)",
       "s01": "26 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -927,7 +938,7 @@
       "segment_id": "19:002:01",
       "code": "SFHWK",
       "p01": "10296 (yt_enriched)",
-      "p02": "22531 (audio_ready)",
+      "p02": "22531 (rendered)",
       "s01": "19 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -947,7 +958,7 @@
       "segment_id": "23:001:02",
       "code": "HWIRK",
       "p01": "12430 (yt_uploaded)",
-      "p02": "22533 (audio_ready)",
+      "p02": "22533 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1136,8 +1147,8 @@
       "sched": 12,
       "segment_id": "40:001:03",
       "code": "HWIR",
-      "p01": "17185 (suno_submitted)",
-      "p02": "22552 (suno_submitted)",
+      "p01": "17185 (audio_ready)",
+      "p02": "22552 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1146,8 +1157,8 @@
       "sched": 12,
       "segment_id": "40:001:03",
       "code": "HWIRK",
-      "p01": "17186 (suno_submitted)",
-      "p02": "22553 (suno_submitted)",
+      "p01": "17186 (audio_ready)",
+      "p02": "22553 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1276,8 +1287,8 @@
       "sched": 17,
       "segment_id": "01:001:05",
       "code": "HWIR",
-      "p01": "37 (suno_submitted)",
-      "p02": "22572 (suno_submitted)",
+      "p01": "37 (audio_ready)",
+      "p02": "22572 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1316,8 +1327,8 @@
       "sched": 18,
       "segment_id": "19:004:01",
       "code": "HWIR",
-      "p01": "10305 (suno_submitted)",
-      "p02": "22576 (suno_submitted)",
+      "p01": "10305 (audio_ready)",
+      "p02": "22576 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1326,8 +1337,8 @@
       "sched": 18,
       "segment_id": "19:004:01",
       "code": "HWIRK",
-      "p01": "10306 (suno_submitted)",
-      "p02": "22577 (suno_submitted)",
+      "p01": "10306 (audio_ready)",
+      "p02": "22577 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1336,8 +1347,8 @@
       "sched": 18,
       "segment_id": "19:004:01",
       "code": "SFHW",
-      "p01": "10307 (suno_submitted)",
-      "p02": "22578 (suno_submitted)",
+      "p01": "10307 (audio_ready)",
+      "p02": "22578 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1346,8 +1357,8 @@
       "sched": 18,
       "segment_id": "19:004:01",
       "code": "SFHWK",
-      "p01": "10308 (suno_submitted)",
-      "p02": "22579 (suno_submitted)",
+      "p01": "10308 (audio_ready)",
+      "p02": "22579 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1356,8 +1367,8 @@
       "sched": 19,
       "segment_id": "23:001:05",
       "code": "HWIR",
-      "p01": "12441 (suno_submitted)",
-      "p02": "22580 (suno_submitted)",
+      "p01": "12441 (audio_ready)",
+      "p02": "22580 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1396,8 +1407,8 @@
       "sched": 20,
       "segment_id": "40:002:01",
       "code": "HWIR",
-      "p01": "17193 (suno_submitted)",
-      "p02": "22584 (suno_submitted)",
+      "p01": "17193 (audio_ready)",
+      "p02": "22584 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1436,8 +1447,8 @@
       "sched": 21,
       "segment_id": "01:002:01",
       "code": "HWIR",
-      "p01": "41 (suno_submitted)",
-      "p02": "22588 (suno_submitted)",
+      "p01": "41 (audio_ready)",
+      "p02": "22588 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1476,8 +1487,8 @@
       "sched": 23,
       "segment_id": "23:001:06",
       "code": "HWIR",
-      "p01": "12445 (suno_submitted)",
-      "p02": "22594 (suno_submitted)",
+      "p01": "12445 (audio_ready)",
+      "p02": "22594 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1486,8 +1497,8 @@
       "sched": 23,
       "segment_id": "23:001:06",
       "code": "HWIRK",
-      "p01": "12446 (suno_submitted)",
-      "p02": "22595 (suno_submitted)",
+      "p01": "12446 (audio_ready)",
+      "p02": "22595 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1496,8 +1507,8 @@
       "sched": 23,
       "segment_id": "23:001:06",
       "code": "SFHW",
-      "p01": "12447 (suno_submitted)",
-      "p02": "22596 (suno_submitted)",
+      "p01": "12447 (audio_ready)",
+      "p02": "22596 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1506,8 +1517,8 @@
       "sched": 23,
       "segment_id": "23:001:06",
       "code": "SFHWK",
-      "p01": "12448 (suno_submitted)",
-      "p02": "22597 (suno_submitted)",
+      "p01": "12448 (audio_ready)",
+      "p02": "22597 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1516,8 +1527,8 @@
       "sched": 24,
       "segment_id": "40:002:02",
       "code": "HWIR",
-      "p01": "17197 (suno_submitted)",
-      "p02": "22598 (suno_submitted)",
+      "p01": "17197 (audio_ready)",
+      "p02": "22598 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1526,8 +1537,8 @@
       "sched": 24,
       "segment_id": "40:002:02",
       "code": "HWIRK",
-      "p01": "17198 (suno_submitted)",
-      "p02": "22599 (suno_submitted)",
+      "p01": "17198 (audio_ready)",
+      "p02": "22599 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1536,8 +1547,8 @@
       "sched": 24,
       "segment_id": "40:002:02",
       "code": "SFHW",
-      "p01": "17199 (suno_submitted)",
-      "p02": "22600 (suno_submitted)",
+      "p01": "17199 (audio_ready)",
+      "p02": "22600 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1546,8 +1557,8 @@
       "sched": 24,
       "segment_id": "40:002:02",
       "code": "SFHWK",
-      "p01": "17200 (suno_submitted)",
-      "p02": "22601 (suno_submitted)",
+      "p01": "17200 (audio_ready)",
+      "p02": "22601 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1556,8 +1567,8 @@
       "sched": 25,
       "segment_id": "01:002:02",
       "code": "HWIR",
-      "p01": "45 (suno_submitted)",
-      "p02": "22602 (suno_submitted)",
+      "p01": "45 (audio_ready)",
+      "p02": "22602 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1566,8 +1577,8 @@
       "sched": 25,
       "segment_id": "01:002:02",
       "code": "HWIRK",
-      "p01": "46 (suno_submitted)",
-      "p02": "22603 (suno_submitted)",
+      "p01": "46 (audio_ready)",
+      "p02": "22603 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1576,8 +1587,8 @@
       "sched": 25,
       "segment_id": "01:002:02",
       "code": "SFHW",
-      "p01": "47 (suno_submitted)",
-      "p02": "22604 (suno_submitted)",
+      "p01": "47 (audio_ready)",
+      "p02": "22604 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1586,8 +1597,8 @@
       "sched": 25,
       "segment_id": "01:002:02",
       "code": "SFHWK",
-      "p01": "48 (suno_submitted)",
-      "p02": "22605 (suno_submitted)",
+      "p01": "48 (audio_ready)",
+      "p02": "22605 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1596,8 +1607,8 @@
       "sched": 26,
       "segment_id": "19:005:01",
       "code": "HWIR",
-      "p01": "10313 (suno_submitted)",
-      "p02": "22606 (suno_submitted)",
+      "p01": "10313 (audio_ready)",
+      "p02": "22606 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1606,8 +1617,8 @@
       "sched": 26,
       "segment_id": "19:005:01",
       "code": "HWIRK",
-      "p01": "10314 (suno_submitted)",
-      "p02": "22607 (suno_submitted)",
+      "p01": "10314 (audio_ready)",
+      "p02": "22607 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1616,8 +1627,8 @@
       "sched": 26,
       "segment_id": "19:005:01",
       "code": "SFHW",
-      "p01": "10315 (suno_submitted)",
-      "p02": "22608 (suno_submitted)",
+      "p01": "10315 (audio_ready)",
+      "p02": "22608 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1662,58 +1673,8 @@
           "youtube_video_id": null
         }
       ],
-      "suno_submitted": [
-        {
-          "code": "HWIR",
-          "id": 17185,
-          "title": "40:001:03.01 Matthew 1:18-25 Passage from Matthew 1:18-25",
-          "suno_clip_id": "88946a3b-943d-4bac-9704-2d5a424386fe",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIRK",
-          "id": 17186,
-          "title": "40:001:03.01 Matthew 1:18-25 Bible Story: Matthew 1:18-25",
-          "suno_clip_id": "580de913-78c4-4bae-8675-af7935c9e1c9",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 22552,
-          "title": "HWIR: 40:001:03.02 Matthew 1:18-25 Passage from Matthew 1:18-25",
-          "suno_clip_id": "2ababfbe-5aa9-4b24-bfaa-02cdbdaf567b",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIRK",
-          "id": 22553,
-          "title": "HWIRK: 40:001:03.02 Matthew 1:18-25 Bible Story: Matthew 1:18-25",
-          "suno_clip_id": "c88c1851-2688-433a-8217-ff6ea4227b08",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 37,
-          "title": "01:001:05.01 Genesis 1:27-31 Praise and Adoration to the Lord",
-          "suno_clip_id": "68dacb26-d193-4ab4-8ef2-cb10b1eb9000",
-          "youtube_video_id": null
-        }
-      ],
+      "suno_submitted": [],
       "rendered": [
-        {
-          "code": "HWIRK",
-          "id": 22517,
-          "title": "HWIRK: 19:001:01.02 Psalms 1:1-6 Bible Story: Psalms 1:1-6",
-          "suno_clip_id": "8e214d3b-4348-4b09-a22a-60153fbdf921",
-          "youtube_video_id": null
-        },
-        {
-          "code": "SFHW",
-          "id": 22518,
-          "title": "19:001:01.02 Psalms 1:1-6 Rooted By The River",
-          "suno_clip_id": "9e27583b-6662-4114-b513-f2c4797518a6",
-          "youtube_video_id": null
-        },
         {
           "code": "HWIRK",
           "id": 22521,
@@ -1726,6 +1687,20 @@
           "id": 22522,
           "title": "SFHW: 23:001:01.02 Isaiah 1:1-5 Song of the Word",
           "suno_clip_id": "20483642-234d-409c-88ab-46b9518abeaa",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIRK",
+          "id": 22525,
+          "title": "HWIRK: 40:001:01.02 Matthew 1:1-8 Bible Story: Matthew 1:1-8",
+          "suno_clip_id": "e3332e5b-9e3d-4722-874f-07a90371c0db",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHW",
+          "id": 22526,
+          "title": "SFHW: 40:001:01.02 Matthew 1:1-8 Song of the Word",
+          "suno_clip_id": "81c7d4f4-75ff-4448-82ca-7f04c1a7fa47",
           "youtube_video_id": null
         },
         {
@@ -1830,23 +1805,23 @@
         },
         {
           "code": "HWIRK",
-          "id": 28,
-          "title": "23:001:01.01 Isaiah 1:1-5 Bible Story: Isaiah 1:1-5",
-          "suno_clip_id": "8fe85640-a21e-45a0-b720-85235273e32d",
+          "id": 31,
+          "title": "HWIRK: 19:001:01.02 Psalms 1:1-6 Bible Story: Psalms 1:1-6",
+          "suno_clip_id": "8e214d3b-4348-4b09-a22a-60153fbdf921",
           "youtube_video_id": null
         },
         {
           "code": "SFHW",
-          "id": 29,
-          "title": "23:001:01.01 Isaiah 1:1-5 Heavens Listen and Earth Weep",
-          "suno_clip_id": "23a30355-f1e6-4652-92fa-f84298a937d3",
+          "id": 32,
+          "title": "19:001:01.02 Psalms 1:1-6 Rooted By The River",
+          "suno_clip_id": "9e27583b-6662-4114-b513-f2c4797518a6",
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 30,
-          "title": "23:001:01.01 Isaiah 1:1-5 Listening to God's Big Love",
-          "suno_clip_id": "e281c300-5a54-4c6e-a8af-e5ce67fe797d",
+          "code": "HWIRK",
+          "id": 28,
+          "title": "23:001:01.01 Isaiah 1:1-5 Bible Story: Isaiah 1:1-5",
+          "suno_clip_id": "8fe85640-a21e-45a0-b720-85235273e32d",
           "youtube_video_id": null
         }
       ],
@@ -1892,9 +1867,9 @@
     "battle_shorts": {
       "rendered": [
         {
-          "code": "HWIR",
-          "id": 22,
-          "title": "Battle #0006 (19:002:01)",
+          "code": "HWIRK",
+          "id": 24,
+          "title": "Battle #0001 (01:001:01)",
           "suno_clip_id": null,
           "youtube_video_id": null
         },
@@ -1906,7 +1881,15 @@
           "youtube_video_id": null
         }
       ],
-      "yt_uploaded": [],
+      "yt_uploaded": [
+        {
+          "code": "HWIR",
+          "id": 22,
+          "title": "Battle #0006 (19:002:01)",
+          "suno_clip_id": null,
+          "youtube_video_id": "bsVuKqsU6Xs"
+        }
+      ],
       "yt_enriched": [
         {
           "code": "HWIR",
