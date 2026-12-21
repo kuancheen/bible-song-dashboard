@@ -42,7 +42,7 @@
 
   <h2 style="margin-top:32px;font-size:1.1rem">⚔️ Battle Shorts</h2>
   <table>
-    <thead><tr><th>Channel</th><th>Battle #</th><th>Segment</th><th>Status</th><th>Short</th></tr></thead>
+    <thead><tr><th>Channel</th><th>Battle #</th><th>Segment</th><th>Status</th><th>Short</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th></tr></thead>
     <tbody id="battle-rows"></tbody>
   </table>
 
@@ -105,6 +105,10 @@
             <td>${b.segment_id}</td>
             <td>${b.status}</td>
             <td>${b.youtube_video_id ? `<a href="https://youtube.com/shorts/${b.youtube_video_id}" target="_blank">${b.youtube_video_id}</a>` : '-'}</td>
+            <td><span class="pill">${b.ab_order || 'AB'}</span></td>
+            <td><span class="pill ok">Cover ${b.active_cover || 'A'}</span></td>
+            <td><span class="pill">${b.pub_status || '-'}</span></td>
+            <td>${b.views ?? 0}</td>
           </tr>
         `).join('');
       }
