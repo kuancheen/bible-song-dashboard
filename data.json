@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:51:38+00:00",
+  "generated_at": "2026-12-21T03:51:58+00:00",
   "summary": {
     "total_videos": 31,
     "total_views": 44,
@@ -38,7 +38,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0,
-      "pub_status": "-"
+      "pub_status": "Scheduled (2026-12-22)"
     },
     {
       "channel": "HWIR",
@@ -49,7 +49,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0,
-      "pub_status": "-"
+      "pub_status": "Scheduled (2026-12-21)"
     },
     {
       "channel": "HWIR",
@@ -60,7 +60,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 2,
-      "pub_status": "-"
+      "pub_status": "Scheduled (2026-12-21)"
     },
     {
       "channel": "HWIR",
@@ -71,7 +71,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 1,
-      "pub_status": "-"
+      "pub_status": "Scheduled (2026-12-21)"
     },
     {
       "channel": "HWIR",
@@ -82,7 +82,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 1,
-      "pub_status": "-"
+      "pub_status": "Published"
     }
   ],
   "battle_summary": {
@@ -90,7 +90,7 @@
   },
   "shorts_summary": {
     "total_shorts": 22,
-    "total_views": 1677
+    "total_views": 1672
   },
   "videos": [
     {
@@ -471,8 +471,8 @@
       "video_id": "CDLIeeEJ9LY",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
-      "views": 2
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIRK",
@@ -501,7 +501,7 @@
       "video_id": "bJLJ9SU58KQ",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -531,8 +531,8 @@
       "video_id": "vNfPrl7WjHs",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
-      "views": 2
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "HWIR",
@@ -551,7 +551,7 @@
       "video_id": "EWjB4CVBFTc",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-21)",
+      "pub_status": "-",
       "views": 0
     },
     {
@@ -571,8 +571,8 @@
       "video_id": "WL8sG9-eWSQ",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-22)",
-      "views": 1
+      "pub_status": "-",
+      "views": 0
     },
     {
       "channel": "SFHW",
