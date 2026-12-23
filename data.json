@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 14:19:41 MYT (+08:00)",
+  "generated_at": "2026-12-23 14:26:26 MYT (+08:00)",
   "summary": {
     "total_videos": 39,
     "total_views": 101,
@@ -16,6 +16,8 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0,
+      "likes": 0,
+      "comments": 0,
       "pub_status": "-"
     },
     {
@@ -27,6 +29,8 @@
       "ab_order": "BA",
       "active_cover": "B",
       "views": 0,
+      "likes": 0,
+      "comments": 0,
       "pub_status": "Published"
     },
     {
@@ -37,7 +41,9 @@
       "youtube_video_id": "KeJcaeRjtwk",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 2,
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
       "pub_status": "Published"
     },
     {
@@ -49,6 +55,8 @@
       "ab_order": "BA",
       "active_cover": "B",
       "views": 35,
+      "likes": 0,
+      "comments": 0,
       "pub_status": "Published"
     },
     {
@@ -60,6 +68,8 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 60,
+      "likes": 2,
+      "comments": 0,
       "pub_status": "Published"
     },
     {
@@ -71,6 +81,8 @@
       "ab_order": "BA",
       "active_cover": "B",
       "views": 16,
+      "likes": 1,
+      "comments": 0,
       "pub_status": "Published"
     },
     {
@@ -82,6 +94,8 @@
       "ab_order": "BA",
       "active_cover": "B",
       "views": 0,
+      "likes": 0,
+      "comments": 0,
       "pub_status": "-"
     },
     {
@@ -93,6 +107,8 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0,
+      "likes": 0,
+      "comments": 0,
       "pub_status": "Published"
     },
     {
@@ -104,6 +120,8 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0,
+      "likes": 0,
+      "comments": 0,
       "pub_status": "-"
     },
     {
@@ -115,6 +133,8 @@
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0,
+      "likes": 0,
+      "comments": 0,
       "pub_status": "-"
     }
   ],
@@ -133,7 +153,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 12
+      "views": 12,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -142,7 +164,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -151,7 +175,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 2
+      "views": 2,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -160,7 +186,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -169,7 +197,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -178,7 +208,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -187,7 +219,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 13
+      "views": 13,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -196,7 +230,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -205,7 +241,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 2
+      "views": 2,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -214,7 +252,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -223,7 +263,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 5
+      "views": 5,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -232,7 +274,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -241,7 +285,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 6
+      "views": 6,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -250,7 +296,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 2
+      "views": 2,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -259,7 +307,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 7
+      "views": 7,
+      "likes": 1,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -268,7 +318,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -277,7 +329,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 4
+      "views": 4,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -286,7 +340,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -295,7 +351,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 25
+      "views": 25,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -304,7 +362,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -313,7 +373,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 2
+      "views": 2,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -322,7 +384,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -331,7 +395,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -340,7 +406,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -349,7 +417,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 4
+      "views": 4,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -358,7 +428,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -367,7 +439,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 3
+      "views": 3,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -376,7 +450,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Scheduled (2026-12-24)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -385,7 +461,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 4
+      "views": 4,
+      "likes": 1,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -394,7 +472,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -403,7 +483,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -412,7 +494,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 9
+      "views": 9,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -421,7 +505,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Scheduled (2026-12-23)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -430,7 +516,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Scheduled (2026-12-23)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -439,7 +527,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -448,7 +538,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Scheduled (2026-12-23)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -457,7 +549,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Scheduled (2026-12-23)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -466,7 +560,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Scheduled (2026-12-24)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -475,7 +571,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 1
+      "views": 1,
+      "likes": 0,
+      "comments": 0
     }
   ],
   "shorts": [
@@ -487,7 +585,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 21
+      "views": 21,
+      "likes": 4,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -497,7 +597,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 316
+      "views": 316,
+      "likes": 22,
+      "comments": 1
     },
     {
       "channel": "HWIR",
@@ -507,7 +609,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 267
+      "views": 267,
+      "likes": 17,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -517,7 +621,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 3
+      "views": 3,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -527,7 +633,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 467
+      "views": 467,
+      "likes": 28,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -537,7 +645,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 298
+      "views": 298,
+      "likes": 10,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -547,7 +657,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 59
+      "views": 59,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -557,7 +669,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 230
+      "views": 230,
+      "likes": 5,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -567,7 +681,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 1
+      "views": 1,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -577,7 +693,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 2
+      "views": 2,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -587,7 +705,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -597,7 +717,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -607,7 +729,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -617,7 +741,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -627,7 +753,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -637,7 +765,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 203
+      "views": 203,
+      "likes": 3,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -647,7 +777,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 38
+      "views": 38,
+      "likes": 3,
+      "comments": 1
     },
     {
       "channel": "HWIRK",
@@ -657,7 +789,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHWK",
@@ -667,7 +801,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -677,7 +813,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 4
+      "views": 4,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -687,7 +825,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 87
+      "views": 87,
+      "likes": 2,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -697,7 +837,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Scheduled (2026-12-24)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -707,7 +849,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 91
+      "views": 91,
+      "likes": 3,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -717,7 +861,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Scheduled (2026-12-24)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIRK",
@@ -727,7 +873,9 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Scheduled (2026-12-24)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "SFHW",
@@ -737,7 +885,9 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Scheduled (2026-12-24)",
-      "views": 0
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     }
   ],
   "suno_staging": [

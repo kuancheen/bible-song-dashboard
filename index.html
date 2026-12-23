@@ -44,19 +44,19 @@
     <h2 style="margin-top:24px;font-size:1.1rem">🎵 Long-Form Videos</h2>
     <table>
       <thead>
-        <tr><th>Channel</th><th>Title</th><th>Video</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th></tr>
+        <tr><th>Channel</th><th>Title</th><th>Video</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr>
       </thead>
       <tbody id="rows"></tbody>
     </table>
   <h2 style="margin-top:32px;font-size:1.1rem">📱 YouTube Shorts</h2>
   <table>
-    <thead><tr><th>Channel</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th></tr></thead>
+    <thead><tr><th>Channel</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr></thead>
     <tbody id="shorts-rows"></tbody>
   </table>
 
   <h2 style="margin-top:32px;font-size:1.1rem">⚔️ Battle Shorts</h2>
   <table>
-    <thead><tr><th>Channel</th><th>Battle #</th><th>Segment</th><th>Status</th><th>Short</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th></tr></thead>
+    <thead><tr><th>Channel</th><th>Battle #</th><th>Segment</th><th>Status</th><th>Short</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr></thead>
     <tbody id="battle-rows"></tbody>
   </table>
 
@@ -116,6 +116,8 @@
           <td>${coverPill(v.active_cover)}</td>
           <td><span class="pill">${v.pub_status || '-'}</span></td>
           <td>${v.views}</td>
+          <td>${v.likes ?? 0}</td>
+          <td>${v.comments ?? 0}</td>
         </tr>
       `).join('');
       const battleEl = document.getElementById('battle-rows');
@@ -131,6 +133,8 @@
             <td>${coverPill(b.active_cover)}</td>
             <td><span class="pill">${b.pub_status || '-'}</span></td>
             <td>${b.views ?? 0}</td>
+            <td>${b.likes ?? 0}</td>
+            <td>${b.comments ?? 0}</td>
           </tr>
         `).join('');
       }
@@ -146,6 +150,8 @@
             <td>${coverPill(s.active_cover)}</td>
             <td><span class="pill">${s.pub_status || '-'}</span></td>
             <td>${s.views}</td>
+            <td>${s.likes ?? 0}</td>
+            <td>${s.comments ?? 0}</td>
           </tr>
         `).join('');
       }
