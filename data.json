@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:46:27+00:00",
+  "generated_at": "2026-12-23T06:02:39+00:00",
   "summary": {
     "total_videos": 39,
     "total_views": 0,
@@ -743,43 +743,123 @@
   "suno_staging": [
     {
       "code": "HWIR",
-      "songs": 0,
-      "duration_fmt": "00:00"
+      "staging": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "to_record": {
+        "songs": 4,
+        "duration_fmt": "07:36"
+      },
+      "master": {
+        "songs": 52,
+        "duration_fmt": "02:22:55"
+      }
     },
     {
       "code": "HWIRK",
-      "songs": 0,
-      "duration_fmt": "00:00"
+      "staging": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "to_record": {
+        "songs": 2,
+        "duration_fmt": "03:52"
+      },
+      "master": {
+        "songs": 50,
+        "duration_fmt": "01:39:42"
+      }
     },
     {
       "code": "SFHW",
-      "songs": 0,
-      "duration_fmt": "00:00"
+      "staging": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "to_record": {
+        "songs": 4,
+        "duration_fmt": "12:13"
+      },
+      "master": {
+        "songs": 50,
+        "duration_fmt": "03:01:20"
+      }
     },
     {
       "code": "SFHWK",
-      "songs": 0,
-      "duration_fmt": "00:00"
+      "staging": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "to_record": {
+        "songs": 6,
+        "duration_fmt": "10:55"
+      },
+      "master": {
+        "songs": 50,
+        "duration_fmt": "01:22:26"
+      }
     },
     {
       "code": "HWIRW",
-      "songs": 0,
-      "duration_fmt": "00:00"
+      "staging": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "to_record": {
+        "songs": 20,
+        "duration_fmt": "31:23"
+      },
+      "master": {
+        "songs": 20,
+        "duration_fmt": "31:23"
+      }
     },
     {
       "code": "SFHWW",
-      "songs": 0,
-      "duration_fmt": "00:00"
+      "staging": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "to_record": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "master": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      }
     },
     {
       "code": "HWIRL",
-      "songs": 0,
-      "duration_fmt": "00:00"
+      "staging": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "to_record": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "master": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      }
     },
     {
       "code": "SFHWL",
-      "songs": 0,
-      "duration_fmt": "00:00"
+      "staging": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "to_record": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      },
+      "master": {
+        "songs": 0,
+        "duration_fmt": "00:00"
+      }
     }
   ],
   "db_status": {
@@ -834,9 +914,9 @@
       },
       {
         "code": "HWIRW",
-        "total": 5376,
-        "ready_for_suno": 5376,
-        "suno_submitted": 0,
+        "total": 5386,
+        "ready_for_suno": 5366,
+        "suno_submitted": 20,
         "audio_ready": 0,
         "rendered": 0,
         "yt_uploaded": 0,
@@ -1036,6 +1116,16 @@
     {
       "sched": 1,
       "segment_id": "01:001:01",
+      "code": "HWIRW",
+      "p01": "22611 (suno_submitted)",
+      "p02": "44119 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 1,
+      "segment_id": "01:001:01",
       "code": "SFHW",
       "p01": "23 (yt_enriched)",
       "p02": "22510 (audio_ready)",
@@ -1066,6 +1156,16 @@
     {
       "sched": 2,
       "segment_id": "19:001:01",
+      "code": "HWIRW",
+      "p01": "22615 (suno_submitted)",
+      "p02": "44120 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 2,
+      "segment_id": "19:001:01",
       "code": "SFHW",
       "p01": "10291 (yt_enriched)",
       "p02": "22518 (yt_enriched)",
@@ -1091,6 +1191,16 @@
       "p02": "22521 (yt_enriched)",
       "s01": "28 (rendered)",
       "s02": "35 (rendered)",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 3,
+      "segment_id": "23:001:01",
+      "code": "HWIRW",
+      "p01": "22619 (suno_submitted)",
+      "p02": "44121 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
       "battle": "\u2014"
     },
     {
@@ -1126,6 +1236,16 @@
     {
       "sched": 4,
       "segment_id": "40:001:01",
+      "code": "HWIRW",
+      "p01": "22623 (suno_submitted)",
+      "p02": "44122 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 4,
+      "segment_id": "40:001:01",
       "code": "SFHW",
       "p01": "17179 (yt_enriched)",
       "p02": "22526 (yt_enriched)",
@@ -1156,6 +1276,16 @@
     {
       "sched": 5,
       "segment_id": "01:001:02",
+      "code": "HWIRW",
+      "p01": "22627 (suno_submitted)",
+      "p02": "44123 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 5,
+      "segment_id": "01:001:02",
       "code": "SFHW",
       "p01": "27 (yt_enriched)",
       "p02": "22514 (yt_uploaded)",
@@ -1180,6 +1310,16 @@
       "p01": "10294 (yt_enriched)",
       "p02": "22529 (yt_uploaded)",
       "s01": "18 (yt_enriched)",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 6,
+      "segment_id": "19:002:01",
+      "code": "HWIRW",
+      "p01": "22631 (suno_submitted)",
+      "p02": "44124 (suno_submitted)",
+      "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -1219,6 +1359,16 @@
       "code": "HWIRK",
       "p01": "12430 (yt_uploaded)",
       "p02": "22533 (rendered)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 7,
+      "segment_id": "23:001:02",
+      "code": "HWIRW",
+      "p01": "22635 (suno_submitted)",
+      "p02": "44125 (suno_submitted)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1266,6 +1416,16 @@
     {
       "sched": 8,
       "segment_id": "40:001:02",
+      "code": "HWIRW",
+      "p01": "22639 (suno_submitted)",
+      "p02": "44126 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 8,
+      "segment_id": "40:001:02",
       "code": "SFHW",
       "p01": "17183 (yt_uploaded)",
       "p02": "22538 (audio_ready)",
@@ -1306,6 +1466,16 @@
     {
       "sched": 9,
       "segment_id": "01:001:03",
+      "code": "HWIRW",
+      "p01": "22643 (suno_submitted)",
+      "p02": "44127 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 9,
+      "segment_id": "01:001:03",
       "code": "SFHW",
       "p01": "31 (yt_uploaded)",
       "p02": "22542 (audio_ready)",
@@ -1339,6 +1509,16 @@
       "code": "HWIRK",
       "p01": "10298 (yt_uploaded)",
       "p02": "22545 (audio_ready)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 10,
+      "segment_id": "19:002:02",
+      "code": "HWIRW",
+      "p01": "22647 (suno_submitted)",
+      "p02": "44128 (suno_submitted)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -1978,13 +2158,6 @@
     "long_form": {
       "ready_for_suno": [
         {
-          "code": "HWIRW",
-          "id": 22611,
-          "title": "01:001:01.01 Genesis 1:1-8 Genesis 1:1-8",
-          "suno_clip_id": null,
-          "youtube_video_id": null
-        },
-        {
           "code": "SFHWW",
           "id": 22612,
           "title": "01:001:01.01 Genesis 1:1-8 First Light Heavy Heat",
@@ -2006,8 +2179,15 @@
           "youtube_video_id": null
         },
         {
-          "code": "HWIRW",
-          "id": 22615,
+          "code": "SFHWW",
+          "id": 22616,
+          "title": "19:001:01.01 Psalms 1:1-6 Planted By The River",
+          "suno_clip_id": null,
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIRL",
+          "id": 22617,
           "title": "19:001:01.01 Psalms 1:1-6 Psalms 1:1-6",
           "suno_clip_id": null,
           "youtube_video_id": null
@@ -2015,38 +2195,38 @@
       ],
       "suno_submitted": [
         {
-          "code": "SFHW",
-          "id": 17187,
-          "title": "40:001:03.01 Matthew 1:18-25 Awakening to God With Us",
-          "suno_clip_id": "538b009f-ee73-4bd2-88a3-3ad9d391233c",
+          "code": "HWIRW",
+          "id": 22611,
+          "title": "01:001:01.01 Genesis 1:1-8 Genesis 1:1-8",
+          "suno_clip_id": "70beaea0-91a5-4544-a661-c25a39cf8fd0",
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 17188,
-          "title": "40:001:03.01 Matthew 1:18-25 God With Us Today",
-          "suno_clip_id": "af0b2a67-5639-4c07-a562-3638d30cc69d",
+          "code": "HWIRW",
+          "id": 44119,
+          "title": "HWIRW: 01:001:01.02 Genesis 1:1-8 Genesis 1:1-8",
+          "suno_clip_id": "3cb9dc1e-00cb-4218-bddd-6099468a0f26",
           "youtube_video_id": null
         },
         {
-          "code": "SFHW",
-          "id": 22554,
-          "title": "SFHW: 40:001:03.02 Matthew 1:18-25 God With Us Still",
-          "suno_clip_id": "5822786d-bae7-469b-9345-fc3119a7c08b",
+          "code": "HWIRW",
+          "id": 22615,
+          "title": "19:001:01.01 Psalms 1:1-6 Psalms 1:1-6",
+          "suno_clip_id": "1946f773-2616-434c-a4ef-0c647c8c753a",
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 22555,
-          "title": "40:001:03.02 Matthew 1:18-25 God With Us Today",
-          "suno_clip_id": "ca6029df-b82f-445e-a507-74112dc522e4",
+          "code": "HWIRW",
+          "id": 44120,
+          "title": "HWIRW: 19:001:01.02 Psalms 1:1-6 Psalms 1:1-6",
+          "suno_clip_id": "8645bc42-0f2e-453e-9288-bb43a218485b",
           "youtube_video_id": null
         },
         {
-          "code": "SFHWK",
-          "id": 10316,
-          "title": "19:005:01.01 Psalms 5:1-7 Morning Prayer Joy",
-          "suno_clip_id": "7dbeefaf-3cf7-41cd-9d91-3295aeddcf72",
+          "code": "HWIRW",
+          "id": 22619,
+          "title": "23:001:01.01 Isaiah 1:1-5 Isaiah 1:1-5",
+          "suno_clip_id": "e0856706-1fd6-47aa-837e-589612a60aec",
           "youtube_video_id": null
         }
       ],

@@ -60,8 +60,11 @@
     <tbody id="battle-rows"></tbody>
   </table>
 
-  <h2 style="margin-top:32px;font-size:1.1rem">🎧 Suno 00_staging</h2>
-  <div class="cards" id="suno-staging"></div>
+  <h2 style="margin-top:32px;font-size:1.1rem">🎧 Suno Playlists</h2>
+  <table>
+    <thead><tr><th>Channel</th><th>00_staging</th><th>00_to_record</th><th>*[channel]</th></tr></thead>
+    <tbody id="suno-staging"></tbody>
+  </table>
 
   <h2 style="margin-top:32px;font-size:1.1rem">📊 DB Status (Long-Form, Shorts &amp; Battle Shorts)</h2>
   <table>
@@ -147,8 +150,14 @@
         `).join('');
       }
       if (d.suno_staging && document.getElementById('suno-staging')) {
+        const fmtPl = p => p ? `<b>${p.songs}</b> <span style="font-size:0.8rem;color:#94a3b8">(${p.duration_fmt})</span>` : '—';
         document.getElementById('suno-staging').innerHTML = d.suno_staging.map(x => `
-          <div class="card"><div class="label">${chPill(x.code)}</div><div class="val">${x.songs} <span style="font-size:0.8rem;color:#94a3b8">${x.duration_fmt}</span></div></div>
+          <tr>
+            <td>${chPill(x.code)}</td>
+            <td>${fmtPl(x.staging)}</td>
+            <td>${fmtPl(x.to_record)}</td>
+            <td>${fmtPl(x.master)}</td>
+          </tr>
         `).join('');
       }
       if (d.db_status) {
