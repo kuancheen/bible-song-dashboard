@@ -44,19 +44,19 @@
     <h2 style="margin-top:24px;font-size:1.1rem">🎵 Long-Form Videos</h2>
     <table>
       <thead>
-        <tr><th>Channel</th><th>Title</th><th>Video</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr>
+        <tr><th>Channel</th><th>Title</th><th>Video</th><th>Order</th><th>Cover</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr>
       </thead>
       <tbody id="rows"></tbody>
     </table>
   <h2 style="margin-top:32px;font-size:1.1rem">📱 YouTube Shorts</h2>
   <table>
-    <thead><tr><th>Channel</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr></thead>
+    <thead><tr><th>Channel</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Cover</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr></thead>
     <tbody id="shorts-rows"></tbody>
   </table>
 
   <h2 style="margin-top:32px;font-size:1.1rem">⚔️ Battle Shorts</h2>
   <table>
-    <thead><tr><th>Channel</th><th>Battle #</th><th>Segment</th><th>Status</th><th>Short</th><th>Order</th><th>Active</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr></thead>
+    <thead><tr><th>Channel</th><th>Battle #</th><th>Segment</th><th>Status</th><th>Short</th><th>Order</th><th>Cover</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr></thead>
     <tbody id="battle-rows"></tbody>
   </table>
 
@@ -105,7 +105,7 @@
       const chPill = c => `<span class="pill ch-${String(c || '').toLowerCase()}">${c}</span>`;
       const coverPill = cov => {
         const c = String(cov || 'A').toUpperCase();
-        return `<span class="pill ${c === 'B' ? 'cover-b' : 'cover-a'}">Cover ${c}</span>`;
+        return `<span class="pill ${c === 'B' ? 'cover-b' : 'cover-a'}">${c}</span>`;
       };
       document.getElementById('rows').innerHTML = d.videos.map(v => `
         <tr>
