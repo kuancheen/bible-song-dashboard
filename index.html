@@ -24,8 +24,12 @@
     .pill.cover-b { background:#2e210b; border-color:#d29922; color:#f2cc60; }
     .pill.ch-hwir { background:#0c2d48; border-color:#388bfd; color:#79c0ff; }
     .pill.ch-hwirk { background:#271a45; border-color:#8957e5; color:#d2a8ff; }
-    .pill.ch-sfhw { background:#0b2f36; border-color:#2dd4bf; color:#5eead4; }
-    .pill.ch-sfhwk { background:#3b1427; border-color:#db61a2; color:#ff9bce; }
+    .pill.ch-sfhw { background:#0f2e1d; border-color:#2ea043; color:#7ee787; }
+    .pill.ch-sfhwk { background:#3b1219; border-color:#f85149; color:#ffa198; }
+    .pill.ch-hwirw { background:#381e0b; border-color:#db6d28; color:#ffa657; }
+    .pill.ch-sfhww { background:#332707; border-color:#d29922; color:#f2cc60; }
+    .pill.ch-hwirl { background:#2c1e16; border-color:#a3714d; color:#e0b899; }
+    .pill.ch-sfhwl { background:#161b22; border-color:#6e7681; color:#e6edf3; }
     .table-wrap { overflow-x:auto; max-width:100%; }
     @media (forced-colors: active) {
       .pill { border:1px solid CanvasText; color:CanvasText; background:Canvas; }
@@ -144,7 +148,7 @@
       }
       if (d.suno_staging && document.getElementById('suno-staging')) {
         document.getElementById('suno-staging').innerHTML = d.suno_staging.map(x => `
-          <div class="card"><div class="label">${x.code}</div><div class="val">${x.songs} <span style="font-size:0.8rem;color:#94a3b8">${x.duration_fmt}</span></div></div>
+          <div class="card"><div class="label">${chPill(x.code)}</div><div class="val">${x.songs} <span style="font-size:0.8rem;color:#94a3b8">${x.duration_fmt}</span></div></div>
         `).join('');
       }
       if (d.db_status) {
