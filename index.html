@@ -102,7 +102,11 @@
         ['Battle Shorts', (d.battle_summary && d.battle_summary.total_battles) || 0],
         ['Shorts Views', (d.shorts_summary && d.shorts_summary.total_views) || 0],
       ].map(([k,v]) => `<div class="card"><div class="label">${k}</div><div class="val">${v}</div></div>`).join('');
-      const chPill = c => `<span class="pill ch-${String(c || '').toLowerCase()}">${c}</span>`;
+      const chEmoji = {HWIR:'🟦',HWIRK:'🟪',SFHW:'🟩',SFHWK:'🟥',HWIRW:'🟧',SFHWW:'🟨',HWIRL:'🟫',SFHWL:'⬛️'};
+      const chPill = c => {
+        const k = String(c || '').toUpperCase();
+        return `<span class="pill ch-${k.toLowerCase()}">${chEmoji[k] ? chEmoji[k] + ' ' : ''}${c}</span>`;
+      };
       const coverPill = cov => {
         const c = String(cov || 'A').toUpperCase();
         return `<span class="pill ${c === 'B' ? 'cover-b' : 'cover-a'}">${c}</span>`;
