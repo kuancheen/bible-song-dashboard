@@ -105,7 +105,7 @@
       const chEmoji = {HWIR:'🟦',HWIRK:'🟪',SFHW:'🟩',SFHWK:'🟥',HWIRW:'🟧',SFHWW:'🟨',HWIRL:'🟫',SFHWL:'⬛️'};
       const chPill = c => {
         const k = String(c || '').toUpperCase();
-        return `<span class="pill ch-${k.toLowerCase()}">${chEmoji[k] ? chEmoji[k] + ' ' : ''}${c}</span>`;
+        return `${chEmoji[k] ? chEmoji[k] + ' ' : ''}<span class="pill ch-${k.toLowerCase()}">${c}</span>`;
       };
       const coverPill = cov => {
         const c = String(cov || 'A').toUpperCase();
