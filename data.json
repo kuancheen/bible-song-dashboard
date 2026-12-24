@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25 02:14:30 MYT (+08:00)",
+  "generated_at": "2026-12-25 05:00:53 MYT (+08:00)",
   "summary": {
-    "total_videos": 37,
-    "total_views": 68,
-    "phase_1": 37,
+    "total_videos": 41,
+    "total_views": 129,
+    "phase_1": 41,
     "phase_2": 0
   },
   "battle_shorts": [
@@ -411,6 +411,50 @@
     },
     {
       "channel": "HWIR",
+      "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
+      "video_id": "4djqHoRWAVI",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published",
+      "views": 7,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "channel": "HWIRK",
+      "title": "23:001:02.01 Isaiah 1:6-10 God's Warning",
+      "video_id": "Nx76wuEyuew",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "channel": "SFHW",
+      "title": "23:001:02.01 Isaiah 1:6-10 Mercy Amid The Ruins",
+      "video_id": "XN0ENwUvvG0",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "channel": "SFHWK",
+      "title": "23:001:02.01 Isaiah 1:6-10 Safe in Gods Great Love",
+      "video_id": "xRa4aFewcmM",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published",
+      "views": 49,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "channel": "HWIR",
       "title": "40:001:01.01 Matthew 1:1-8 Passage from Matthew 1:1-8",
       "video_id": "U5CNSQ5WcrI",
       "ab_order": "AB",
@@ -481,7 +525,7 @@
       "video_id": "WczTycjnqKY",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-24)",
+      "pub_status": "Published",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -591,8 +635,8 @@
       "video_id": "20KCKkUbLN0",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-24)",
-      "views": 0,
+      "pub_status": "Published",
+      "views": 4,
       "likes": 0,
       "comments": 0
     },
@@ -1135,9 +1179,9 @@
         "ready_for_suno": 5348,
         "suno_submitted": 8,
         "audio_ready": 17,
-        "rendered": 6,
+        "rendered": 5,
         "yt_uploaded": 13,
-        "yt_enriched": 12,
+        "yt_enriched": 13,
         "failed": 0,
         "cancelled": 245
       },
@@ -1147,9 +1191,9 @@
         "ready_for_suno": 5349,
         "suno_submitted": 6,
         "audio_ready": 22,
-        "rendered": 7,
+        "rendered": 6,
         "yt_uploaded": 7,
-        "yt_enriched": 12,
+        "yt_enriched": 13,
         "failed": 0,
         "cancelled": 245
       },
@@ -1159,9 +1203,9 @@
         "ready_for_suno": 5352,
         "suno_submitted": 8,
         "audio_ready": 22,
-        "rendered": 7,
+        "rendered": 6,
         "yt_uploaded": 6,
-        "yt_enriched": 5,
+        "yt_enriched": 6,
         "failed": 0,
         "cancelled": 246
       },
@@ -1171,9 +1215,9 @@
         "ready_for_suno": 5349,
         "suno_submitted": 10,
         "audio_ready": 23,
-        "rendered": 7,
+        "rendered": 6,
         "yt_uploaded": 6,
-        "yt_enriched": 8,
+        "yt_enriched": 9,
         "failed": 0,
         "cancelled": 246
       },
@@ -1782,7 +1826,7 @@
       "sched": 7,
       "segment_id": "23:001:02",
       "code": "HWIR",
-      "p01": "12429 (yt_uploaded)",
+      "p01": "12429 (yt_enriched)",
       "p02": "22532 (yt_uploaded)",
       "s01": "21 (rendered)",
       "s02": "22 (rendered)",
@@ -1792,7 +1836,7 @@
       "sched": 7,
       "segment_id": "23:001:02",
       "code": "HWIRK",
-      "p01": "12430 (yt_uploaded)",
+      "p01": "12430 (yt_enriched)",
       "p02": "22533 (yt_uploaded)",
       "s01": "46 (rendered)",
       "s02": "\u2014",
@@ -1822,7 +1866,7 @@
       "sched": 7,
       "segment_id": "23:001:02",
       "code": "SFHW",
-      "p01": "12431 (yt_uploaded)",
+      "p01": "12431 (yt_enriched)",
       "p02": "22534 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -1832,7 +1876,7 @@
       "sched": 7,
       "segment_id": "23:001:02",
       "code": "SFHWK",
-      "p01": "12432 (yt_uploaded)",
+      "p01": "12432 (yt_enriched)",
       "p02": "22535 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -2313,7 +2357,7 @@
       "segment_id": "19:003:01",
       "code": "HWIR",
       "p01": "10301 (yt_uploaded)",
-      "p02": "22562 (rendered)",
+      "p02": "22562 (yt_uploaded)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -2322,7 +2366,7 @@
       "sched": 14,
       "segment_id": "19:003:01",
       "code": "HWIRK",
-      "p01": "10302 (rendered)",
+      "p01": "10302 (yt_uploaded)",
       "p02": "22563 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -2342,7 +2386,7 @@
       "sched": 14,
       "segment_id": "19:003:01",
       "code": "SFHW",
-      "p01": "10303 (rendered)",
+      "p01": "10303 (yt_uploaded)",
       "p02": "22560 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -2352,7 +2396,7 @@
       "sched": 14,
       "segment_id": "19:003:01",
       "code": "SFHWK",
-      "p01": "10304 (rendered)",
+      "p01": "10304 (yt_uploaded)",
       "p02": "22561 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -3257,113 +3301,113 @@
       ],
       "rendered": [
         {
-          "code": "HWIRK",
-          "id": 10302,
-          "title": "19:003:01.01 Psalms 3:1-8 Let's Praise God Together",
-          "suno_clip_id": "4676fbb3-f7bd-4838-b5b0-c922d65198fa",
-          "youtube_video_id": null
-        },
-        {
-          "code": "SFHW",
-          "id": 10303,
-          "title": "19:003:01.01 Psalms 3:1-8 Shield Around My Soul",
-          "suno_clip_id": "91404c84-d969-49b8-b087-5857b531ba17",
-          "youtube_video_id": null
-        },
-        {
-          "code": "SFHWK",
-          "id": 10304,
-          "title": "19:003:01.01 Psalms 3:1-8 God Lifts My Head",
-          "suno_clip_id": "1b02c138-beb4-4211-a55f-546d22a14d4b",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIR",
-          "id": 22562,
-          "title": "HWIR: 19:003:01.02 Psalms 3:1-8 Praise and Adoration to the Lord",
-          "suno_clip_id": "57a80fb8-b8f4-4a9b-88f5-1d0c1d13aef4",
-          "youtube_video_id": null
-        },
-        {
           "code": "HWIR",
           "id": 12437,
           "title": "23:001:04.01 Isaiah 1:17-22 Passage from Isaiah 1:17-22",
           "suno_clip_id": "ba26b448-90a6-45eb-b340-59ca0738a15e",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIRK",
+          "id": 12438,
+          "title": "23:001:04.01 Isaiah 1:17-22 Bible Story: Isaiah 1:17-22",
+          "suno_clip_id": "90deb929-fa98-4b0a-a8ce-a883c7f92551",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHW",
+          "id": 12439,
+          "title": "23:001:04.01 Isaiah 1:17-22 Wash Us White As Snow",
+          "suno_clip_id": "b27228c6-86a9-464f-96c6-00499b844f2f",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWK",
+          "id": 12440,
+          "title": "23:001:04.01 Isaiah 1:17-22 Snow White And Shiny",
+          "suno_clip_id": "e8b6f701-f7d6-4931-8f43-86f6b3850b0a",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIR",
+          "id": 22564,
+          "title": "HWIR: 23:001:04.02 Isaiah 1:17-22 Passage from Isaiah 1:17-22",
+          "suno_clip_id": "6e24b9fc-036c-46dc-92e9-e4248a2917fc",
           "youtube_video_id": null
         }
       ],
       "yt_uploaded": [
         {
           "code": "HWIR",
+          "id": 22562,
+          "title": "HWIR: 19:003:01.02 Psalms 3:1-8 Praise and Adoration to the Lord",
+          "suno_clip_id": "57a80fb8-b8f4-4a9b-88f5-1d0c1d13aef4",
+          "youtube_video_id": "91J_ekmUdKQ"
+        },
+        {
+          "code": "SFHWK",
+          "id": 10304,
+          "title": "19:003:01.01 Psalms 3:1-8 God Lifts My Head",
+          "suno_clip_id": "1b02c138-beb4-4211-a55f-546d22a14d4b",
+          "youtube_video_id": "JBqAClSKdt8"
+        },
+        {
+          "code": "SFHW",
+          "id": 10303,
+          "title": "19:003:01.01 Psalms 3:1-8 Shield Around My Soul",
+          "suno_clip_id": "91404c84-d969-49b8-b087-5857b531ba17",
+          "youtube_video_id": "ID-32vm5WKs"
+        },
+        {
+          "code": "HWIRK",
+          "id": 10302,
+          "title": "19:003:01.01 Psalms 3:1-8 Let's Praise God Together",
+          "suno_clip_id": "4676fbb3-f7bd-4838-b5b0-c922d65198fa",
+          "youtube_video_id": "BG8x30tdUaY"
+        },
+        {
+          "code": "HWIR",
           "id": 10301,
           "title": "19:003:01.01 Psalms 3:1-8 Praise and Adoration to the Lord",
           "suno_clip_id": "48f93a2e-7cdb-4cdb-927d-615f652d2603",
           "youtube_video_id": "UxStghLWA1U"
-        },
-        {
-          "code": "HWIR",
-          "id": 22556,
-          "title": "HWIR: 01:001:04.02 Genesis 1:22-26 Praise and Adoration to the Lord",
-          "suno_clip_id": "30532902-be5c-4866-8f3b-bde422aab96e",
-          "youtube_video_id": "3ki7e-dASAI"
-        },
-        {
-          "code": "SFHWK",
-          "id": 36,
-          "title": "01:001:04.01 Genesis 1:22-26 God Made It All",
-          "suno_clip_id": "73589db8-8dc3-4c1b-a705-924fd03fa8a4",
-          "youtube_video_id": "5sOGIaVLkdc"
-        },
-        {
-          "code": "SFHW",
-          "id": 35,
-          "title": "01:001:04.01 Genesis 1:22-26 Breath of the Maker",
-          "suno_clip_id": "f5df8ba7-4841-4478-a7f3-3624d8accbec",
-          "youtube_video_id": "JpR2-lK9SJ4"
-        },
-        {
-          "code": "HWIRK",
-          "id": 34,
-          "title": "01:001:04.01 Genesis 1:22-26 Let's Praise God Together",
-          "suno_clip_id": "14302980-93c5-4b91-bd88-51e977f32583",
-          "youtube_video_id": "lsJhS-2wWw4"
         }
       ],
       "yt_enriched": [
+        {
+          "code": "SFHWK",
+          "id": 12432,
+          "title": "23:001:02.01 Isaiah 1:6-10 Safe in Gods Great Love",
+          "suno_clip_id": "5de331f2-6cdc-4166-a97d-47a6a06163cc",
+          "youtube_video_id": "xRa4aFewcmM"
+        },
+        {
+          "code": "SFHW",
+          "id": 12431,
+          "title": "23:001:02.01 Isaiah 1:6-10 Mercy Amid The Ruins",
+          "suno_clip_id": "5720421a-828d-4b8b-a037-2352a92b8bbc",
+          "youtube_video_id": "XN0ENwUvvG0"
+        },
+        {
+          "code": "HWIRK",
+          "id": 12430,
+          "title": "23:001:02.01 Isaiah 1:6-10 God's Warning",
+          "suno_clip_id": "2b59c885-4d4b-4b47-99dd-60bf547f9172",
+          "youtube_video_id": "Nx76wuEyuew"
+        },
+        {
+          "code": "HWIR",
+          "id": 12429,
+          "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
+          "suno_clip_id": "254c5223-3eb5-48ed-b3ab-dc0f7db5c441",
+          "youtube_video_id": "4djqHoRWAVI"
+        },
         {
           "code": "SFHWK",
           "id": 22531,
           "title": "SFHWK: 19:002:01.02 Psalms 2:1-9 Gods Chosen King",
           "suno_clip_id": "a617235a-b0d4-4a23-b3af-d4a2cd2dcb4f",
           "youtube_video_id": "R_vvlXjgK-0"
-        },
-        {
-          "code": "SFHW",
-          "id": 22530,
-          "title": "SFHW: 19:002:01.02 Psalms 2:1-9 Crown of Holy Zion",
-          "suno_clip_id": "a5e0c782-6caa-49f0-a90f-4ec9ca5da38b",
-          "youtube_video_id": "uIGrzXrLLZI"
-        },
-        {
-          "code": "HWIRK",
-          "id": 22529,
-          "title": "HWIRK: 19:002:01.02 Psalms 2:1-9 God's Warning",
-          "suno_clip_id": "e66f7de1-ed8b-45e2-94e0-97fc108b28d1",
-          "youtube_video_id": "20KCKkUbLN0"
-        },
-        {
-          "code": "HWIR",
-          "id": 22528,
-          "title": "HWIR: 19:002:01.02 Psalms 2:1-9 The Righteous Judgment of God",
-          "suno_clip_id": "8beb0ffd-75fc-4e91-a1cd-f13dd851ecef",
-          "youtube_video_id": "yUObT-cNOak"
-        },
-        {
-          "code": "SFHWK",
-          "id": 10296,
-          "title": "19:002:01.01 Psalms 2:1-9 Gods Chosen King",
-          "suno_clip_id": "b90fb236-c29a-4dcd-a56b-f1b2657a1efd",
-          "youtube_video_id": "zQZr8t9lOac"
         }
       ]
     },
