@@ -99,8 +99,9 @@
         ['Phase 1 (Initial)', s.phase_1],
         ['Phase 2 (Swapped)', s.phase_2],
         ['Shorts', (d.shorts_summary && d.shorts_summary.total_shorts) || 0],
-        ['Battle Shorts', (d.battle_summary && d.battle_summary.total_battles) || 0],
         ['Shorts Views', (d.shorts_summary && d.shorts_summary.total_views) || 0],
+        ['Battle Shorts', (d.battle_summary && d.battle_summary.total_battles) || 0],
+        ['Battle Shorts Views', (d.battle_summary && d.battle_summary.total_views) || 0],
       ].map(([k,v]) => `<div class="card"><div class="label">${k}</div><div class="val">${v}</div></div>`).join('');
       const chEmoji = {HWIR:'🟦',HWIRK:'🟪',SFHW:'🟩',SFHWK:'🟥',HWIRW:'🟧',SFHWW:'🟨',HWIRL:'🟫',SFHWL:'⬛️'};
       const chPill = c => {
