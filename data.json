@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27 05:00:56 MYT (+08:00)",
+  "generated_at": "2026-12-27 15:35:27 MYT (+08:00)",
   "summary": {
     "total_videos": 76,
-    "total_views": 197,
+    "total_views": 182,
     "phase_1": 76,
     "phase_2": 0
   },
@@ -83,7 +83,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "-"
+      "pub_status": "Scheduled (2026-12-28)"
     },
     {
       "channel": "HWIR",
@@ -93,7 +93,7 @@
       "youtube_video_id": "KeJcaeRjtwk",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 3,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "pub_status": "Published"
@@ -109,7 +109,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "-"
+      "pub_status": "Scheduled (2026-12-28)"
     },
     {
       "channel": "HWIR",
@@ -135,7 +135,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "-"
+      "pub_status": "Scheduled (2026-12-27)"
     },
     {
       "channel": "HWIR",
@@ -145,10 +145,10 @@
       "youtube_video_id": "JkxKiZbWZBI",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0,
-      "likes": 0,
+      "views": 60,
+      "likes": 2,
       "comments": 0,
-      "pub_status": "-"
+      "pub_status": "Published"
     },
     {
       "channel": "HWIRK",
@@ -158,10 +158,10 @@
       "youtube_video_id": "UPBjLhhVyDo",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0,
+      "views": 61,
       "likes": 0,
       "comments": 0,
-      "pub_status": "-"
+      "pub_status": "Published"
     },
     {
       "channel": "SFHW",
@@ -174,7 +174,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "-"
+      "pub_status": "Scheduled (2026-12-28)"
     },
     {
       "channel": "SFHWL",
@@ -210,10 +210,10 @@
       "youtube_video_id": "4esuvk0YL60",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 18,
-      "likes": 1,
+      "views": 0,
+      "likes": 0,
       "comments": 0,
-      "pub_status": "Published"
+      "pub_status": "-"
     },
     {
       "channel": "HWIRK",
@@ -223,10 +223,10 @@
       "youtube_video_id": "QecYs274XqI",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 87,
+      "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "Published"
+      "pub_status": "-"
     },
     {
       "channel": "SFHW",
@@ -252,7 +252,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "Scheduled (2026-12-28)"
+      "pub_status": "-"
     },
     {
       "channel": "SFHWL",
@@ -288,10 +288,10 @@
       "youtube_video_id": "2mGkKOcN0M8",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 2,
+      "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "Published"
+      "pub_status": "-"
     },
     {
       "channel": "HWIRK",
@@ -301,10 +301,10 @@
       "youtube_video_id": "Cq6RT6f1cYo",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 114,
+      "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "Published"
+      "pub_status": "-"
     },
     {
       "channel": "SFHW",
@@ -314,10 +314,10 @@
       "youtube_video_id": "QKw68mm1iE8",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0,
+      "views": 17,
       "likes": 0,
       "comments": 0,
-      "pub_status": "-"
+      "pub_status": "Published"
     },
     {
       "channel": "SFHWK",
@@ -330,7 +330,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "Scheduled (2026-12-27)"
+      "pub_status": "-"
     },
     {
       "channel": "SFHWL",
@@ -364,7 +364,7 @@
   },
   "shorts_summary": {
     "total_shorts": 49,
-    "total_views": 1007
+    "total_views": 336
   },
   "videos": [
     {
@@ -539,7 +539,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 0
     },
@@ -561,7 +561,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 7,
+      "views": 8,
       "likes": 1,
       "comments": 0
     },
@@ -582,8 +582,8 @@
       "video_id": "GQWBNJ6uZ6M",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 4,
+      "pub_status": "-",
+      "views": 0,
       "likes": 0,
       "comments": 0
     },
@@ -824,7 +824,7 @@
       "video_id": "Wa81nq386Ds",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -857,7 +857,7 @@
       "video_id": "kaMLsNgZtbY",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -912,8 +912,8 @@
       "video_id": "P3Eg7xYtIpo",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
+      "pub_status": "Published",
+      "views": 1,
       "likes": 0,
       "comments": 0
     },
@@ -923,8 +923,8 @@
       "video_id": "WLdtMwOZYtI",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
-      "views": 14,
+      "pub_status": "-",
+      "views": 0,
       "likes": 0,
       "comments": 0
     },
@@ -1224,10 +1224,10 @@
       "video_id": "kwnqkrspftE",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 316,
-      "likes": 22,
-      "comments": 1
+      "pub_status": "-",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     {
       "channel": "HWIR",
@@ -1236,9 +1236,9 @@
       "video_id": "y9BRco1z1os",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
-      "views": 267,
-      "likes": 17,
+      "pub_status": "-",
+      "views": 0,
+      "likes": 0,
       "comments": 0
     },
     {
@@ -1248,8 +1248,8 @@
       "video_id": "N1DH3C7X5XM",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 3,
+      "pub_status": "-",
+      "views": 0,
       "likes": 0,
       "comments": 0
     },
@@ -1284,8 +1284,8 @@
       "video_id": "PhXXZZeDauw",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 59,
+      "pub_status": "-",
+      "views": 0,
       "likes": 0,
       "comments": 0
     },
@@ -1344,7 +1344,7 @@
       "video_id": "5eLknZc8304",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1356,7 +1356,7 @@
       "video_id": "bJLJ9SU58KQ",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Published",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1368,7 +1368,7 @@
       "video_id": "Qbdt6H-OlSI",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1416,7 +1416,7 @@
       "video_id": "EWjB4CVBFTc",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1428,7 +1428,7 @@
       "video_id": "k7eVxmm46tY",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1440,8 +1440,8 @@
       "video_id": "WL8sG9-eWSQ",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 9,
+      "pub_status": "-",
+      "views": 0,
       "likes": 0,
       "comments": 0
     },
@@ -1452,7 +1452,7 @@
       "video_id": "HygK8yapnf8",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-28)",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1464,7 +1464,7 @@
       "video_id": "UsJ3tbFyzk4",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-28)",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1488,8 +1488,8 @@
       "video_id": "BP0H7pJEgnU",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
-      "views": 0,
+      "pub_status": "Published",
+      "views": 38,
       "likes": 0,
       "comments": 0
     },
@@ -1500,7 +1500,7 @@
       "video_id": "VH2w9-O3jBM",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-27)",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1512,7 +1512,7 @@
       "video_id": "triw25eb-fI",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1536,7 +1536,7 @@
       "video_id": "1NTnRKFCtAo",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1560,9 +1560,9 @@
       "video_id": "pI2fopaZizg",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
-      "views": 55,
-      "likes": 1,
+      "pub_status": "-",
+      "views": 0,
+      "likes": 0,
       "comments": 0
     },
     {
@@ -1572,7 +1572,7 @@
       "video_id": "nQCyLeqiDvc",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Published",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1584,7 +1584,7 @@
       "video_id": "sKQy_BYf260",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1596,7 +1596,7 @@
       "video_id": "zVhLw7eBTXI",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1608,7 +1608,7 @@
       "video_id": "71tXHibhA1I",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Published",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1668,7 +1668,7 @@
       "video_id": "x8EX2mTmefU",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-28)",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1692,7 +1692,7 @@
       "video_id": "W18iuBraUSU",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-28)",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1704,7 +1704,7 @@
       "video_id": "5b7OKguASbk",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-28)",
+      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
