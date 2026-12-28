@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 23:46:33 MYT (+08:00)",
+  "generated_at": "2026-12-29 00:13:44 MYT (+08:00)",
   "summary": {
     "total_videos": 87,
     "total_views": 218,
@@ -171,8 +171,8 @@
       "youtube_video_id": "yUG0gy1E8Qw",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 0,
-      "likes": 0,
+      "views": 3,
+      "likes": 1,
       "comments": 0,
       "pub_status": "Published"
     },
@@ -197,7 +197,7 @@
       "youtube_video_id": "-JCZN4FTz98",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 164,
+      "views": 163,
       "likes": 0,
       "comments": 0,
       "pub_status": "Published"
@@ -353,7 +353,7 @@
       "youtube_video_id": "1KBvbmNJYnI",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 6,
+      "views": 18,
       "likes": 0,
       "comments": 0,
       "pub_status": "Published"
@@ -491,11 +491,11 @@
   ],
   "battle_summary": {
     "total_battles": 37,
-    "total_views": 709
+    "total_views": 723
   },
   "shorts_summary": {
     "total_shorts": 81,
-    "total_views": 2436
+    "total_views": 2438
   },
   "videos": [
     {
@@ -1705,7 +1705,7 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published",
-      "views": 5,
+      "views": 6,
       "likes": 1,
       "comments": 0
     },
@@ -2089,7 +2089,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published",
-      "views": 40,
+      "views": 41,
       "likes": 1,
       "comments": 0
     },
@@ -2434,12 +2434,12 @@
     {
       "code": "HWIR",
       "staging": {
-        "songs": 0,
-        "duration_fmt": "00:00"
+        "songs": 5,
+        "duration_fmt": "15:08"
       },
       "to_record": {
-        "songs": 8,
-        "duration_fmt": "28:07"
+        "songs": 3,
+        "duration_fmt": "12:59"
       },
       "master": {
         "songs": 64,
@@ -5273,9 +5273,9 @@
         "OT3": 2,
         "NT4": 2,
         "done_segments": 10,
-        "pace_per_day": 0.32,
+        "pace_per_day": 0.31,
         "start_date": "2026-11-28",
-        "est_finish": "2072-07-14"
+        "est_finish": "2074-01-02"
       },
       {
         "code": "HWIRK",
@@ -5284,9 +5284,9 @@
         "OT3": 2,
         "NT4": 2,
         "done_segments": 10,
-        "pace_per_day": 0.32,
+        "pace_per_day": 0.31,
         "start_date": "2026-11-28",
-        "est_finish": "2072-07-14"
+        "est_finish": "2074-01-02"
       },
       {
         "code": "SFHW",
@@ -5295,9 +5295,9 @@
         "OT3": 2,
         "NT4": 1,
         "done_segments": 9,
-        "pace_per_day": 0.29,
+        "pace_per_day": 0.28,
         "start_date": "2026-11-28",
-        "est_finish": "2077-08-08"
+        "est_finish": "2079-03-29"
       },
       {
         "code": "SFHWK",
@@ -5306,9 +5306,9 @@
         "OT3": 2,
         "NT4": 2,
         "done_segments": 10,
-        "pace_per_day": 0.32,
+        "pace_per_day": 0.31,
         "start_date": "2026-11-28",
-        "est_finish": "2072-07-14"
+        "est_finish": "2074-01-02"
       },
       {
         "code": "HWIRW",
@@ -5317,9 +5317,9 @@
         "OT3": 0,
         "NT4": 1,
         "done_segments": 4,
-        "pace_per_day": 0.57,
+        "pace_per_day": 0.5,
         "start_date": "2026-12-22",
-        "est_finish": "2052-09-23"
+        "est_finish": "2056-05-29"
       },
       {
         "code": "SFHWW",
@@ -5328,9 +5328,9 @@
         "OT3": 1,
         "NT4": 1,
         "done_segments": 5,
-        "pace_per_day": 0.71,
+        "pace_per_day": 0.62,
         "start_date": "2026-12-22",
-        "est_finish": "2047-07-30"
+        "est_finish": "2050-07-10"
       },
       {
         "code": "HWIRL",
@@ -5350,9 +5350,9 @@
         "OT3": 1,
         "NT4": 1,
         "done_segments": 5,
-        "pace_per_day": 0.71,
+        "pace_per_day": 0.62,
         "start_date": "2026-12-22",
-        "est_finish": "2047-07-30"
+        "est_finish": "2050-07-10"
       }
     ]
   }
