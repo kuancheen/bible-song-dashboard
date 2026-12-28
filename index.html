@@ -45,9 +45,15 @@
     .legend { font-size:0.75rem; color:var(--muted); display:grid; gap:3px; }
     .legend span { display:inline-flex; align-items:center; gap:6px; }
     .dot { width:8px; height:8px; border-radius:2px; display:inline-block; flex:none; }
-    .gantt-row { display:grid; grid-template-columns:120px 1fr 210px; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid #243044; font-size:0.85rem; }
-    .gantt-bar { height:18px; background:#1f2a3d; border-radius:6px; overflow:hidden; display:flex; }
+    .gantt-row { display:grid; grid-template-columns:120px 1fr 210px; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid #243044; font-size:0.85rem; position:relative; }
+    .gantt-bar-wrap { position:relative; }
+    .gantt-bar { height:18px; background:#1f2a3d; border-radius:6px; overflow:hidden; display:flex; cursor:pointer; }
     .gantt-seg { height:100%; }
+    .gantt-tip { display:none; position:absolute; left:0; top:24px; z-index:20; width:min(360px,90vw); background:#0f1623; border:1px solid #334155; border-radius:8px; padding:10px 12px; box-shadow:0 8px 24px rgba(0,0,0,0.6); }
+    .gantt-bar-wrap:hover .gantt-tip, .gantt-bar-wrap:focus-within .gantt-tip { display:block; }
+    .gantt-sub { margin-bottom:6px; font-size:0.75rem; color:var(--muted); }
+    .gantt-sub:last-child { margin-bottom:0; }
+    .gantt-sub-bar { height:8px; background:#1f2a3d; border-radius:4px; overflow:hidden; margin-top:2px; }
     @media (max-width:700px) { .gantt-row { grid-template-columns:1fr; gap:6px; } }
   </style>
 </head>
@@ -113,6 +119,7 @@
       <h2 style="margin-top:8px;font-size:1.1rem">🥧 Active Production Status by Channel (Long-Form + Shorts + Battle Shorts)</h2>
       <div class="pie-grid" id="channel-pies"></div>
       <h2 style="margin-top:24px;font-size:1.1rem">📅 Bible Completion Gantt &amp; Forecast (5,376 Segments: OT1 · OT2 · OT3 · NT4)</h2>
+      <div class="sub" style="margin-bottom:10px">Note: <b>Completed</b> = <code>yt_enriched</code>. Hover or focus a bar to see the 4 individual OT1–NT4 progress bars.</div>
       <div class="card" id="bible-gantt"></div>
     </div>
   </div>
@@ -315,14 +322,24 @@
           const w3 = ((c.OT3 / tot) * 100).toFixed(2);
           const w4 = ((c.NT4 / tot) * 100).toFixed(2);
           const pct = ((c.done_segments / tot) * 100).toFixed(2);
+          const subBar = (label, val, maxV, col) => {
+            const p = maxV ? ((val / maxV) * 100).toFixed(2) : '0.00';
+            return `<div class="gantt-sub"><div>${label}: <b>${val}</b> / ${maxV} (${p}%)</div><div class="gantt-sub-bar"><div style="width:${p}%;height:100%;background:${col}"></div></div></div>`;
+          };
           return `<div class="gantt-row">
             <div>${chPill(c.code)}</div>
-            <div>
-              <div class="gantt-bar" title="${c.done_segments}/${tot} segments (${pct}%)">
+            <div class="gantt-bar-wrap" tabindex="0">
+              <div class="gantt-bar">
                 <div class="gantt-seg" style="width:${w1}%;background:#388bfd"></div>
                 <div class="gantt-seg" style="width:${w2}%;background:#8957e5"></div>
                 <div class="gantt-seg" style="width:${w3}%;background:#2dd4bf"></div>
                 <div class="gantt-seg" style="width:${w4}%;background:#3fb950"></div>
+              </div>
+              <div class="gantt-tip">
+                ${subBar('OT1 Torah/History', c.OT1, g.totals.OT1, '#388bfd')}
+                ${subBar('OT2 Poetry/Wisdom', c.OT2, g.totals.OT2, '#8957e5')}
+                ${subBar('OT3 Prophets', c.OT3, g.totals.OT3, '#2dd4bf')}
+                ${subBar('NT4 New Testament', c.NT4, g.totals.NT4, '#3fb950')}
               </div>
               <div style="font-size:0.75rem;color:var(--muted);margin-top:4px">${c.done_segments} / ${tot} segs (${pct}%) · ${c.pace_per_day}/day</div>
             </div>
