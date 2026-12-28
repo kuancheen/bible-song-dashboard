@@ -45,16 +45,15 @@
     .legend { font-size:0.75rem; color:var(--muted); display:grid; gap:3px; }
     .legend span { display:inline-flex; align-items:center; gap:6px; }
     .dot { width:8px; height:8px; border-radius:2px; display:inline-block; flex:none; }
-    .gantt-row { display:grid; grid-template-columns:120px 1fr 210px; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid #243044; font-size:0.85rem; position:relative; }
-    .gantt-bar-wrap { position:relative; }
+    .gantt-row { display:grid; grid-template-columns:120px 1fr 210px; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid #243044; font-size:0.85rem; }
     .gantt-bar { height:18px; background:#1f2a3d; border-radius:6px; overflow:hidden; display:flex; cursor:pointer; }
+    .gantt-bar:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
     .gantt-seg { height:100%; }
-    .gantt-tip { display:none; position:absolute; left:0; top:24px; z-index:20; width:min(360px,90vw); background:#0f1623; border:1px solid #334155; border-radius:8px; padding:10px 12px; box-shadow:0 8px 24px rgba(0,0,0,0.6); }
-    .gantt-row:nth-last-child(-n+3) .gantt-tip { top:auto; bottom:calc(100% + 6px); }
-    .gantt-bar-wrap:hover .gantt-tip, .gantt-bar-wrap:focus-within .gantt-tip { display:block; }
-    .gantt-sub { margin-bottom:6px; font-size:0.75rem; color:var(--muted); }
+    dialog.gantt-modal { background:var(--card); color:var(--text); border:1px solid #334155; border-radius:12px; padding:20px 24px; width:min(560px,92vw); box-shadow:0 16px 48px rgba(0,0,0,0.7); }
+    dialog.gantt-modal::backdrop { background:rgba(0,0,0,0.65); }
+    .gantt-sub { margin-bottom:12px; font-size:0.9rem; color:var(--text); }
     .gantt-sub:last-child { margin-bottom:0; }
-    .gantt-sub-bar { height:8px; background:#1f2a3d; border-radius:4px; overflow:hidden; margin-top:2px; }
+    .gantt-sub-bar { height:14px; background:#1f2a3d; border-radius:6px; overflow:hidden; margin-top:5px; }
     @media (max-width:700px) { .gantt-row { grid-template-columns:1fr; gap:6px; } }
   </style>
 </head>
@@ -120,8 +119,15 @@
       <h2 style="margin-top:8px;font-size:1.1rem">🥧 Active Production Status by Channel (Long-Form + Shorts + Battle Shorts)</h2>
       <div class="pie-grid" id="channel-pies"></div>
       <h2 style="margin-top:24px;font-size:1.1rem">📅 Bible Completion Gantt &amp; Forecast (5,376 Segments: OT1 · OT2 · OT3 · NT4)</h2>
-      <div class="sub" style="margin-bottom:10px">Note: <b>Completed</b> = <code>yt_enriched</code>. Hover or focus a bar to see the 4 individual OT1–NT4 progress bars.</div>
+      <div class="sub" style="margin-bottom:10px">Note: <b>Completed</b> = <code>yt_enriched</code>. Click any bar to inspect the 4 OT1–NT4 progress bars in detail.</div>
       <div class="card" id="bible-gantt"></div>
+      <dialog class="gantt-modal" id="gantt-modal">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+          <div id="gantt-modal-title" style="font-size:1.05rem;font-weight:700"></div>
+          <button type="button" id="gantt-modal-close" style="background:#1f2a3d;color:var(--text);border:1px solid #334155;border-radius:6px;padding:4px 10px;cursor:pointer">✕</button>
+        </div>
+        <div id="gantt-modal-body"></div>
+      </dialog>
     </div>
   </div>
   <script>
@@ -323,24 +329,14 @@
           const w3 = ((c.OT3 / tot) * 100).toFixed(2);
           const w4 = ((c.NT4 / tot) * 100).toFixed(2);
           const pct = ((c.done_segments / tot) * 100).toFixed(2);
-          const subBar = (label, val, maxV, col) => {
-            const p = maxV ? ((val / maxV) * 100).toFixed(2) : '0.00';
-            return `<div class="gantt-sub"><div>${label}: <b>${val}</b> / ${maxV} (${p}%)</div><div class="gantt-sub-bar"><div style="width:${p}%;height:100%;background:${col}"></div></div></div>`;
-          };
           return `<div class="gantt-row">
             <div>${chPill(c.code)}</div>
-            <div class="gantt-bar-wrap" tabindex="0">
-              <div class="gantt-bar">
+            <div>
+              <div class="gantt-bar" role="button" tabindex="0" data-code="${c.code}" title="${c.done_segments}/${tot} segs (${pct}%) — click for details">
                 <div class="gantt-seg" style="width:${w1}%;background:#388bfd"></div>
                 <div class="gantt-seg" style="width:${w2}%;background:#8957e5"></div>
                 <div class="gantt-seg" style="width:${w3}%;background:#2dd4bf"></div>
                 <div class="gantt-seg" style="width:${w4}%;background:#3fb950"></div>
-              </div>
-              <div class="gantt-tip">
-                ${subBar('OT1 Torah/History', c.OT1, g.totals.OT1, '#388bfd')}
-                ${subBar('OT2 Poetry/Wisdom', c.OT2, g.totals.OT2, '#8957e5')}
-                ${subBar('OT3 Prophets', c.OT3, g.totals.OT3, '#2dd4bf')}
-                ${subBar('NT4 New Testament', c.NT4, g.totals.NT4, '#3fb950')}
               </div>
               <div style="font-size:0.75rem;color:var(--muted);margin-top:4px">${c.done_segments} / ${tot} segs (${pct}%) · ${c.pace_per_day}/day</div>
             </div>
@@ -348,6 +344,33 @@
           </div>`;
         }).join('');
         document.getElementById('bible-gantt').innerHTML = header + rows;
+        const modal = document.getElementById('gantt-modal');
+        const mTitle = document.getElementById('gantt-modal-title');
+        const mBody = document.getElementById('gantt-modal-body');
+        document.getElementById('gantt-modal-close').onclick = () => modal.close();
+        modal.onclick = e => { if (e.target === modal) modal.close(); };
+        const subBar = (label, val, maxV, col) => {
+          const p = maxV ? ((val / maxV) * 100).toFixed(2) : '0.00';
+          return `<div class="gantt-sub"><div style="display:flex;justify-content:space-between"><span>${label}</span><span><b>${val}</b> / ${maxV} (${p}%)</span></div><div class="gantt-sub-bar"><div style="width:${p}%;height:100%;background:${col}"></div></div></div>`;
+        };
+        const openGanttModal = code => {
+          const c = (g.channels || []).find(x => x.code === code);
+          if (!c) return;
+          const tot = g.total_segments || 5376;
+          const pct = ((c.done_segments / tot) * 100).toFixed(2);
+          mTitle.innerHTML = `${chPill(c.code)} — ${c.done_segments} / ${tot} segments (${pct}%)`;
+          mBody.innerHTML =
+            subBar('OT1 Torah/History', c.OT1, g.totals.OT1, '#388bfd') +
+            subBar('OT2 Poetry/Wisdom', c.OT2, g.totals.OT2, '#8957e5') +
+            subBar('OT3 Prophets', c.OT3, g.totals.OT3, '#2dd4bf') +
+            subBar('NT4 New Testament', c.NT4, g.totals.NT4, '#3fb950') +
+            `<div style="margin-top:14px;padding-top:10px;border-top:1px solid #243044;font-size:0.82rem;color:var(--muted);display:flex;justify-content:space-between"><span>Start: <b>${c.start_date}</b></span><span>Pace: <b>${c.pace_per_day}/day</b></span><span>Est. Finish: <b style="color:var(--text)">${c.est_finish}</b></span></div>`;
+          modal.showModal();
+        };
+        document.querySelectorAll('#bible-gantt .gantt-bar').forEach(el => {
+          el.addEventListener('click', () => openGanttModal(el.dataset.code));
+          el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openGanttModal(el.dataset.code); } });
+        });
       }
     });
   </script>
