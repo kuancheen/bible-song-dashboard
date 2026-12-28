@@ -17,6 +17,10 @@
     table { width:100%; border-collapse:collapse; background:var(--card); border-radius:10px; overflow:hidden; }
     th, td { padding:10px 12px; text-align:left; border-bottom:1px solid #243044; font-size:0.88rem; }
     th { color:var(--muted); font-weight:600; }
+    th[data-sort] { cursor:pointer; user-select:none; white-space:nowrap; }
+    th[data-sort]:hover { color:var(--text); }
+    th[aria-sort="descending"]::after { content:" ↓"; color:var(--accent); }
+    th[aria-sort="ascending"]::after { content:" ↑"; color:var(--accent); }
     a { color:var(--accent); text-decoration:none; }
     .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:0.75rem; font-weight:600; background:#1f2a3d; border:1px solid #334155; color:var(--text); }
     .pill.ok { color:var(--ok); }
@@ -70,19 +74,19 @@
     <h2 style="margin-top:24px;font-size:1.1rem">🎵 Long-Form Videos</h2>
     <table>
       <thead>
-        <tr><th>Channel</th><th>Title</th><th>Video</th><th>Order</th><th>Cover</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr>
+        <tr><th>Channel</th><th>Title</th><th>Video</th><th>Order</th><th>Cover</th><th>Pub</th><th data-sort="num">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr>
       </thead>
       <tbody id="rows"></tbody>
     </table>
   <h2 style="margin-top:32px;font-size:1.1rem">📱 YouTube Shorts</h2>
   <table>
-    <thead><tr><th>Channel</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Cover</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr></thead>
+    <thead><tr><th>Channel</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Cover</th><th>Pub</th><th data-sort="num">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr></thead>
     <tbody id="shorts-rows"></tbody>
   </table>
 
   <h2 style="margin-top:32px;font-size:1.1rem">⚔️ Battle Shorts</h2>
   <table>
-    <thead><tr><th>Channel</th><th>Battle #</th><th>Segment</th><th>Status</th><th>Short</th><th>Order</th><th>Cover</th><th>Pub</th><th>Views</th><th>Likes</th><th>Comments</th></tr></thead>
+    <thead><tr><th>Channel</th><th>Battle #</th><th>Segment</th><th>Status</th><th>Short</th><th>Order</th><th>Cover</th><th>Pub</th><th data-sort="num">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr></thead>
     <tbody id="battle-rows"></tbody>
   </table>
 
@@ -94,15 +98,15 @@
 
   <h2 style="margin-top:32px;font-size:1.1rem">📊 DB Status (Long-Form, Shorts &amp; Battle Shorts)</h2>
   <table>
-    <thead><tr><th>Channel</th><th>Ready</th><th>Suno</th><th>Audio</th><th>Rendered</th><th>YT Up</th><th>YT Enrich</th><th>Failed</th><th>Cancelled</th><th>Total</th></tr></thead>
+    <thead><tr><th data-sort="str">Channel</th><th data-sort="num">Ready</th><th data-sort="num">Suno</th><th data-sort="num">Audio</th><th data-sort="num">Rendered</th><th data-sort="num">YT Up</th><th data-sort="num">YT Enrich</th><th data-sort="num">Failed</th><th data-sort="num">Cancelled</th><th data-sort="num">Total</th></tr></thead>
     <tbody id="db-lf-rows"></tbody>
   </table>
   <table style="margin-top:12px">
-    <thead><tr><th>Shorts Channel</th><th>Audio Cut</th><th>Rendered</th><th>YT Up</th><th>YT Enrich</th><th>Failed</th><th>Total</th></tr></thead>
+    <thead><tr><th data-sort="str">Shorts Channel</th><th data-sort="num">Audio Cut</th><th data-sort="num">Rendered</th><th data-sort="num">YT Up</th><th data-sort="num">YT Enrich</th><th data-sort="num">Failed</th><th data-sort="num">Total</th></tr></thead>
     <tbody id="db-sh-rows"></tbody>
   </table>
   <table style="margin-top:12px">
-    <thead><tr><th>Battle Shorts</th><th>Rendered</th><th>YT Up</th><th>YT Enrich</th><th>Failed</th><th>Total</th></tr></thead>
+    <thead><tr><th data-sort="str">Battle Shorts</th><th data-sort="num">Rendered</th><th data-sort="num">YT Up</th><th data-sort="num">YT Enrich</th><th data-sort="num">Failed</th><th data-sort="num">Total</th></tr></thead>
     <tbody id="db-bs-rows"></tbody>
   </table>
 
@@ -373,6 +377,32 @@
         });
       }
     });
+    (function() {
+      document.querySelectorAll('th[data-sort]').forEach(th => {
+        th.addEventListener('click', () => {
+          const table = th.closest('table');
+          const tbody = table.querySelector('tbody');
+          const idx = Array.from(th.parentNode.children).indexOf(th);
+          const isNum = th.dataset.sort === 'num';
+          const curr = th.getAttribute('aria-sort');
+          const dir = curr === 'descending' ? 'ascending' : 'descending';
+          table.querySelectorAll('th[data-sort]').forEach(h => h.removeAttribute('aria-sort'));
+          th.setAttribute('aria-sort', dir);
+          const rows = Array.from(tbody.querySelectorAll('tr'));
+          rows.sort((a, b) => {
+            const av = (a.children[idx]?.textContent || '').trim();
+            const bv = (b.children[idx]?.textContent || '').trim();
+            if (isNum) {
+              const an = parseFloat(av.replace(/[^0-9.-]/g, '')) || 0;
+              const bn = parseFloat(bv.replace(/[^0-9.-]/g, '')) || 0;
+              return dir === 'ascending' ? an - bn : bn - an;
+            }
+            return dir === 'ascending' ? av.localeCompare(bv) : bv.localeCompare(av);
+          });
+          rows.forEach(r => tbody.appendChild(r));
+        });
+      });
+    })();
   </script>
 </body>
 </html>
