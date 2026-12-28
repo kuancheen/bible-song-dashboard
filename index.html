@@ -34,12 +34,32 @@
     @media (forced-colors: active) {
       .pill { border:1px solid CanvasText; color:CanvasText; background:Canvas; }
     }
+    .tablist { display:flex; gap:8px; border-bottom:1px solid #243044; margin-bottom:20px; overflow-x:auto; }
+    [role="tab"] { position:relative; flex:none; background:none; border:none; color:var(--muted); padding:10px 14px; font-size:0.95rem; font-weight:600; cursor:pointer; }
+    [role="tab"][aria-selected="true"] { color:var(--accent); }
+    [role="tab"][aria-selected="true"]::after { content:""; position:absolute; inset:auto 0 0; border-block-end:3px solid var(--accent); }
+    .pie-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-bottom:28px; }
+    .pie-wrap { display:flex; align-items:center; gap:14px; margin-top:10px; }
+    .pie { width:84px; height:84px; border-radius:50%; flex:none; position:relative; display:flex; align-items:center; justify-content:center; }
+    .pie::after { content:attr(data-total); width:48px; height:48px; border-radius:50%; background:var(--card); display:flex; align-items:center; justify-content:center; font-size:0.85rem; font-weight:700; color:var(--text); }
+    .legend { font-size:0.75rem; color:var(--muted); display:grid; gap:3px; }
+    .legend span { display:inline-flex; align-items:center; gap:6px; }
+    .dot { width:8px; height:8px; border-radius:2px; display:inline-block; flex:none; }
+    .gantt-row { display:grid; grid-template-columns:120px 1fr 210px; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid #243044; font-size:0.85rem; }
+    .gantt-bar { height:18px; background:#1f2a3d; border-radius:6px; overflow:hidden; display:flex; }
+    .gantt-seg { height:100%; }
+    @media (max-width:700px) { .gantt-row { grid-template-columns:1fr; gap:6px; } }
   </style>
 </head>
 <body>
   <div class="wrap">
     <h1>Bible Song Factory — YouTube A/B &amp; Analytics</h1>
     <div class="sub" id="updated">Loading...</div>
+    <div class="tablist" role="tablist" aria-label="Dashboard sections">
+      <button type="button" role="tab" id="tab-overview" aria-selected="true">📊 Overview &amp; Tables</button>
+      <button type="button" role="tab" id="tab-charts" aria-selected="false">📈 Charts &amp; Bible Forecast</button>
+    </div>
+    <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
     <div class="grid" id="summary"></div>
     <h2 style="margin-top:24px;font-size:1.1rem">🎵 Long-Form Videos</h2>
     <table>
@@ -88,8 +108,43 @@
 
   <h2 style="margin-top:32px;font-size:1.1rem">🔍 Pipeline Peek (Next 5 per Stage)</h2>
   <div id="pipeline-peek"></div>
+    </div>
+    <div role="tabpanel" id="panel-charts" aria-labelledby="tab-charts" hidden="until-found">
+      <h2 style="margin-top:8px;font-size:1.1rem">🥧 Active Production Status by Channel (Long-Form + Shorts + Battle Shorts)</h2>
+      <div class="pie-grid" id="channel-pies"></div>
+      <h2 style="margin-top:24px;font-size:1.1rem">📅 Bible Completion Gantt &amp; Forecast (5,376 Segments: OT1 · OT2 · OT3 · NT4)</h2>
+      <div class="card" id="bible-gantt"></div>
+    </div>
   </div>
   <script>
+    (function() {
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+      function selectTab(tab) {
+        tabs.forEach((t, idx) => {
+          const sel = t === tab;
+          t.setAttribute('aria-selected', sel ? 'true' : 'false');
+          const p = panels[idx];
+          if (sel) {
+            p.removeAttribute('hidden');
+            p.setAttribute('tabindex', '0');
+          } else {
+            p.setAttribute('hidden', 'until-found');
+            p.removeAttribute('tabindex');
+          }
+        });
+      }
+      tabs.forEach((t, idx) => {
+        t.addEventListener('click', () => selectTab(t));
+        t.addEventListener('keydown', e => {
+          if (e.key === 'ArrowRight') selectTab(tabs[(idx + 1) % tabs.length]);
+          else if (e.key === 'ArrowLeft') selectTab(tabs[(idx - 1 + tabs.length) % tabs.length]);
+          else if (e.key === 'Home') selectTab(tabs[0]);
+          else if (e.key === 'End') selectTab(tabs[tabs.length - 1]);
+        });
+      });
+      panels.forEach((p, idx) => p.addEventListener('beforematch', () => selectTab(tabs[idx])));
+    })();
     fetch('data.json').then(r => r.json()).then(d => {
       document.getElementById('updated').textContent = 'Updated: ' + d.generated_at;
       const s = d.summary;
@@ -216,6 +271,65 @@
           renderSection('Long-Form', d.pipeline_peek.long_form || {}, false) +
           renderSection('Shorts (9:16)', d.pipeline_peek.shorts || {}, true) +
           renderSection('Battle Shorts (9:16)', d.pipeline_peek.battle_shorts || {}, true);
+      }
+      if (d.db_status && document.getElementById('channel-pies')) {
+        const lfMap = Object.fromEntries((d.db_status.long_form || []).map(r => [r.code, r]));
+        const shMap = Object.fromEntries((d.db_status.shorts || []).map(r => [r.code, r]));
+        const bsMap = Object.fromEntries((d.db_status.battle_shorts || []).map(r => [r.code, r]));
+        const slicesCfg = [
+          {label: 'LF Suno', color: '#64748b', get: (l) => l.suno_submitted || 0},
+          {label: 'LF Audio', color: '#388bfd', get: (l) => l.audio_ready || 0},
+          {label: 'LF Rendered', color: '#8957e5', get: (l) => l.rendered || 0},
+          {label: 'LF YT Up', color: '#d29922', get: (l) => l.yt_uploaded || 0},
+          {label: 'LF YT Enrich', color: '#3fb950', get: (l) => l.yt_enriched || 0},
+          {label: 'Shorts Active', color: '#2dd4bf', get: (l, s) => (s.audio_cut||0)+(s.rendered||0)+(s.yt_uploaded||0)+(s.yt_enriched||0)},
+          {label: 'Battle Shorts', color: '#db61a2', get: (l, s, b) => (b.rendered||0)+(b.yt_uploaded||0)+(b.yt_enriched||0)},
+        ];
+        document.getElementById('channel-pies').innerHTML = Object.keys(lfMap).map(code => {
+          const l = lfMap[code] || {}, s = shMap[code] || {}, b = bsMap[code] || {};
+          const parts = slicesCfg.map(cfg => ({...cfg, val: cfg.get(l, s, b)})).filter(p => p.val > 0);
+          const total = parts.reduce((a, p) => a + p.val, 0);
+          let acc = 0;
+          const stops = total ? parts.map(p => {
+            const start = (acc / total) * 100;
+            acc += p.val;
+            const end = (acc / total) * 100;
+            return `${p.color} ${start.toFixed(1)}% ${end.toFixed(1)}%`;
+          }).join(', ') : '#1f2a3d 0% 100%';
+          const legend = parts.length ? parts.map(p => `<span><i class="dot" style="background:${p.color}"></i>${p.label}: <b>${p.val}</b></span>`).join('') : '<span>No active items yet</span>';
+          return `<div class="card"><div>${chPill(code)}</div><div class="pie-wrap"><div class="pie" data-total="${total}" style="background:conic-gradient(${stops})"></div><div class="legend">${legend}</div></div></div>`;
+        }).join('');
+      }
+      if (d.bible_gantt && document.getElementById('bible-gantt')) {
+        const g = d.bible_gantt;
+        const header = `<div style="display:flex;gap:14px;flex-wrap:wrap;font-size:0.78rem;color:var(--muted);margin-bottom:10px">
+          <span><i class="dot" style="background:#388bfd"></i> OT1 Torah/History (${g.totals.OT1})</span>
+          <span><i class="dot" style="background:#8957e5"></i> OT2 Poetry/Wisdom (${g.totals.OT2})</span>
+          <span><i class="dot" style="background:#2dd4bf"></i> OT3 Prophets (${g.totals.OT3})</span>
+          <span><i class="dot" style="background:#3fb950"></i> NT4 New Testament (${g.totals.NT4})</span>
+        </div>`;
+        const rows = (g.channels || []).map(c => {
+          const tot = g.total_segments || 5376;
+          const w1 = ((c.OT1 / tot) * 100).toFixed(2);
+          const w2 = ((c.OT2 / tot) * 100).toFixed(2);
+          const w3 = ((c.OT3 / tot) * 100).toFixed(2);
+          const w4 = ((c.NT4 / tot) * 100).toFixed(2);
+          const pct = ((c.done_segments / tot) * 100).toFixed(2);
+          return `<div class="gantt-row">
+            <div>${chPill(c.code)}</div>
+            <div>
+              <div class="gantt-bar" title="${c.done_segments}/${tot} segments (${pct}%)">
+                <div class="gantt-seg" style="width:${w1}%;background:#388bfd"></div>
+                <div class="gantt-seg" style="width:${w2}%;background:#8957e5"></div>
+                <div class="gantt-seg" style="width:${w3}%;background:#2dd4bf"></div>
+                <div class="gantt-seg" style="width:${w4}%;background:#3fb950"></div>
+              </div>
+              <div style="font-size:0.75rem;color:var(--muted);margin-top:4px">${c.done_segments} / ${tot} segs (${pct}%) · ${c.pace_per_day}/day</div>
+            </div>
+            <div style="font-size:0.78rem;color:var(--muted)">Start: <b>${c.start_date}</b><br/>Est. Finish: <b style="color:var(--text)">${c.est_finish}</b></div>
+          </div>`;
+        }).join('');
+        document.getElementById('bible-gantt').innerHTML = header + rows;
       }
     });
   </script>
