@@ -50,6 +50,7 @@
     .gantt-bar { height:18px; background:#1f2a3d; border-radius:6px; overflow:hidden; display:flex; cursor:pointer; }
     .gantt-seg { height:100%; }
     .gantt-tip { display:none; position:absolute; left:0; top:24px; z-index:20; width:min(360px,90vw); background:#0f1623; border:1px solid #334155; border-radius:8px; padding:10px 12px; box-shadow:0 8px 24px rgba(0,0,0,0.6); }
+    .gantt-row:nth-last-child(-n+3) .gantt-tip { top:auto; bottom:calc(100% + 6px); }
     .gantt-bar-wrap:hover .gantt-tip, .gantt-bar-wrap:focus-within .gantt-tip { display:block; }
     .gantt-sub { margin-bottom:6px; font-size:0.75rem; color:var(--muted); }
     .gantt-sub:last-child { margin-bottom:0; }
