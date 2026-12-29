@@ -14,9 +14,10 @@
     .card { background:var(--card); border:1px solid #243044; border-radius:10px; padding:14px 16px; }
     .label { color:var(--muted); font-size:0.8rem; text-transform:uppercase; letter-spacing:.04em; }
     .val { font-size:1.5rem; font-weight:700; margin-top:4px; }
-    table { width:100%; border-collapse:collapse; background:var(--card); border-radius:10px; overflow:hidden; }
+    table { width:100%; border-collapse:separate; border-spacing:0; background:var(--card); border:1px solid #243044; border-radius:10px; }
     th, td { padding:10px 12px; text-align:left; border-bottom:1px solid #243044; font-size:0.88rem; }
-    th { color:var(--muted); font-weight:600; }
+    th { color:var(--muted); font-weight:600; background:var(--card); }
+    thead th { position:sticky; top:0; z-index:2; box-shadow:0 1px 0 #243044; }
     th[data-sort] { cursor:pointer; user-select:none; white-space:nowrap; }
     th[data-sort]:hover { color:var(--text); }
     th[aria-sort="descending"]::after { content:" ↓"; color:var(--accent); }
