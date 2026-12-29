@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-30 07:08:46 MYT (+08:00)",
+  "generated_at": "2026-12-30 07:35:32 MYT (+08:00)",
   "overview": {
+    "all": {
+      "published": 169,
+      "enriched": 232,
+      "phase_1": 238,
+      "phase_2": 0,
+      "views": 4185,
+      "likes": 125,
+      "comments": 2
+    },
+    "long": {
+      "published": 94,
+      "enriched": 109,
+      "phase_1": 109,
+      "phase_2": 0,
+      "views": 288,
+      "likes": 4,
+      "comments": 0
+    },
+    "shorts": {
+      "published": 57,
+      "enriched": 92,
+      "phase_1": 92,
+      "phase_2": 0,
+      "views": 3034,
+      "likes": 114,
+      "comments": 2
+    },
+    "battle": {
+      "published": 18,
+      "enriched": 31,
+      "phase_1": 37,
+      "phase_2": 0,
+      "views": 863,
+      "likes": 7,
+      "comments": 0
+    }
+  },
+  "prev_overview": {
     "all": {
       "published": 169,
       "enriched": 232,
@@ -38,7 +76,97 @@
       "comments": 0
     }
   },
-  "prev_overview": null,
+  "channel_summary": [
+    {
+      "published": 46,
+      "enriched": 58,
+      "phase_1": 62,
+      "phase_2": 0,
+      "views": 2213,
+      "likes": 98,
+      "comments": 2,
+      "code": "HWIR",
+      "subscribers": 20
+    },
+    {
+      "published": 40,
+      "enriched": 45,
+      "phase_1": 45,
+      "phase_2": 0,
+      "views": 679,
+      "likes": 2,
+      "comments": 0,
+      "code": "HWIRK",
+      "subscribers": 1
+    },
+    {
+      "published": 21,
+      "enriched": 27,
+      "phase_1": 28,
+      "phase_2": 0,
+      "views": 457,
+      "likes": 13,
+      "comments": 0,
+      "code": "SFHW",
+      "subscribers": 3
+    },
+    {
+      "published": 25,
+      "enriched": 30,
+      "phase_1": 30,
+      "phase_2": 0,
+      "views": 133,
+      "likes": 2,
+      "comments": 0,
+      "code": "SFHWK",
+      "subscribers": 1
+    },
+    {
+      "published": 11,
+      "enriched": 17,
+      "phase_1": 18,
+      "phase_2": 0,
+      "views": 72,
+      "likes": 1,
+      "comments": 0,
+      "code": "HWIRW",
+      "subscribers": 0
+    },
+    {
+      "published": 13,
+      "enriched": 22,
+      "phase_1": 22,
+      "phase_2": 0,
+      "views": 154,
+      "likes": 2,
+      "comments": 0,
+      "code": "SFHWW",
+      "subscribers": 1
+    },
+    {
+      "published": 0,
+      "enriched": 10,
+      "phase_1": 10,
+      "phase_2": 0,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "code": "HWIRL",
+      "subscribers": 0
+    },
+    {
+      "published": 13,
+      "enriched": 23,
+      "phase_1": 23,
+      "phase_2": 0,
+      "views": 477,
+      "likes": 7,
+      "comments": 0,
+      "code": "SFHWL",
+      "subscribers": 0
+    }
+  ],
+  "prev_channel_summary": null,
   "summary": {
     "total_videos": 109,
     "total_views": 288,
@@ -534,7 +662,7 @@
   },
   "shorts_summary": {
     "total_shorts": 92,
-    "total_views": 3023
+    "total_views": 3034
   },
   "videos": [
     {
@@ -1887,6 +2015,19 @@
       "comments": 0
     },
     {
+      "id": 60,
+      "channel": "SFHWL",
+      "title": "19:001:01.01 Psalms 1:1-6 Roots Beside The River",
+      "duration_s": 25.1,
+      "video_id": "lvG4RtujgX8",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-29)",
+      "views": 269,
+      "likes": 2,
+      "comments": 0
+    },
+    {
       "id": 3,
       "channel": "HWIR",
       "title": "19:001:01.01 Psalms 1:1-6 Passage from Psalms 1:1-6",
@@ -1897,19 +2038,6 @@
       "pub_status": "Published (2026-12-18)",
       "views": 267,
       "likes": 17,
-      "comments": 0
-    },
-    {
-      "id": 60,
-      "channel": "SFHWL",
-      "title": "19:001:01.01 Psalms 1:1-6 Roots Beside The River",
-      "duration_s": 25.1,
-      "video_id": "lvG4RtujgX8",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-29)",
-      "views": 267,
-      "likes": 2,
       "comments": 0
     },
     {
@@ -2004,6 +2132,19 @@
       "comments": 0
     },
     {
+      "id": 58,
+      "channel": "HWIR",
+      "title": "HWIR: 40:001:02.02 Matthew 1:9-17 Passage from Matthew 1:9-17",
+      "duration_s": 33.4,
+      "video_id": "wDVBpGeFljM",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-29)",
+      "views": 58,
+      "likes": 1,
+      "comments": 0
+    },
+    {
       "id": 32,
       "channel": "SFHW",
       "title": "19:001:01.02 Psalms 1:1-6 Rooted By The River",
@@ -2027,19 +2168,6 @@
       "pub_status": "Published (2026-12-29)",
       "views": 51,
       "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 58,
-      "channel": "HWIR",
-      "title": "HWIR: 40:001:02.02 Matthew 1:9-17 Passage from Matthew 1:9-17",
-      "duration_s": 33.4,
-      "video_id": "wDVBpGeFljM",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-29)",
-      "views": 49,
-      "likes": 1,
       "comments": 0
     },
     {
@@ -3063,8 +3191,8 @@
     {
       "code": "HWIRK",
       "staging": {
-        "songs": 5,
-        "duration_fmt": "12:05"
+        "songs": 0,
+        "duration_fmt": "00:00"
       },
       "to_record": {
         "songs": 2,
@@ -3138,12 +3266,12 @@
     {
       "code": "HWIRL",
       "staging": {
-        "songs": 0,
-        "duration_fmt": "00:00"
+        "songs": 5,
+        "duration_fmt": "15:57"
       },
       "to_record": {
-        "songs": 25,
-        "duration_fmt": "01:12:23"
+        "songs": 20,
+        "duration_fmt": "56:26"
       },
       "master": {
         "songs": 50,
@@ -3184,8 +3312,8 @@
         "code": "HWIRK",
         "total": 5656,
         "ready_for_suno": 5341,
-        "suno_submitted": 7,
-        "audio_ready": 25,
+        "suno_submitted": 2,
+        "audio_ready": 30,
         "rendered": 12,
         "yt_uploaded": 7,
         "yt_enriched": 19,
@@ -5382,7 +5510,7 @@
       "segment_id": "19:006:01",
       "code": "HWIRK",
       "p01": "10322 (rendered)",
-      "p02": "44309 (suno_submitted)",
+      "p02": "44309 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5421,8 +5549,8 @@
       "sched": 35,
       "segment_id": "23:002:03",
       "code": "HWIRK",
-      "p01": "12458 (suno_submitted)",
-      "p02": "44317 (suno_submitted)",
+      "p01": "12458 (audio_ready)",
+      "p02": "44317 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5451,8 +5579,8 @@
       "sched": 36,
       "segment_id": "40:003:01",
       "code": "HWIRK",
-      "p01": "17210 (suno_submitted)",
-      "p02": "44325 (suno_submitted)",
+      "p01": "17210 (audio_ready)",
+      "p02": "44325 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"

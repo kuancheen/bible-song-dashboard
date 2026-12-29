@@ -75,6 +75,10 @@
       <thead><tr><th>Category</th><th>Published</th><th>Enriched</th><th>Phase 1 (Initial)</th><th>Phase 2 (Swapped)</th><th>Views</th><th>Likes</th><th>Comments</th></tr></thead>
       <tbody id="summary"></tbody>
     </table>
+    <table style="margin-top:12px">
+      <thead><tr><th data-sort="str">Channel</th><th data-sort="num">Subscribers</th><th data-sort="num">Published</th><th data-sort="num">Enriched</th><th data-sort="num">Phase 1</th><th data-sort="num">Phase 2</th><th data-sort="num">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr></thead>
+      <tbody id="channel-summary"></tbody>
+    </table>
     <h2 style="margin-top:24px;font-size:1.1rem">🎵 Long-Form Videos</h2>
     <table>
       <thead>
@@ -190,6 +194,31 @@
           const p = prevOv[key] || {};
           return `<tr>
             <td><b>${label}</b></td>
+            <td>${c.published ?? 0}${fmtDelta(c.published ?? 0, p.published)}</td>
+            <td>${c.enriched ?? 0}${fmtDelta(c.enriched ?? 0, p.enriched)}</td>
+            <td>${c.phase_1 ?? 0}${fmtDelta(c.phase_1 ?? 0, p.phase_1)}</td>
+            <td>${c.phase_2 ?? 0}${fmtDelta(c.phase_2 ?? 0, p.phase_2)}</td>
+            <td><b>${c.views ?? 0}</b>${fmtDelta(c.views ?? 0, p.views)}</td>
+            <td>${c.likes ?? 0}${fmtDelta(c.likes ?? 0, p.likes)}</td>
+            <td>${c.comments ?? 0}${fmtDelta(c.comments ?? 0, p.comments)}</td>
+          </tr>`;
+        }).join('');
+      }
+      if (d.channel_summary && document.getElementById('channel-summary')) {
+        const fmtDelta = (curr, prev) => {
+          if (prev === undefined || prev === null) return '';
+          const diff = curr - prev;
+          if (diff === 0) return '';
+          const pct = prev > 0 ? ` (${diff > 0 ? '+' : ''}${((diff / prev) * 100).toFixed(1)}%)` : '';
+          const col = diff > 0 ? 'var(--ok)' : '#f85149';
+          return ` <span style="font-size:0.75rem;color:${col}">${diff > 0 ? '+' : ''}${diff}${pct}</span>`;
+        };
+        const prevCh = Object.fromEntries((d.prev_channel_summary || []).map(x => [x.code, x]));
+        document.getElementById('channel-summary').innerHTML = d.channel_summary.map(c => {
+          const p = prevCh[c.code] || {};
+          return `<tr>
+            <td>${chPill(c.code)}</td>
+            <td><b>${c.subscribers ?? 0}</b>${fmtDelta(c.subscribers ?? 0, p.subscribers)}</td>
             <td>${c.published ?? 0}${fmtDelta(c.published ?? 0, p.published)}</td>
             <td>${c.enriched ?? 0}${fmtDelta(c.enriched ?? 0, p.enriched)}</td>
             <td>${c.phase_1 ?? 0}${fmtDelta(c.phase_1 ?? 0, p.phase_1)}</td>
