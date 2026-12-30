@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-30 07:35:32 MYT (+08:00)",
+  "generated_at": "2026-12-30 08:24:34 MYT (+08:00)",
+  "prev_generated_at": "2026-12-30 07:35:32 MYT (+08:00)",
   "overview": {
     "all": {
       "published": 169,
@@ -44,7 +45,7 @@
       "enriched": 232,
       "phase_1": 238,
       "phase_2": 0,
-      "views": 4174,
+      "views": 4185,
       "likes": 125,
       "comments": 2
     },
@@ -62,7 +63,7 @@
       "enriched": 92,
       "phase_1": 92,
       "phase_2": 0,
-      "views": 3023,
+      "views": 3034,
       "likes": 114,
       "comments": 2
     },
@@ -166,7 +167,96 @@
       "subscribers": 0
     }
   ],
-  "prev_channel_summary": null,
+  "prev_channel_summary": [
+    {
+      "published": 46,
+      "enriched": 58,
+      "phase_1": 62,
+      "phase_2": 0,
+      "views": 2213,
+      "likes": 98,
+      "comments": 2,
+      "code": "HWIR",
+      "subscribers": 20
+    },
+    {
+      "published": 40,
+      "enriched": 45,
+      "phase_1": 45,
+      "phase_2": 0,
+      "views": 679,
+      "likes": 2,
+      "comments": 0,
+      "code": "HWIRK",
+      "subscribers": 1
+    },
+    {
+      "published": 21,
+      "enriched": 27,
+      "phase_1": 28,
+      "phase_2": 0,
+      "views": 457,
+      "likes": 13,
+      "comments": 0,
+      "code": "SFHW",
+      "subscribers": 3
+    },
+    {
+      "published": 25,
+      "enriched": 30,
+      "phase_1": 30,
+      "phase_2": 0,
+      "views": 133,
+      "likes": 2,
+      "comments": 0,
+      "code": "SFHWK",
+      "subscribers": 1
+    },
+    {
+      "published": 11,
+      "enriched": 17,
+      "phase_1": 18,
+      "phase_2": 0,
+      "views": 72,
+      "likes": 1,
+      "comments": 0,
+      "code": "HWIRW",
+      "subscribers": 0
+    },
+    {
+      "published": 13,
+      "enriched": 22,
+      "phase_1": 22,
+      "phase_2": 0,
+      "views": 154,
+      "likes": 2,
+      "comments": 0,
+      "code": "SFHWW",
+      "subscribers": 1
+    },
+    {
+      "published": 0,
+      "enriched": 10,
+      "phase_1": 10,
+      "phase_2": 0,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "code": "HWIRL",
+      "subscribers": 0
+    },
+    {
+      "published": 13,
+      "enriched": 23,
+      "phase_1": 23,
+      "phase_2": 0,
+      "views": 477,
+      "likes": 7,
+      "comments": 0,
+      "code": "SFHWL",
+      "subscribers": 0
+    }
+  ],
   "summary": {
     "total_videos": 109,
     "total_views": 288,
@@ -3206,8 +3296,8 @@
     {
       "code": "SFHW",
       "staging": {
-        "songs": 5,
-        "duration_fmt": "20:38"
+        "songs": 0,
+        "duration_fmt": "00:00"
       },
       "to_record": {
         "songs": 0,
@@ -3221,8 +3311,8 @@
     {
       "code": "SFHWK",
       "staging": {
-        "songs": 5,
-        "duration_fmt": "06:21"
+        "songs": 0,
+        "duration_fmt": "00:00"
       },
       "to_record": {
         "songs": 0,
@@ -3236,8 +3326,8 @@
     {
       "code": "HWIRW",
       "staging": {
-        "songs": 5,
-        "duration_fmt": "13:11"
+        "songs": 0,
+        "duration_fmt": "00:00"
       },
       "to_record": {
         "songs": 27,
@@ -3301,8 +3391,8 @@
         "total": 5655,
         "ready_for_suno": 5342,
         "suno_submitted": 2,
-        "audio_ready": 22,
-        "rendered": 11,
+        "audio_ready": 21,
+        "rendered": 12,
         "yt_uploaded": 9,
         "yt_enriched": 24,
         "failed": 0,
@@ -3324,8 +3414,8 @@
         "code": "SFHW",
         "total": 5654,
         "ready_for_suno": 5344,
-        "suno_submitted": 5,
-        "audio_ready": 28,
+        "suno_submitted": 0,
+        "audio_ready": 33,
         "rendered": 10,
         "yt_uploaded": 7,
         "yt_enriched": 14,
@@ -3336,8 +3426,8 @@
         "code": "SFHWK",
         "total": 5657,
         "ready_for_suno": 5341,
-        "suno_submitted": 5,
-        "audio_ready": 31,
+        "suno_submitted": 0,
+        "audio_ready": 36,
         "rendered": 14,
         "yt_uploaded": 6,
         "yt_enriched": 14,
@@ -3348,8 +3438,8 @@
         "code": "HWIRW",
         "total": 5404,
         "ready_for_suno": 5348,
-        "suno_submitted": 32,
-        "audio_ready": 16,
+        "suno_submitted": 27,
+        "audio_ready": 21,
         "rendered": 0,
         "yt_uploaded": 0,
         "yt_enriched": 8,
@@ -4299,8 +4389,8 @@
       "sched": 14,
       "segment_id": "19:003:01",
       "code": "HWIRW",
-      "p01": "22663 (suno_submitted)",
-      "p02": "44246 (suno_submitted)",
+      "p01": "22663 (audio_ready)",
+      "p02": "44246 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -4379,8 +4469,8 @@
       "sched": 15,
       "segment_id": "23:001:04",
       "code": "HWIRW",
-      "p01": "22667 (suno_submitted)",
-      "p02": "44247 (suno_submitted)",
+      "p01": "22667 (audio_ready)",
+      "p02": "44247 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -4449,7 +4539,7 @@
       "sched": 17,
       "segment_id": "01:001:05",
       "code": "HWIRW",
-      "p01": "22671 (suno_submitted)",
+      "p01": "22671 (audio_ready)",
       "p02": "44248 (suno_submitted)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -5440,7 +5530,7 @@
       "segment_id": "40:002:04",
       "code": "SFHW",
       "p01": "17207 (audio_ready)",
-      "p02": "44318 (suno_submitted)",
+      "p02": "44318 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5479,8 +5569,8 @@
       "sched": 33,
       "segment_id": "01:002:04",
       "code": "SFHW",
-      "p01": "55 (suno_submitted)",
-      "p02": "44326 (suno_submitted)",
+      "p01": "55 (audio_ready)",
+      "p02": "44326 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5499,7 +5589,7 @@
       "sched": 34,
       "segment_id": "19:006:01",
       "code": "HWIR",
-      "p01": "10321 (audio_ready)",
+      "p01": "10321 (rendered)",
       "p02": "44316 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
@@ -5519,8 +5609,8 @@
       "sched": 34,
       "segment_id": "19:006:01",
       "code": "SFHW",
-      "p01": "10323 (suno_submitted)",
-      "p02": "44334 (suno_submitted)",
+      "p01": "10323 (audio_ready)",
+      "p02": "44334 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5560,7 +5650,7 @@
       "segment_id": "23:002:03",
       "code": "SFHWK",
       "p01": "12460 (rendered)",
-      "p02": "44319 (suno_submitted)",
+      "p02": "44319 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5589,8 +5679,8 @@
       "sched": 36,
       "segment_id": "40:003:01",
       "code": "SFHWK",
-      "p01": "17212 (suno_submitted)",
-      "p02": "44327 (suno_submitted)",
+      "p01": "17212 (audio_ready)",
+      "p02": "44327 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5609,8 +5699,8 @@
       "sched": 37,
       "segment_id": "01:003:01",
       "code": "SFHWK",
-      "p01": "60 (suno_submitted)",
-      "p02": "44335 (suno_submitted)",
+      "p01": "60 (audio_ready)",
+      "p02": "44335 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
