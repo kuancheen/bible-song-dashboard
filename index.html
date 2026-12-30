@@ -130,6 +130,18 @@
     <div role="tabpanel" id="panel-charts" aria-labelledby="tab-charts" hidden="until-found">
       <h2 style="margin-top:8px;font-size:1.1rem">📈 Views Over Time (Snapshot History)</h2>
       <div class="card" id="history-chart" style="margin-bottom:24px"></div>
+      <h2 style="margin-top:8px;font-size:1.1rem">💬 Likes, Comments &amp; Subscribers Over Time</h2>
+      <div class="card" id="engagement-chart" style="margin-bottom:24px"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;margin-bottom:8px">
+        <h2 style="margin:0;font-size:1.1rem">📊 Per-Channel Trends Over Time</h2>
+        <select id="ch-trend-metric" style="background:var(--card);color:var(--text);border:1px solid #334155;border-radius:6px;padding:4px 10px;font-size:0.85rem">
+          <option value="views">Views</option>
+          <option value="likes">Likes</option>
+          <option value="comments">Comments</option>
+          <option value="subs">Subscribers</option>
+        </select>
+      </div>
+      <div class="card" id="channel-history-chart" style="margin-bottom:24px"></div>
       <h2 style="margin-top:8px;font-size:1.1rem">🥧 Active Production Status by Channel (Long-Form + Shorts + Battle Shorts)</h2>
       <div class="pie-grid" id="channel-pies"></div>
       <h2 style="margin-top:24px;font-size:1.1rem">📅 Bible Completion Gantt &amp; Forecast (5,376 Segments: OT1 · OT2 · OT3 · NT4)</h2>
@@ -366,26 +378,25 @@
       }
       if (d.history && document.getElementById('history-chart')) {
         const hist = d.history;
-        if (hist.length < 2) {
-          document.getElementById('history-chart').innerHTML = '<div style="font-size:0.85rem;color:var(--muted)">Collecting snapshot history — line chart will appear after 2+ runs.</div>';
-        } else {
+        const renderLineSvg = (elId, series, getVal) => {
+          const el = document.getElementById(elId);
+          if (!el) return;
+          if (hist.length < 2) {
+            el.innerHTML = '<div style="font-size:0.85rem;color:var(--muted)">Collecting snapshot history — line chart will appear after 2+ runs.</div>';
+            return;
+          }
           const W = 900, H = 220, padL = 48, padR = 16, padT = 16, padB = 28;
-          const maxV = Math.max(1, ...hist.map(h => h.all_views || 0));
+          const allVals = hist.flatMap(h => series.map(s => getVal(h, s) || 0));
+          const maxV = Math.max(1, ...allVals);
           const xAt = i => padL + (i / (hist.length - 1)) * (W - padL - padR);
           const yAt = v => padT + (1 - (v / maxV)) * (H - padT - padB);
-          const series = [
-            {key: 'all_views', label: 'ALL Views', color: '#e6edf3'},
-            {key: 'shorts_views', label: 'Shorts Views', color: '#2dd4bf'},
-            {key: 'battle_views', label: 'Battle Views', color: '#db61a2'},
-            {key: 'long_views', label: 'Long Views', color: '#388bfd'},
-          ];
           const paths = series.map(s => {
-            const pts = hist.map((h, i) => `${xAt(i).toFixed(1)},${yAt(h[s.key] || 0).toFixed(1)}`).join(' ');
-            const dots = hist.map((h, i) => `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(h[s.key] || 0).toFixed(1)}" r="3" fill="${s.color}"><title>${h.ts}: ${s.label} = ${h[s.key] || 0}</title></circle>`).join('');
+            const pts = hist.map((h, i) => `${xAt(i).toFixed(1)},${yAt(getVal(h, s) || 0).toFixed(1)}`).join(' ');
+            const dots = hist.map((h, i) => `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(getVal(h, s) || 0).toFixed(1)}" r="3" fill="${s.color}"><title>${h.ts}: ${s.label} = ${getVal(h, s) || 0}</title></circle>`).join('');
             return `<polyline fill="none" stroke="${s.color}" stroke-width="2" points="${pts}"/>${dots}`;
           }).join('');
           const legend = series.map(s => `<span><i class="dot" style="background:${s.color}"></i>${s.label}</span>`).join('');
-          document.getElementById('history-chart').innerHTML =
+          el.innerHTML =
             `<div style="display:flex;gap:14px;flex-wrap:wrap;font-size:0.78rem;color:var(--muted);margin-bottom:8px">${legend}</div>` +
             `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block">` +
             `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H-padB}" stroke="#243044"/>` +
@@ -395,7 +406,35 @@
             `<text x="${padL}" y="${H-8}" fill="#8b949e" font-size="10">${hist[0].ts.slice(5,16)}</text>` +
             `<text x="${W-padR}" y="${H-8}" text-anchor="end" fill="#8b949e" font-size="10">${hist[hist.length-1].ts.slice(5,16)}</text>` +
             paths + `</svg>`;
-        }
+        };
+        renderLineSvg('history-chart', [
+          {key: 'all_views', label: 'ALL Views', color: '#e6edf3'},
+          {key: 'shorts_views', label: 'Shorts Views', color: '#2dd4bf'},
+          {key: 'battle_views', label: 'Battle Views', color: '#db61a2'},
+          {key: 'long_views', label: 'Long Views', color: '#388bfd'},
+        ], (h, s) => h[s.key]);
+        renderLineSvg('engagement-chart', [
+          {key: 'all_likes', label: 'Likes', color: '#3fb950'},
+          {key: 'all_subs', label: 'Subscribers', color: '#d2a8ff'},
+          {key: 'all_comments', label: 'Comments', color: '#f2cc60'},
+        ], (h, s) => h[s.key]);
+        const chSeries = [
+          {key: 'HWIR', label: 'HWIR', color: '#388bfd'},
+          {key: 'HWIRK', label: 'HWIRK', color: '#8957e5'},
+          {key: 'SFHW', label: 'SFHW', color: '#2ea043'},
+          {key: 'SFHWK', label: 'SFHWK', color: '#f85149'},
+          {key: 'HWIRW', label: 'HWIRW', color: '#db6d28'},
+          {key: 'SFHWW', label: 'SFHWW', color: '#d29922'},
+          {key: 'HWIRL', label: 'HWIRL', color: '#a3714d'},
+          {key: 'SFHWL', label: 'SFHWL', color: '#e6edf3'},
+        ];
+        const selEl = document.getElementById('ch-trend-metric');
+        const drawChChart = () => {
+          const m = selEl ? selEl.value : 'views';
+          renderLineSvg('channel-history-chart', chSeries, (h, s) => ((h.channels || {})[s.key] || {})[m] || 0);
+        };
+        drawChChart();
+        if (selEl) selEl.onchange = drawChChart;
       }
       if (d.db_status && document.getElementById('channel-pies')) {
         const lfMap = Object.fromEntries((d.db_status.long_form || []).map(r => [r.code, r]));
