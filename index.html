@@ -172,7 +172,7 @@
       panels.forEach((p, idx) => p.addEventListener('beforematch', () => selectTab(tabs[idx])));
     })();
     fetch('data.json').then(r => r.json()).then(d => {
-      document.getElementById('updated').textContent = 'Updated: ' + d.generated_at;
+      document.getElementById('updated').textContent = 'Current Snapshot: ' + d.generated_at + (d.prev_generated_at ? ' | Previous Snapshot: ' + d.prev_generated_at : '');
       const chEmoji = {HWIR:'🟦',HWIRK:'🟪',SFHW:'🟩',SFHWK:'🟥',HWIRW:'🟧',SFHWW:'🟨',HWIRL:'🟫',SFHWL:'⬛️'};
       const chPill = c => {
         const k = String(c || '').toUpperCase();
