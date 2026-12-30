@@ -60,6 +60,11 @@
     .gantt-sub:last-child { margin-bottom:0; }
     .gantt-sub-bar { height:14px; background:#1f2a3d; border-radius:6px; overflow:hidden; margin-top:5px; }
     @media (max-width:700px) { .gantt-row { grid-template-columns:1fr; gap:6px; } }
+    details.sec { margin-top:24px; }
+    details.sec > summary { cursor:pointer; font-size:1.1rem; font-weight:700; list-style:none; display:flex; align-items:center; gap:8px; margin-bottom:10px; user-select:none; }
+    details.sec > summary::-webkit-details-marker { display:none; }
+    details.sec > summary::before { content:"▾"; color:var(--muted); font-size:0.9rem; transition:transform 0.15s; }
+    details.sec:not([open]) > summary::before { transform:rotate(-90deg); }
   </style>
 </head>
 <body>
@@ -79,32 +84,36 @@
       <thead><tr><th data-sort="str">Channel</th><th data-sort="num">Subscribers</th><th data-sort="num">Published</th><th data-sort="num">Enriched</th><th data-sort="num">Phase 1</th><th data-sort="num">Phase 2</th><th data-sort="num">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr></thead>
       <tbody id="channel-summary"></tbody>
     </table>
-    <h2 style="margin-top:24px;font-size:1.1rem">🎵 Long-Form Videos</h2>
+    <details class="sec" open><summary>🎵 Long-Form Videos</summary>
     <table>
       <thead>
         <tr><th>Channel</th><th data-sort="num">ID</th><th>Title</th><th>Video</th><th>Order</th><th>Cover</th><th data-sort="str">Pub</th><th data-sort="num" aria-sort="descending">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr>
       </thead>
       <tbody id="rows"></tbody>
     </table>
-  <h2 style="margin-top:32px;font-size:1.1rem">📱 YouTube Shorts</h2>
+    </details>
+  <details class="sec" open><summary>📱 YouTube Shorts</summary>
   <table>
     <thead><tr><th>Channel</th><th data-sort="num">ID</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Cover</th><th data-sort="str">Pub</th><th data-sort="num" aria-sort="descending">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr></thead>
     <tbody id="shorts-rows"></tbody>
   </table>
+  </details>
 
-  <h2 style="margin-top:32px;font-size:1.1rem">⚔️ Battle Shorts</h2>
+  <details class="sec" open><summary>⚔️ Battle Shorts</summary>
   <table>
     <thead><tr><th>Channel</th><th data-sort="num">Battle #</th><th>Segment</th><th>Status</th><th>Short</th><th>Order</th><th>Cover</th><th data-sort="str">Pub</th><th data-sort="num" aria-sort="descending">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr></thead>
     <tbody id="battle-rows"></tbody>
   </table>
+  </details>
 
-  <h2 style="margin-top:32px;font-size:1.1rem">🎧 Suno Playlists</h2>
+  <details class="sec" open><summary>🎧 Suno Playlists</summary>
   <table>
     <thead><tr><th>Channel</th><th>00_staging</th><th>00_to_record</th><th>*[channel]</th></tr></thead>
     <tbody id="suno-staging"></tbody>
   </table>
+  </details>
 
-  <h2 style="margin-top:32px;font-size:1.1rem">📊 DB Status (Long-Form, Shorts &amp; Battle Shorts)</h2>
+  <details class="sec" open><summary>📊 DB Status (Long-Form, Shorts &amp; Battle Shorts)</summary>
   <table>
     <thead><tr><th data-sort="str">Channel</th><th data-sort="num">Ready</th><th data-sort="num">Suno</th><th data-sort="num">Audio</th><th data-sort="num">Rendered</th><th data-sort="num">YT Up</th><th data-sort="num">YT Enrich</th><th data-sort="num">Failed</th><th data-sort="num">Cancelled</th><th data-sort="num">Total</th></tr></thead>
     <tbody id="db-lf-rows"></tbody>
@@ -117,23 +126,28 @@
     <thead><tr><th data-sort="str">Battle Shorts</th><th data-sort="num">Rendered</th><th data-sort="num">YT Up</th><th data-sort="num">YT Enrich</th><th data-sort="num">Failed</th><th data-sort="num">Total</th></tr></thead>
     <tbody id="db-bs-rows"></tbody>
   </table>
+  </details>
 
-  <h2 style="margin-top:32px;font-size:1.1rem">🧭 In-Progress Pipeline Matrix</h2>
+  <details class="sec" open><summary>🧭 In-Progress Pipeline Matrix</summary>
   <table>
     <thead><tr><th>Sched</th><th>Segment</th><th>Ch</th><th>Clip 01</th><th>Clip 02</th><th>Short 1</th><th>Short 2</th><th>Battle Short</th></tr></thead>
     <tbody id="in-progress-rows"></tbody>
   </table>
+  </details>
 
-  <h2 style="margin-top:32px;font-size:1.1rem">🔍 Pipeline Peek (Next 5 per Stage)</h2>
+  <details class="sec" open><summary>🔍 Pipeline Peek (Next 5 per Stage)</summary>
   <div id="pipeline-peek"></div>
+  </details>
     </div>
     <div role="tabpanel" id="panel-charts" aria-labelledby="tab-charts" hidden="until-found">
-      <h2 style="margin-top:8px;font-size:1.1rem">📈 Views Over Time (Snapshot History)</h2>
-      <div class="card" id="history-chart" style="margin-bottom:24px"></div>
-      <h2 style="margin-top:8px;font-size:1.1rem">💬 Likes, Comments &amp; Subscribers Over Time</h2>
-      <div class="card" id="engagement-chart" style="margin-bottom:24px"></div>
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;margin-bottom:8px">
-        <h2 style="margin:0;font-size:1.1rem">📊 Per-Channel Trends Over Time</h2>
+      <details class="sec" open><summary>📈 Views Over Time (Snapshot History)</summary>
+      <div class="card" id="history-chart" style="margin-bottom:12px"></div>
+      </details>
+      <details class="sec" open><summary>💬 Likes, Comments &amp; Subscribers Over Time</summary>
+      <div class="card" id="engagement-chart" style="margin-bottom:12px"></div>
+      </details>
+      <details class="sec" open><summary>📊 Per-Channel Trends Over Time</summary>
+      <div style="display:flex;justify-content:flex-end;margin-bottom:8px">
         <select id="ch-trend-metric" style="background:var(--card);color:var(--text);border:1px solid #334155;border-radius:6px;padding:4px 10px;font-size:0.85rem">
           <option value="views">Views</option>
           <option value="likes">Likes</option>
@@ -141,12 +155,15 @@
           <option value="subs">Subscribers</option>
         </select>
       </div>
-      <div class="card" id="channel-history-chart" style="margin-bottom:24px"></div>
-      <h2 style="margin-top:8px;font-size:1.1rem">🥧 Active Production Status by Channel (Long-Form + Shorts + Battle Shorts)</h2>
+      <div class="card" id="channel-history-chart" style="margin-bottom:12px"></div>
+      </details>
+      <details class="sec" open><summary>🥧 Active Production Status by Channel (Long-Form + Shorts + Battle Shorts)</summary>
       <div class="pie-grid" id="channel-pies"></div>
-      <h2 style="margin-top:24px;font-size:1.1rem">📅 Bible Completion Gantt &amp; Forecast (5,376 Segments: OT1 · OT2 · OT3 · NT4)</h2>
+      </details>
+      <details class="sec" open><summary>📅 Bible Completion Gantt &amp; Forecast (5,376 Segments: OT1 · OT2 · OT3 · NT4)</summary>
       <div class="sub" style="margin-bottom:10px">Note: <b>Completed</b> = <code>yt_enriched</code>. Click any bar to inspect the 4 OT1–NT4 progress bars in detail.</div>
       <div class="card" id="bible-gantt"></div>
+      </details>
       <dialog class="gantt-modal" id="gantt-modal">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
           <div id="gantt-modal-title" style="font-size:1.05rem;font-weight:700"></div>
