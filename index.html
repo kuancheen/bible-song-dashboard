@@ -173,6 +173,15 @@
     })();
     fetch('data.json').then(r => r.json()).then(d => {
       document.getElementById('updated').textContent = 'Updated: ' + d.generated_at;
+      const chEmoji = {HWIR:'🟦',HWIRK:'🟪',SFHW:'🟩',SFHWK:'🟥',HWIRW:'🟧',SFHWW:'🟨',HWIRL:'🟫',SFHWL:'⬛️'};
+      const chPill = c => {
+        const k = String(c || '').toUpperCase();
+        return `<span style="white-space:nowrap;display:inline-flex;align-items:center;gap:5px">${chEmoji[k] ? `<span>${chEmoji[k]}</span>` : ''}<span class="pill ch-${k.toLowerCase()}">${c}</span></span>`;
+      };
+      const coverPill = cov => {
+        const c = String(cov || 'A').toUpperCase();
+        return `<span class="pill ${c === 'B' ? 'cover-b' : 'cover-a'}">${c}</span>`;
+      };
       if (d.overview) {
         const fmtDelta = (curr, prev) => {
           if (prev === undefined || prev === null) return '';
@@ -229,15 +238,6 @@
           </tr>`;
         }).join('');
       }
-      const chEmoji = {HWIR:'🟦',HWIRK:'🟪',SFHW:'🟩',SFHWK:'🟥',HWIRW:'🟧',SFHWW:'🟨',HWIRL:'🟫',SFHWL:'⬛️'};
-      const chPill = c => {
-        const k = String(c || '').toUpperCase();
-        return `<span style="white-space:nowrap;display:inline-flex;align-items:center;gap:5px">${chEmoji[k] ? `<span>${chEmoji[k]}</span>` : ''}<span class="pill ch-${k.toLowerCase()}">${c}</span></span>`;
-      };
-      const coverPill = cov => {
-        const c = String(cov || 'A').toUpperCase();
-        return `<span class="pill ${c === 'B' ? 'cover-b' : 'cover-a'}">${c}</span>`;
-      };
       document.getElementById('rows').innerHTML = d.videos.map(v => `
         <tr>
           <td>${chPill(v.channel)}</td>
