@@ -128,6 +128,8 @@
   <div id="pipeline-peek"></div>
     </div>
     <div role="tabpanel" id="panel-charts" aria-labelledby="tab-charts" hidden="until-found">
+      <h2 style="margin-top:8px;font-size:1.1rem">📈 Views Over Time (Snapshot History)</h2>
+      <div class="card" id="history-chart" style="margin-bottom:24px"></div>
       <h2 style="margin-top:8px;font-size:1.1rem">🥧 Active Production Status by Channel (Long-Form + Shorts + Battle Shorts)</h2>
       <div class="pie-grid" id="channel-pies"></div>
       <h2 style="margin-top:24px;font-size:1.1rem">📅 Bible Completion Gantt &amp; Forecast (5,376 Segments: OT1 · OT2 · OT3 · NT4)</h2>
@@ -172,9 +174,9 @@
       panels.forEach((p, idx) => p.addEventListener('beforematch', () => selectTab(tabs[idx])));
     })();
     fetch('data.json').then(r => r.json()).then(d => {
-      const fmtAgo = (currStr, prevStr) => {
+      const fmtAgo = (nowMs, prevStr) => {
         const parseT = s => Date.parse(String(s || '').replace(' MYT (+08:00)', '+08:00').replace(' ', 'T'));
-        const ms = parseT(currStr) - parseT(prevStr);
+        const ms = nowMs - parseT(prevStr);
         if (!Number.isFinite(ms) || ms < 0) return '';
         let mins = Math.floor(ms / 60000);
         const days = Math.floor(mins / 1440); mins %= 1440;
@@ -183,9 +185,13 @@
         if (days) parts.push(`${days} day${days === 1 ? '' : 's'}`);
         if (hrs) parts.push(`${hrs} hr${hrs === 1 ? '' : 's'}`);
         if (mins || !parts.length) parts.push(`${mins} min${mins === 1 ? '' : 's'}`);
-        return ` (${parts.join(' ')} ago)`;
+        return `${parts.join(' ')} ago`;
       };
-      document.getElementById('updated').textContent = 'Current Snapshot: ' + d.generated_at + (d.prev_generated_at ? ' | Previous Snapshot: ' + d.prev_generated_at + fmtAgo(d.generated_at, d.prev_generated_at) : '');
+      const agoStr = fmtAgo(Date.now(), d.generated_at);
+      document.getElementById('updated').innerHTML =
+        `Latest Snapshot: ${d.generated_at}` +
+        (d.prev_generated_at ? ` | Previous Snapshot: ${d.prev_generated_at}` : '') +
+        (agoStr ? `<br/>${agoStr}` : '');
       const chEmoji = {HWIR:'🟦',HWIRK:'🟪',SFHW:'🟩',SFHWK:'🟥',HWIRW:'🟧',SFHWW:'🟨',HWIRL:'🟫',SFHWL:'⬛️'};
       const chPill = c => {
         const k = String(c || '').toUpperCase();
@@ -357,6 +363,39 @@
           renderSection('Long-Form', d.pipeline_peek.long_form || {}, false) +
           renderSection('Shorts (9:16)', d.pipeline_peek.shorts || {}, true) +
           renderSection('Battle Shorts (9:16)', d.pipeline_peek.battle_shorts || {}, true);
+      }
+      if (d.history && document.getElementById('history-chart')) {
+        const hist = d.history;
+        if (hist.length < 2) {
+          document.getElementById('history-chart').innerHTML = '<div style="font-size:0.85rem;color:var(--muted)">Collecting snapshot history — line chart will appear after 2+ runs.</div>';
+        } else {
+          const W = 900, H = 220, padL = 48, padR = 16, padT = 16, padB = 28;
+          const maxV = Math.max(1, ...hist.map(h => h.all_views || 0));
+          const xAt = i => padL + (i / (hist.length - 1)) * (W - padL - padR);
+          const yAt = v => padT + (1 - (v / maxV)) * (H - padT - padB);
+          const series = [
+            {key: 'all_views', label: 'ALL Views', color: '#e6edf3'},
+            {key: 'shorts_views', label: 'Shorts Views', color: '#2dd4bf'},
+            {key: 'battle_views', label: 'Battle Views', color: '#db61a2'},
+            {key: 'long_views', label: 'Long Views', color: '#388bfd'},
+          ];
+          const paths = series.map(s => {
+            const pts = hist.map((h, i) => `${xAt(i).toFixed(1)},${yAt(h[s.key] || 0).toFixed(1)}`).join(' ');
+            const dots = hist.map((h, i) => `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(h[s.key] || 0).toFixed(1)}" r="3" fill="${s.color}"><title>${h.ts}: ${s.label} = ${h[s.key] || 0}</title></circle>`).join('');
+            return `<polyline fill="none" stroke="${s.color}" stroke-width="2" points="${pts}"/>${dots}`;
+          }).join('');
+          const legend = series.map(s => `<span><i class="dot" style="background:${s.color}"></i>${s.label}</span>`).join('');
+          document.getElementById('history-chart').innerHTML =
+            `<div style="display:flex;gap:14px;flex-wrap:wrap;font-size:0.78rem;color:var(--muted);margin-bottom:8px">${legend}</div>` +
+            `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block">` +
+            `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H-padB}" stroke="#243044"/>` +
+            `<line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#243044"/>` +
+            `<text x="${padL-6}" y="${padT+8}" text-anchor="end" fill="#8b949e" font-size="11">${maxV}</text>` +
+            `<text x="${padL-6}" y="${H-padB}" text-anchor="end" fill="#8b949e" font-size="11">0</text>` +
+            `<text x="${padL}" y="${H-8}" fill="#8b949e" font-size="10">${hist[0].ts.slice(5,16)}</text>` +
+            `<text x="${W-padR}" y="${H-8}" text-anchor="end" fill="#8b949e" font-size="10">${hist[hist.length-1].ts.slice(5,16)}</text>` +
+            paths + `</svg>`;
+        }
       }
       if (d.db_status && document.getElementById('channel-pies')) {
         const lfMap = Object.fromEntries((d.db_status.long_form || []).map(r => [r.code, r]));
