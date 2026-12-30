@@ -172,7 +172,20 @@
       panels.forEach((p, idx) => p.addEventListener('beforematch', () => selectTab(tabs[idx])));
     })();
     fetch('data.json').then(r => r.json()).then(d => {
-      document.getElementById('updated').textContent = 'Current Snapshot: ' + d.generated_at + (d.prev_generated_at ? ' | Previous Snapshot: ' + d.prev_generated_at : '');
+      const fmtAgo = (currStr, prevStr) => {
+        const parseT = s => Date.parse(String(s || '').replace(' MYT (+08:00)', '+08:00').replace(' ', 'T'));
+        const ms = parseT(currStr) - parseT(prevStr);
+        if (!Number.isFinite(ms) || ms < 0) return '';
+        let mins = Math.floor(ms / 60000);
+        const days = Math.floor(mins / 1440); mins %= 1440;
+        const hrs = Math.floor(mins / 60); mins %= 60;
+        const parts = [];
+        if (days) parts.push(`${days} day${days === 1 ? '' : 's'}`);
+        if (hrs) parts.push(`${hrs} hr${hrs === 1 ? '' : 's'}`);
+        if (mins || !parts.length) parts.push(`${mins} min${mins === 1 ? '' : 's'}`);
+        return ` (${parts.join(' ')} ago)`;
+      };
+      document.getElementById('updated').textContent = 'Current Snapshot: ' + d.generated_at + (d.prev_generated_at ? ' | Previous Snapshot: ' + d.prev_generated_at + fmtAgo(d.generated_at, d.prev_generated_at) : '');
       const chEmoji = {HWIR:'🟦',HWIRK:'🟪',SFHW:'🟩',SFHWK:'🟥',HWIRW:'🟧',SFHWW:'🟨',HWIRL:'🟫',SFHWL:'⬛️'};
       const chPill = c => {
         const k = String(c || '').toUpperCase();
