@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31 05:01:07 MYT (+08:00)",
-  "prev_generated_at": "2026-12-31 02:11:03 MYT (+08:00)",
+  "generated_at": "2027-01-01 05:01:08 MYT (+08:00)",
+  "prev_generated_at": "2026-12-31 05:01:07 MYT (+08:00)",
   "history": [
     {
       "ts": "2026-12-30 18:14:22 MYT (+08:00)",
@@ -79,9 +79,107 @@
           "subs": 0
         }
       }
+    },
+    {
+      "ts": "2027-01-01 05:01:08 MYT (+08:00)",
+      "all_views": 5477,
+      "long_views": 394,
+      "shorts_views": 4408,
+      "battle_views": 675,
+      "all_likes": 152,
+      "all_comments": 2,
+      "all_subs": 29,
+      "channels": {
+        "HWIR": {
+          "views": 2553,
+          "likes": 99,
+          "comments": 2,
+          "subs": 20
+        },
+        "HWIRK": {
+          "views": 485,
+          "likes": 2,
+          "comments": 0,
+          "subs": 1
+        },
+        "SFHW": {
+          "views": 673,
+          "likes": 18,
+          "comments": 0,
+          "subs": 3
+        },
+        "SFHWK": {
+          "views": 53,
+          "likes": 1,
+          "comments": 0,
+          "subs": 1
+        },
+        "HWIRW": {
+          "views": 257,
+          "likes": 6,
+          "comments": 0,
+          "subs": 2
+        },
+        "SFHWW": {
+          "views": 479,
+          "likes": 8,
+          "comments": 0,
+          "subs": 2
+        },
+        "HWIRL": {
+          "views": 8,
+          "likes": 0,
+          "comments": 0,
+          "subs": 0
+        },
+        "SFHWL": {
+          "views": 969,
+          "likes": 18,
+          "comments": 0,
+          "subs": 0
+        }
+      }
     }
   ],
   "overview": {
+    "all": {
+      "published": 228,
+      "enriched": 309,
+      "phase_1": 332,
+      "phase_2": 0,
+      "views": 5477,
+      "likes": 152,
+      "comments": 2
+    },
+    "long": {
+      "published": 116,
+      "enriched": 153,
+      "phase_1": 153,
+      "phase_2": 0,
+      "views": 394,
+      "likes": 5,
+      "comments": 0
+    },
+    "shorts": {
+      "published": 92,
+      "enriched": 129,
+      "phase_1": 129,
+      "phase_2": 0,
+      "views": 4408,
+      "likes": 140,
+      "comments": 2
+    },
+    "battle": {
+      "published": 20,
+      "enriched": 27,
+      "phase_1": 50,
+      "phase_2": 0,
+      "views": 675,
+      "likes": 7,
+      "comments": 0
+    }
+  },
+  "prev_overview": {
     "all": {
       "published": 195,
       "enriched": 306,
@@ -119,45 +217,97 @@
       "comments": 0
     }
   },
-  "prev_overview": {
-    "all": {
-      "published": 221,
-      "enriched": 281,
-      "phase_1": 296,
-      "phase_2": 0,
-      "views": 5459,
-      "likes": 150,
-      "comments": 2
-    },
-    "long": {
-      "published": 109,
-      "enriched": 128,
-      "phase_1": 128,
-      "phase_2": 0,
-      "views": 339,
-      "likes": 5,
-      "comments": 0
-    },
-    "shorts": {
-      "published": 81,
-      "enriched": 118,
-      "phase_1": 118,
-      "phase_2": 0,
-      "views": 4017,
-      "likes": 132,
-      "comments": 2
-    },
-    "battle": {
-      "published": 31,
-      "enriched": 35,
-      "phase_1": 50,
-      "phase_2": 0,
-      "views": 1103,
-      "likes": 13,
-      "comments": 0
-    }
-  },
   "channel_summary": [
+    {
+      "published": 59,
+      "enriched": 66,
+      "phase_1": 68,
+      "phase_2": 0,
+      "views": 2553,
+      "likes": 99,
+      "comments": 2,
+      "code": "HWIR",
+      "subscribers": 20
+    },
+    {
+      "published": 45,
+      "enriched": 50,
+      "phase_1": 51,
+      "phase_2": 0,
+      "views": 485,
+      "likes": 2,
+      "comments": 0,
+      "code": "HWIRK",
+      "subscribers": 1
+    },
+    {
+      "published": 28,
+      "enriched": 42,
+      "phase_1": 46,
+      "phase_2": 0,
+      "views": 673,
+      "likes": 18,
+      "comments": 0,
+      "code": "SFHW",
+      "subscribers": 3
+    },
+    {
+      "published": 29,
+      "enriched": 41,
+      "phase_1": 45,
+      "phase_2": 0,
+      "views": 53,
+      "likes": 1,
+      "comments": 0,
+      "code": "SFHWK",
+      "subscribers": 1
+    },
+    {
+      "published": 16,
+      "enriched": 22,
+      "phase_1": 24,
+      "phase_2": 0,
+      "views": 257,
+      "likes": 6,
+      "comments": 0,
+      "code": "HWIRW",
+      "subscribers": 2
+    },
+    {
+      "published": 20,
+      "enriched": 29,
+      "phase_1": 31,
+      "phase_2": 0,
+      "views": 479,
+      "likes": 8,
+      "comments": 0,
+      "code": "SFHWW",
+      "subscribers": 2
+    },
+    {
+      "published": 10,
+      "enriched": 29,
+      "phase_1": 36,
+      "phase_2": 0,
+      "views": 8,
+      "likes": 0,
+      "comments": 0,
+      "code": "HWIRL",
+      "subscribers": 0
+    },
+    {
+      "published": 21,
+      "enriched": 30,
+      "phase_1": 31,
+      "phase_2": 0,
+      "views": 969,
+      "likes": 18,
+      "comments": 0,
+      "code": "SFHWL",
+      "subscribers": 0
+    }
+  ],
+  "prev_channel_summary": [
     {
       "published": 45,
       "enriched": 68,
@@ -247,100 +397,10 @@
       "subscribers": 0
     }
   ],
-  "prev_channel_summary": [
-    {
-      "published": 57,
-      "enriched": 65,
-      "phase_1": 67,
-      "phase_2": 0,
-      "views": 2527,
-      "likes": 99,
-      "comments": 2,
-      "code": "HWIR",
-      "subscribers": 20
-    },
-    {
-      "published": 46,
-      "enriched": 49,
-      "phase_1": 49,
-      "phase_2": 0,
-      "views": 679,
-      "likes": 2,
-      "comments": 0,
-      "code": "HWIRK",
-      "subscribers": 1
-    },
-    {
-      "published": 27,
-      "enriched": 37,
-      "phase_1": 38,
-      "phase_2": 0,
-      "views": 564,
-      "likes": 16,
-      "comments": 0,
-      "code": "SFHW",
-      "subscribers": 3
-    },
-    {
-      "published": 28,
-      "enriched": 37,
-      "phase_1": 38,
-      "phase_2": 0,
-      "views": 135,
-      "likes": 2,
-      "comments": 0,
-      "code": "SFHWK",
-      "subscribers": 1
-    },
-    {
-      "published": 15,
-      "enriched": 22,
-      "phase_1": 24,
-      "phase_2": 0,
-      "views": 210,
-      "likes": 7,
-      "comments": 0,
-      "code": "HWIRW",
-      "subscribers": 2
-    },
-    {
-      "published": 22,
-      "enriched": 27,
-      "phase_1": 29,
-      "phase_2": 0,
-      "views": 468,
-      "likes": 8,
-      "comments": 0,
-      "code": "SFHWW",
-      "subscribers": 1
-    },
-    {
-      "published": 4,
-      "enriched": 18,
-      "phase_1": 23,
-      "phase_2": 0,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "code": "HWIRL",
-      "subscribers": 0
-    },
-    {
-      "published": 22,
-      "enriched": 26,
-      "phase_1": 28,
-      "phase_2": 0,
-      "views": 876,
-      "likes": 16,
-      "comments": 0,
-      "code": "SFHWL",
-      "subscribers": 0
-    }
-  ],
   "summary": {
-    "total_videos": 141,
-    "total_views": 347,
-    "phase_1": 141,
+    "total_videos": 153,
+    "total_views": 394,
+    "phase_1": 153,
     "phase_2": 0
   },
   "battle_shorts": [
@@ -359,42 +419,16 @@
     },
     {
       "channel": "HWIRK",
-      "battle_number": 1,
-      "segment_id": "01:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "Cq6RT6f1cYo",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "views": 116,
-      "likes": 0,
-      "comments": 0,
-      "pub_status": "Published (2026-12-25)"
-    },
-    {
-      "channel": "HWIRK",
       "battle_number": 7,
       "segment_id": "23:001:02",
       "status": "yt_enriched",
       "youtube_video_id": "3TncrF-U6Oc",
       "ab_order": "AB",
       "active_cover": "A",
-      "views": 93,
+      "views": 94,
       "likes": 0,
       "comments": 0,
       "pub_status": "Published (2026-12-29)"
-    },
-    {
-      "channel": "HWIRK",
-      "battle_number": 2,
-      "segment_id": "19:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "QecYs274XqI",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "views": 90,
-      "likes": 0,
-      "comments": 0,
-      "pub_status": "Published (2026-12-25)"
     },
     {
       "channel": "HWIRK",
@@ -408,6 +442,19 @@
       "likes": 0,
       "comments": 0,
       "pub_status": "Published (2026-12-28)"
+    },
+    {
+      "channel": "SFHWW",
+      "battle_number": 4,
+      "segment_id": "40:001:01",
+      "status": "yt_enriched",
+      "youtube_video_id": "eIKr6fm4E24",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 72,
+      "likes": 1,
+      "comments": 0,
+      "pub_status": "Published (2026-12-30)"
     },
     {
       "channel": "HWIRK",
@@ -436,71 +483,6 @@
       "pub_status": "Published (2026-12-21)"
     },
     {
-      "channel": "SFHWW",
-      "battle_number": 4,
-      "segment_id": "40:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "eIKr6fm4E24",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "views": 55,
-      "likes": 1,
-      "comments": 0,
-      "pub_status": "Published (2026-12-30)"
-    },
-    {
-      "channel": "HWIRW",
-      "battle_number": 2,
-      "segment_id": "19:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "wEKZP4IV4ss",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "views": 55,
-      "likes": 0,
-      "comments": 0,
-      "pub_status": "Published (2026-12-30)"
-    },
-    {
-      "channel": "SFHWK",
-      "battle_number": 2,
-      "segment_id": "19:002:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "1KBvbmNJYnI",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "views": 46,
-      "likes": 0,
-      "comments": 0,
-      "pub_status": "Published (2026-12-28)"
-    },
-    {
-      "channel": "SFHWL",
-      "battle_number": 2,
-      "segment_id": "19:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "vi2m4jcSKzI",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "views": 40,
-      "likes": 4,
-      "comments": 0,
-      "pub_status": "Published (2026-12-30)"
-    },
-    {
-      "channel": "SFHWK",
-      "battle_number": 1,
-      "segment_id": "40:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "MlSh95BWeWw",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "views": 36,
-      "likes": 1,
-      "comments": 0,
-      "pub_status": "Published (2026-12-27)"
-    },
-    {
       "channel": "HWIR",
       "battle_number": 4,
       "segment_id": "40:001:01",
@@ -512,6 +494,19 @@
       "likes": 0,
       "comments": 0,
       "pub_status": "Published (2026-12-21)"
+    },
+    {
+      "channel": "SFHWW",
+      "battle_number": 3,
+      "segment_id": "23:001:01",
+      "status": "yt_enriched",
+      "youtube_video_id": "bGIMQjsDDQg",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 33,
+      "likes": 1,
+      "comments": 0,
+      "pub_status": "Published (2026-12-30)"
     },
     {
       "channel": "SFHW",
@@ -527,54 +522,28 @@
       "pub_status": "Published (2026-12-28)"
     },
     {
-      "channel": "SFHWW",
-      "battle_number": 2,
-      "segment_id": "19:001:01",
+      "channel": "SFHWL",
+      "battle_number": 3,
+      "segment_id": "23:001:01",
       "status": "yt_enriched",
-      "youtube_video_id": "qxCo_VavfSg",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "views": 22,
+      "youtube_video_id": "FRdyg20zvis",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 12,
       "likes": 0,
       "comments": 0,
       "pub_status": "Published (2026-12-30)"
     },
     {
       "channel": "HWIR",
-      "battle_number": 2,
-      "segment_id": "19:001:01",
+      "battle_number": 10,
+      "segment_id": "19:002:02",
       "status": "yt_enriched",
-      "youtube_video_id": "4esuvk0YL60",
+      "youtube_video_id": "vK6Zyu34d0Q",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 19,
-      "likes": 1,
-      "comments": 0,
-      "pub_status": "Published (2026-12-21)"
-    },
-    {
-      "channel": "SFHW",
-      "battle_number": 1,
-      "segment_id": "19:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "QKw68mm1iE8",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "views": 18,
+      "views": 9,
       "likes": 0,
-      "comments": 0,
-      "pub_status": "Published (2026-12-25)"
-    },
-    {
-      "channel": "SFHWW",
-      "battle_number": 3,
-      "segment_id": "23:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "bGIMQjsDDQg",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "views": 16,
-      "likes": 1,
       "comments": 0,
       "pub_status": "Published (2026-12-30)"
     },
@@ -605,6 +574,19 @@
       "pub_status": "Published (2026-12-30)"
     },
     {
+      "channel": "HWIRW",
+      "battle_number": 3,
+      "segment_id": "40:001:01",
+      "status": "yt_enriched",
+      "youtube_video_id": "nlVMiktO8DY",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "Published (2026-12-31)"
+    },
+    {
       "channel": "HWIRK",
       "battle_number": 5,
       "segment_id": "01:001:02",
@@ -616,19 +598,6 @@
       "likes": 1,
       "comments": 0,
       "pub_status": "Published (2026-12-28)"
-    },
-    {
-      "channel": "HWIR",
-      "battle_number": 1,
-      "segment_id": "01:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "2mGkKOcN0M8",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "views": 4,
-      "likes": 0,
-      "comments": 0,
-      "pub_status": "Published (2026-12-20)"
     },
     {
       "channel": "HWIR",
@@ -658,16 +627,16 @@
     },
     {
       "channel": "HWIR",
-      "battle_number": 10,
-      "segment_id": "19:002:02",
+      "battle_number": 11,
+      "segment_id": "23:001:03",
       "status": "yt_enriched",
-      "youtube_video_id": "vK6Zyu34d0Q",
-      "ab_order": "BA",
-      "active_cover": "B",
+      "youtube_video_id": "aLLFFgYBoMU",
+      "ab_order": "AB",
+      "active_cover": "A",
       "views": 1,
       "likes": 0,
       "comments": 0,
-      "pub_status": "Published (2026-12-30)"
+      "pub_status": "Published (2026-12-31)"
     },
     {
       "channel": "HWIR",
@@ -690,19 +659,6 @@
       "youtube_video_id": "Nj0Fm2Cgtyo",
       "ab_order": "BA",
       "active_cover": "B",
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "pub_status": "Published (2026-12-30)"
-    },
-    {
-      "channel": "SFHWL",
-      "battle_number": 3,
-      "segment_id": "23:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "FRdyg20zvis",
-      "ab_order": "AB",
-      "active_cover": "A",
       "views": 1,
       "likes": 0,
       "comments": 0,
@@ -748,17 +704,30 @@
       "pub_status": "Scheduled (2027-01-01)"
     },
     {
-      "channel": "HWIR",
-      "battle_number": 11,
-      "segment_id": "23:001:03",
-      "status": "yt_enriched",
-      "youtube_video_id": "aLLFFgYBoMU",
+      "channel": "HWIRL",
+      "battle_number": 10,
+      "segment_id": "01:001:02",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "HWIRL",
+      "battle_number": 9,
+      "segment_id": "40:001:01",
+      "status": "rendered",
+      "youtube_video_id": null,
       "ab_order": "AB",
       "active_cover": "A",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "pub_status": "Scheduled (2026-12-31)"
+      "pub_status": "-"
     },
     {
       "channel": "HWIRL",
@@ -774,9 +743,87 @@
       "pub_status": "-"
     },
     {
+      "channel": "SFHW",
+      "battle_number": 8,
+      "segment_id": "23:001:02",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "HWIRK",
+      "battle_number": 8,
+      "segment_id": "40:001:02",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
       "channel": "HWIRL",
       "battle_number": 7,
       "segment_id": "19:001:01",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "SFHW",
+      "battle_number": 7,
+      "segment_id": "01:001:02",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "SFHWK",
+      "battle_number": 7,
+      "segment_id": "23:001:02",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "SFHWL",
+      "battle_number": 7,
+      "segment_id": "23:001:02",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "SFHWW",
+      "battle_number": 7,
+      "segment_id": "23:001:02",
       "status": "rendered",
       "youtube_video_id": null,
       "ab_order": "AB",
@@ -816,6 +863,45 @@
       "channel": "HWIRL",
       "battle_number": 6,
       "segment_id": "23:002:01",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "SFHW",
+      "battle_number": 6,
+      "segment_id": "40:001:01",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "SFHWK",
+      "battle_number": 6,
+      "segment_id": "01:001:02",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "BA",
+      "active_cover": "B",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
+      "channel": "HWIRW",
+      "battle_number": 6,
+      "segment_id": "40:001:02",
       "status": "rendered",
       "youtube_video_id": null,
       "ab_order": "BA",
@@ -891,6 +977,19 @@
       "pub_status": "-"
     },
     {
+      "channel": "SFHWK",
+      "battle_number": 5,
+      "segment_id": "23:001:01",
+      "status": "rendered",
+      "youtube_video_id": null,
+      "ab_order": "AB",
+      "active_cover": "A",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "pub_status": "-"
+    },
+    {
       "channel": "SFHW",
       "battle_number": 4,
       "segment_id": "01:001:01",
@@ -943,19 +1042,6 @@
       "pub_status": "-"
     },
     {
-      "channel": "HWIRW",
-      "battle_number": 3,
-      "segment_id": "40:001:01",
-      "status": "yt_enriched",
-      "youtube_video_id": "nlVMiktO8DY",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "pub_status": "Scheduled (2026-12-31)"
-    },
-    {
       "channel": "SFHWK",
       "battle_number": 3,
       "segment_id": "01:001:01",
@@ -967,41 +1053,15 @@
       "likes": 0,
       "comments": 0,
       "pub_status": "Scheduled (2027-01-01)"
-    },
-    {
-      "channel": "HWIRL",
-      "battle_number": 3,
-      "segment_id": "40:002:02",
-      "status": "rendered",
-      "youtube_video_id": null,
-      "ab_order": "AB",
-      "active_cover": "A",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "pub_status": "-"
-    },
-    {
-      "channel": "HWIRL",
-      "battle_number": 2,
-      "segment_id": "23:001:06",
-      "status": "rendered",
-      "youtube_video_id": null,
-      "ab_order": "BA",
-      "active_cover": "B",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "pub_status": "-"
     }
   ],
   "battle_summary": {
     "total_battles": 50,
-    "total_views": 1060
+    "total_views": 675
   },
   "shorts_summary": {
-    "total_shorts": 128,
-    "total_views": 2623
+    "total_shorts": 129,
+    "total_views": 4408
   },
   "videos": [
     {
@@ -1029,6 +1089,18 @@
       "comments": 0
     },
     {
+      "id": 22628,
+      "channel": "SFHWW",
+      "title": "01:001:02.01 Genesis 1:9-14 Rise From The Deep",
+      "video_id": "seplm_bumXU",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-29)",
+      "views": 16,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 44234,
       "channel": "HWIRW",
       "title": "HWIRW: 19:001:01.02 Psalms 1:1-6 Psalms 1:1-6",
@@ -1037,6 +1109,18 @@
       "active_cover": "A",
       "pub_status": "Published (2026-12-28)",
       "views": 16,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 21,
+      "channel": "HWIR",
+      "title": "01:001:01.01 Genesis 1:1-8 The Formation of Heaven and Earth",
+      "video_id": "rPhC0uwnpwg",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-17)",
+      "views": 15,
       "likes": 0,
       "comments": 0
     },
@@ -1053,15 +1137,15 @@
       "comments": 0
     },
     {
-      "id": 21,
-      "channel": "HWIR",
-      "title": "01:001:01.01 Genesis 1:1-8 The Formation of Heaven and Earth",
-      "video_id": "rPhC0uwnpwg",
+      "id": 12431,
+      "channel": "SFHW",
+      "title": "23:001:02.01 Isaiah 1:6-10 Mercy Amid The Ruins",
+      "video_id": "XN0ENwUvvG0",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published (2026-12-17)",
-      "views": 14,
-      "likes": 0,
+      "pub_status": "Published (2026-12-22)",
+      "views": 12,
+      "likes": 1,
       "comments": 0
     },
     {
@@ -1072,8 +1156,20 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-28)",
-      "views": 11,
+      "views": 12,
       "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 10295,
+      "channel": "SFHW",
+      "title": "19:002:01.01 Psalms 2:1-9 Crown of Holy Zion",
+      "video_id": "bYJwNT6Ld1E",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-21)",
+      "views": 10,
+      "likes": 1,
       "comments": 0
     },
     {
@@ -1101,27 +1197,39 @@
       "comments": 0
     },
     {
-      "id": 22628,
-      "channel": "SFHWW",
-      "title": "01:001:02.01 Genesis 1:9-14 Rise From The Deep",
-      "video_id": "seplm_bumXU",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-29)",
-      "views": 9,
+      "id": 17186,
+      "channel": "HWIRK",
+      "title": "40:001:03.01 Matthew 1:18-25 Bible Story: Matthew 1:18-25",
+      "video_id": "oZA3WYmVdnw",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-30)",
+      "views": 8,
       "likes": 0,
       "comments": 0
     },
     {
-      "id": 10295,
-      "channel": "SFHW",
-      "title": "19:002:01.01 Psalms 2:1-9 Crown of Holy Zion",
-      "video_id": "bYJwNT6Ld1E",
+      "id": 44237,
+      "channel": "HWIRW",
+      "title": "HWIRW: 01:001:02.02 Genesis 1:9-14 Genesis 1:9-14",
+      "video_id": "Pu7KQkteOFw",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published (2026-12-21)",
+      "pub_status": "Published (2026-12-29)",
       "views": 8,
-      "likes": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 10291,
+      "channel": "SFHW",
+      "title": "19:001:01.01 Psalms 1:1-6 Rooted By The River",
+      "video_id": "fJy9ZGvh1zY",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-22)",
+      "views": 7,
+      "likes": 0,
       "comments": 0
     },
     {
@@ -1173,27 +1281,39 @@
       "comments": 0
     },
     {
-      "id": 44237,
+      "id": 44236,
       "channel": "HWIRW",
-      "title": "HWIRW: 01:001:02.02 Genesis 1:9-14 Genesis 1:9-14",
-      "video_id": "Pu7KQkteOFw",
+      "title": "HWIRW: 40:001:01.02 Matthew 1:1-8 Matthew 1:1-8",
+      "video_id": "-GPqvZ5bzWU",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published (2026-12-29)",
+      "pub_status": "Published (2026-12-28)",
       "views": 7,
       "likes": 0,
       "comments": 0
     },
     {
-      "id": 10291,
-      "channel": "SFHW",
-      "title": "19:001:01.01 Psalms 1:1-6 Rooted By The River",
-      "video_id": "fJy9ZGvh1zY",
+      "id": 22512,
+      "channel": "HWIR",
+      "title": "HWIR: 01:001:02.02 Genesis 1:9-14 The Formation of Heaven and Earth",
+      "video_id": "Y-rtmKNOthA",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published (2026-12-22)",
+      "pub_status": "Published (2026-12-18)",
       "views": 6,
       "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22516,
+      "channel": "HWIR",
+      "title": "HWIR: 19:001:01.02 Psalms 1:1-6 Passage from Psalms 1:1-6",
+      "video_id": "g9kBrrx6s3E",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-17)",
+      "views": 6,
+      "likes": 1,
       "comments": 0
     },
     {
@@ -1201,18 +1321,6 @@
       "channel": "HWIRW",
       "title": "01:001:02.01 Genesis 1:9-14 Genesis 1:9-14",
       "video_id": "UJ81hrxRGxA",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-28)",
-      "views": 6,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 44236,
-      "channel": "HWIRW",
-      "title": "HWIRW: 40:001:01.02 Matthew 1:1-8 Matthew 1:1-8",
-      "video_id": "-GPqvZ5bzWU",
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-28)",
@@ -1245,51 +1353,15 @@
       "comments": 0
     },
     {
-      "id": 12431,
+      "id": 22518,
       "channel": "SFHW",
-      "title": "23:001:02.01 Isaiah 1:6-10 Mercy Amid The Ruins",
-      "video_id": "XN0ENwUvvG0",
+      "title": "19:001:01.02 Psalms 1:1-6 Rooted By The River",
+      "video_id": "_USNKUWImqM",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published (2026-12-22)",
-      "views": 5,
-      "likes": 1,
-      "comments": 0
-    },
-    {
-      "id": 17186,
-      "channel": "HWIRK",
-      "title": "40:001:03.01 Matthew 1:18-25 Bible Story: Matthew 1:18-25",
-      "video_id": "oZA3WYmVdnw",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "Published (2026-12-30)",
+      "pub_status": "Published (2026-12-23)",
       "views": 5,
       "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 22512,
-      "channel": "HWIR",
-      "title": "HWIR: 01:001:02.02 Genesis 1:9-14 The Formation of Heaven and Earth",
-      "video_id": "Y-rtmKNOthA",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-18)",
-      "views": 5,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 22516,
-      "channel": "HWIR",
-      "title": "HWIR: 19:001:01.02 Psalms 1:1-6 Passage from Psalms 1:1-6",
-      "video_id": "g9kBrrx6s3E",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-17)",
-      "views": 5,
-      "likes": 1,
       "comments": 0
     },
     {
@@ -1301,6 +1373,42 @@
       "active_cover": "A",
       "pub_status": "Published (2026-12-28)",
       "views": 5,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22705,
+      "channel": "HWIRL",
+      "title": "19:005:01.01 Psalms 5:1-7 Psalms 5:1-7",
+      "video_id": "XkZHw5WDBn8",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-30)",
+      "views": 5,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 44227,
+      "channel": "SFHWW",
+      "title": "SFHWW: 01:001:02.02 Genesis 1:9-14 Rise From The Deep",
+      "video_id": "iFxi6emMwuY",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-29)",
+      "views": 5,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 23,
+      "channel": "SFHW",
+      "title": "01:001:01.01 Genesis 1:1-8 Breath Upon The Deep",
+      "video_id": "2qRApbFpVg8",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-21)",
+      "views": 4,
       "likes": 0,
       "comments": 0
     },
@@ -1341,18 +1449,6 @@
       "comments": 0
     },
     {
-      "id": 22518,
-      "channel": "SFHW",
-      "title": "19:001:01.02 Psalms 1:1-6 Rooted By The River",
-      "video_id": "_USNKUWImqM",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-23)",
-      "views": 4,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 22618,
       "channel": "SFHWL",
       "title": "19:001:01.01 Psalms 1:1-6 Roots Beside The River",
@@ -1361,30 +1457,6 @@
       "active_cover": "A",
       "pub_status": "Published (2026-12-28)",
       "views": 4,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 44227,
-      "channel": "SFHWW",
-      "title": "SFHWW: 01:001:02.02 Genesis 1:9-14 Rise From The Deep",
-      "video_id": "iFxi6emMwuY",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-29)",
-      "views": 4,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 23,
-      "channel": "SFHW",
-      "title": "01:001:01.01 Genesis 1:1-8 Breath Upon The Deep",
-      "video_id": "2qRApbFpVg8",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-21)",
-      "views": 3,
       "likes": 0,
       "comments": 0
     },
@@ -1408,6 +1480,42 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published (2026-12-22)",
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 17183,
+      "channel": "SFHW",
+      "title": "40:001:02.01 Matthew 1:9-17 The Ledger of Grace",
+      "video_id": "uPLDT-FLN70",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-22)",
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22530,
+      "channel": "SFHW",
+      "title": "SFHW: 19:002:01.02 Psalms 2:1-9 Crown of Holy Zion",
+      "video_id": "uIGrzXrLLZI",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-25)",
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22615,
+      "channel": "HWIRW",
+      "title": "19:001:01.01 Psalms 1:1-6 Psalms 1:1-6",
+      "video_id": "mhwVwDGxAAE",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-28)",
       "views": 3,
       "likes": 0,
       "comments": 0
@@ -1461,6 +1569,18 @@
       "comments": 0
     },
     {
+      "id": 10303,
+      "channel": "SFHW",
+      "title": "19:003:01.01 Psalms 3:1-8 Shield Around My Soul",
+      "video_id": "ID-32vm5WKs",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-26)",
+      "views": 2,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 17177,
       "channel": "HWIR",
       "title": "40:001:01.01 Matthew 1:1-8 Passage from Matthew 1:1-8",
@@ -1473,25 +1593,13 @@
       "comments": 0
     },
     {
-      "id": 17183,
-      "channel": "SFHW",
-      "title": "40:001:02.01 Matthew 1:9-17 The Ledger of Grace",
-      "video_id": "uPLDT-FLN70",
+      "id": 22524,
+      "channel": "HWIR",
+      "title": "HWIR: 40:001:01.02 Matthew 1:1-8 Passage from Matthew 1:1-8",
+      "video_id": "9qr_tn3SAYA",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published (2026-12-22)",
-      "views": 2,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 22530,
-      "channel": "SFHW",
-      "title": "SFHW: 19:002:01.02 Psalms 2:1-9 Crown of Holy Zion",
-      "video_id": "uIGrzXrLLZI",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-25)",
+      "pub_status": "Published (2026-12-18)",
       "views": 2,
       "likes": 0,
       "comments": 0
@@ -1513,18 +1621,6 @@
       "channel": "HWIRW",
       "title": "01:001:01.01 Genesis 1:1-8 Genesis 1:1-8",
       "video_id": "43j0dkJRpmQ",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-28)",
-      "views": 2,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 22615,
-      "channel": "HWIRW",
-      "title": "19:001:01.01 Psalms 1:1-6 Psalms 1:1-6",
-      "video_id": "mhwVwDGxAAE",
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-28)",
@@ -1557,14 +1653,14 @@
       "comments": 0
     },
     {
-      "id": 44214,
-      "channel": "SFHWL",
-      "title": "SFHWL: 19:001:01.02 Psalms 1:1-6 Roots Beside The River",
-      "video_id": "8MnY1OeNtvo",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-28)",
-      "views": 2,
+      "id": 22,
+      "channel": "HWIRK",
+      "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
+      "video_id": "obGsimynAl0",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-19)",
+      "views": 1,
       "likes": 0,
       "comments": 0
     },
@@ -1605,6 +1701,18 @@
       "comments": 0
     },
     {
+      "id": 27,
+      "channel": "SFHW",
+      "title": "01:001:02.01 Genesis 1:9-14 Gathered Waters Green Earth",
+      "video_id": "iJ6MV3rAo2E",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-29)",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 33,
       "channel": "HWIR",
       "title": "01:001:04.01 Genesis 1:22-26 Praise and Adoration to the Lord",
@@ -1612,18 +1720,6 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-22)",
-      "views": 1,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 10303,
-      "channel": "SFHW",
-      "title": "19:003:01.01 Psalms 3:1-8 Shield Around My Soul",
-      "video_id": "ID-32vm5WKs",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-26)",
       "views": 1,
       "likes": 0,
       "comments": 0
@@ -1641,6 +1737,18 @@
       "comments": 0
     },
     {
+      "id": 12427,
+      "channel": "SFHW",
+      "title": "23:001:01.01 Isaiah 1:1-5 Heavens Listen and Earth Weep",
+      "video_id": "7Wj40tF0mMo",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-29)",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 12433,
       "channel": "HWIR",
       "title": "23:001:03.01 Isaiah 1:11-16 Passage from Isaiah 1:11-16",
@@ -1653,13 +1761,37 @@
       "comments": 0
     },
     {
-      "id": 22524,
-      "channel": "HWIR",
-      "title": "HWIR: 40:001:01.02 Matthew 1:1-8 Passage from Matthew 1:1-8",
-      "video_id": "9qr_tn3SAYA",
+      "id": 17179,
+      "channel": "SFHW",
+      "title": "40:001:01.01 Matthew 1:1-8 The Tapestry of Grace",
+      "video_id": "cc8DbH-MSOk",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Published (2026-12-18)",
+      "pub_status": "Published (2026-12-30)",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 17185,
+      "channel": "HWIR",
+      "title": "40:001:03.01 Matthew 1:18-25 Passage from Matthew 1:18-25",
+      "video_id": "sGylXZJMX98",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-30)",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22509,
+      "channel": "HWIRK",
+      "title": "HWIRK: 01:001:01.02 Genesis 1:1-8 God Makes the World",
+      "video_id": "UUGKTFWnfv8",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-22)",
       "views": 1,
       "likes": 0,
       "comments": 0
@@ -1737,10 +1869,58 @@
       "comments": 0
     },
     {
+      "id": 22701,
+      "channel": "HWIRL",
+      "title": "01:002:02.01 Genesis 2:8-14 Genesis 2:8-14",
+      "video_id": "_5iJVxLnwPw",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-30)",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 44205,
+      "channel": "HWIRL",
+      "title": "HWIRL: 01:002:02.02 Genesis 2:8-14 Genesis 2:8-14",
+      "video_id": "sMsmbsQA69k",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-30)",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 44206,
+      "channel": "HWIRL",
+      "title": "HWIRL: 19:005:01.02 Psalms 5:1-7 Psalms 5:1-7",
+      "video_id": "A0fd94KqGP8",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-30)",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 44213,
       "channel": "SFHWL",
       "title": "SFHWL: 01:001:01.02 Genesis 1:1-8 Before The First Breath",
       "video_id": "tb8vOWf5wU0",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-28)",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 44214,
+      "channel": "SFHWL",
+      "title": "SFHWL: 19:001:01.02 Psalms 1:1-6 Roots Beside The River",
+      "video_id": "8MnY1OeNtvo",
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-28)",
@@ -1757,30 +1937,6 @@
       "active_cover": "A",
       "pub_status": "Published (2026-12-29)",
       "views": 1,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 22,
-      "channel": "HWIRK",
-      "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
-      "video_id": "obGsimynAl0",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "Published (2026-12-19)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 27,
-      "channel": "SFHW",
-      "title": "01:001:02.01 Genesis 1:9-14 Gathered Waters Green Earth",
-      "video_id": "iJ6MV3rAo2E",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-29)",
-      "views": 0,
       "likes": 0,
       "comments": 0
     },
@@ -1929,18 +2085,6 @@
       "comments": 0
     },
     {
-      "id": 12427,
-      "channel": "SFHW",
-      "title": "23:001:01.01 Isaiah 1:1-5 Heavens Listen and Earth Weep",
-      "video_id": "7Wj40tF0mMo",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-29)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 12428,
       "channel": "SFHWK",
       "title": "23:001:01.01 Isaiah 1:1-5 Listening to God's Big Love",
@@ -2013,18 +2157,6 @@
       "comments": 0
     },
     {
-      "id": 17179,
-      "channel": "SFHW",
-      "title": "40:001:01.01 Matthew 1:1-8 The Tapestry of Grace",
-      "video_id": "cc8DbH-MSOk",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-30)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 17180,
       "channel": "SFHWK",
       "title": "40:001:01.01 Matthew 1:1-8 God Keeps Every Promise",
@@ -2061,18 +2193,6 @@
       "comments": 0
     },
     {
-      "id": 17185,
-      "channel": "HWIR",
-      "title": "40:001:03.01 Matthew 1:18-25 Passage from Matthew 1:18-25",
-      "video_id": "sGylXZJMX98",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-30)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 17187,
       "channel": "SFHW",
       "title": "40:001:03.01 Matthew 1:18-25 Awakening to God With Us",
@@ -2092,18 +2212,6 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published (2026-12-30)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 22509,
-      "channel": "HWIRK",
-      "title": "HWIRK: 01:001:01.02 Genesis 1:1-8 God Makes the World",
-      "video_id": "UUGKTFWnfv8",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "Published (2026-12-22)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -2265,6 +2373,42 @@
       "comments": 0
     },
     {
+      "id": 22537,
+      "channel": "HWIRK",
+      "title": "HWIRK: 40:001:02.02 Matthew 1:9-17 Bible Story: Matthew 1:9-17",
+      "video_id": "EfJ1_ZtdHi8",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2027-01-01)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22538,
+      "channel": "SFHW",
+      "title": "SFHW: 40:001:02.02 Matthew 1:9-17 The Ledger of Grace",
+      "video_id": "dCxSaCs7Ewc",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2027-01-02)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22539,
+      "channel": "SFHWK",
+      "title": "SFHWK: 40:001:02.02 Matthew 1:9-17 God Keeps Every Promise",
+      "video_id": "khqDyAeg-mc",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2027-01-02)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 22540,
       "channel": "HWIR",
       "title": "HWIR: 01:001:03.02 Genesis 1:15-21 Passage from Genesis 1:15-21",
@@ -2272,6 +2416,18 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-22)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22541,
+      "channel": "HWIRK",
+      "title": "HWIRK: 01:001:03.02 Genesis 1:15-21 Bible Story: Genesis 1:15-21",
+      "video_id": "ubu7rla_GCs",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2027-01-02)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -2385,10 +2541,58 @@
       "comments": 0
     },
     {
+      "id": 22633,
+      "channel": "HWIRL",
+      "title": "19:002:01.01 Psalms 2:1-9 Psalms 2:1-9",
+      "video_id": "DEkUZeeLn5o",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2027-01-02)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 22634,
       "channel": "SFHWL",
       "title": "19:002:01.01 Psalms 2:1-9 Quiet Waters Before Storm",
       "video_id": "sQk8jkBkIUw",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2027-01-01)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22636,
+      "channel": "SFHWW",
+      "title": "23:001:02.01 Isaiah 1:6-10 Rise From The Wreckage",
+      "video_id": "irPmec6aNns",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2027-01-01)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22637,
+      "channel": "HWIRL",
+      "title": "23:001:02.01 Isaiah 1:6-10 Isaiah 1:6-10",
+      "video_id": "IuRRRzNXlow",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2027-01-02)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 22638,
+      "channel": "SFHWL",
+      "title": "23:001:02.01 Isaiah 1:6-10 Bruised Fields And Quiet Mercy",
+      "video_id": "kyinWOvaNFs",
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Scheduled (2027-01-01)",
@@ -2421,37 +2625,13 @@
       "comments": 0
     },
     {
-      "id": 22701,
-      "channel": "HWIRL",
-      "title": "01:002:02.01 Genesis 2:8-14 Genesis 2:8-14",
-      "video_id": "_5iJVxLnwPw",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-30)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 22705,
-      "channel": "HWIRL",
-      "title": "19:005:01.01 Psalms 5:1-7 Psalms 5:1-7",
-      "video_id": "XkZHw5WDBn8",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-30)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 22709,
       "channel": "HWIRL",
       "title": "23:002:01.01 Isaiah 2:1-5 Isaiah 2:1-5",
       "video_id": "RHtQvPZcdzU",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-31)",
+      "pub_status": "Published (2026-12-31)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -2493,37 +2673,13 @@
       "comments": 0
     },
     {
-      "id": 44205,
-      "channel": "HWIRL",
-      "title": "HWIRL: 01:002:02.02 Genesis 2:8-14 Genesis 2:8-14",
-      "video_id": "sMsmbsQA69k",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-30)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 44206,
-      "channel": "HWIRL",
-      "title": "HWIRL: 19:005:01.02 Psalms 5:1-7 Psalms 5:1-7",
-      "video_id": "A0fd94KqGP8",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-30)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 44207,
       "channel": "HWIRL",
       "title": "HWIRL: 23:002:01.02 Isaiah 2:1-5 Isaiah 2:1-5",
       "video_id": "zGFmQ898g2I",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-31)",
+      "pub_status": "Published (2026-12-31)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -2545,6 +2701,18 @@
       "channel": "SFHWL",
       "title": "SFHWL: 19:002:01.02 Psalms 2:1-9 Quiet Waters Before Storm",
       "video_id": "oNWkxkfH314",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2027-01-01)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 44219,
+      "channel": "SFHWL",
+      "title": "SFHWL: 23:001:02.02 Isaiah 1:6-10 Bruised Fields And Quiet Mercy",
+      "video_id": "6fNwvZNau8k",
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Scheduled (2027-01-01)",
@@ -2613,6 +2781,30 @@
       "comments": 0
     },
     {
+      "id": 44229,
+      "channel": "SFHWW",
+      "title": "SFHWW: 23:001:02.02 Isaiah 1:6-10 Rise From The Wreckage",
+      "video_id": "WrtKVMn4_R4",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2027-01-01)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 44238,
+      "channel": "HWIRW",
+      "title": "HWIRW: 19:002:01.02 Psalms 2:1-9 Psalms 2:1-9",
+      "video_id": "SENIRhH9uzs",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2027-01-01)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 44253,
       "channel": "HWIRL",
       "title": "HWIRL: 01:001:01.02 Genesis 1:1-8 Genesis 1:1-8",
@@ -2673,6 +2865,18 @@
       "comments": 0
     },
     {
+      "id": 44258,
+      "channel": "HWIRL",
+      "title": "HWIRL: 19:002:01.02 Psalms 2:1-9 Psalms 2:1-9",
+      "video_id": "0kmQwSqlMbM",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Scheduled (2027-01-02)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 44285,
       "channel": "SFHW",
       "title": "SFHW: 40:001:01.02 Matthew 1:1-8 The Tapestry of Grace",
@@ -2725,6 +2929,32 @@
       "comments": 1
     },
     {
+      "id": 6,
+      "channel": "HWIR",
+      "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+      "duration_s": 27.2,
+      "video_id": "VYwBZ8ZWEng",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-20)",
+      "views": 299,
+      "likes": 10,
+      "comments": 0
+    },
+    {
+      "id": 68,
+      "channel": "HWIR",
+      "title": "19:002:02.01 Psalms 2:10-12 Praise and Adoration to the Lord",
+      "duration_s": 30.3,
+      "video_id": "h0l0yLJt6cc",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-30)",
+      "views": 280,
+      "likes": 1,
+      "comments": 0
+    },
+    {
       "id": 60,
       "channel": "SFHWL",
       "title": "19:001:01.01 Psalms 1:1-6 Roots Beside The River",
@@ -2733,7 +2963,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-29)",
-      "views": 274,
+      "views": 275,
       "likes": 2,
       "comments": 0
     },
@@ -2751,6 +2981,32 @@
       "comments": 0
     },
     {
+      "id": 8,
+      "channel": "HWIR",
+      "title": "40:001:01.01 Matthew 1:1-8 Passage from Matthew 1:1-8",
+      "duration_s": 30.6,
+      "video_id": "HixXABDJXgg",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-20)",
+      "views": 232,
+      "likes": 5,
+      "comments": 0
+    },
+    {
+      "id": 16,
+      "channel": "HWIR",
+      "title": "HWIR: 01:001:02.02 Genesis 1:9-14 The Formation of Heaven and Earth",
+      "duration_s": 29.7,
+      "video_id": "vNfPrl7WjHs",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-21)",
+      "views": 204,
+      "likes": 3,
+      "comments": 0
+    },
+    {
       "id": 102,
       "channel": "SFHWL",
       "title": "SFHWL: 40:001:01.02 Matthew 1:1-8 Dust and Quiet Echoes",
@@ -2759,7 +3015,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-30)",
-      "views": 196,
+      "views": 195,
       "likes": 0,
       "comments": 0
     },
@@ -2785,8 +3041,47 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-30)",
-      "views": 117,
+      "views": 124,
       "likes": 4,
+      "comments": 0
+    },
+    {
+      "id": 47,
+      "channel": "SFHW",
+      "title": "23:001:02.01 Isaiah 1:6-10 Mercy Amid The Ruins",
+      "duration_s": 26.1,
+      "video_id": "W18iuBraUSU",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-28)",
+      "views": 116,
+      "likes": 6,
+      "comments": 0
+    },
+    {
+      "id": 23,
+      "channel": "SFHW",
+      "title": "01:001:01.01 Genesis 1:1-8 Breath Upon The Deep",
+      "duration_s": 25.6,
+      "video_id": "qsNC_rOJO78",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-22)",
+      "views": 85,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "id": 86,
+      "channel": "SFHWL",
+      "title": "01:001:02.01 Genesis 1:9-14 Quiet Waters Soft Green",
+      "duration_s": 34.6,
+      "video_id": "ClNeOMSiHP0",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-31)",
+      "views": 84,
+      "likes": 5,
       "comments": 0
     },
     {
@@ -2803,6 +3098,45 @@
       "comments": 0
     },
     {
+      "id": 75,
+      "channel": "SFHW",
+      "title": "23:001:03.01 Isaiah 1:11-16 The Weight of Ritual",
+      "duration_s": 35.0,
+      "video_id": "k8YFdJZdoNo",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-31)",
+      "views": 74,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "id": 58,
+      "channel": "HWIR",
+      "title": "HWIR: 40:001:02.02 Matthew 1:9-17 Passage from Matthew 1:9-17",
+      "duration_s": 33.4,
+      "video_id": "wDVBpGeFljM",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-29)",
+      "views": 67,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "id": 7,
+      "channel": "HWIR",
+      "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
+      "duration_s": 33.0,
+      "video_id": "PhXXZZeDauw",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-20)",
+      "views": 60,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 32,
       "channel": "SFHW",
       "title": "19:001:01.02 Psalms 1:1-6 Rooted By The River",
@@ -2812,6 +3146,32 @@
       "active_cover": "A",
       "pub_status": "Published (2026-12-24)",
       "views": 55,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "id": 109,
+      "channel": "HWIRW",
+      "title": "HWIRW: 19:001:01.02 Psalms 1:1-6 Psalms 1:1-6",
+      "duration_s": 22.3,
+      "video_id": "m3lsXKnB7F4",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-30)",
+      "views": 53,
+      "likes": 3,
+      "comments": 0
+    },
+    {
+      "id": 65,
+      "channel": "SFHW",
+      "title": "01:001:03.01 Genesis 1:15-21 Architect of Endless Light",
+      "duration_s": 28.5,
+      "video_id": "R4jbKckCSoQ",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-30)",
+      "views": 47,
       "likes": 1,
       "comments": 0
     },
@@ -2829,6 +3189,19 @@
       "comments": 0
     },
     {
+      "id": 103,
+      "channel": "SFHWW",
+      "title": "SFHWW: 40:001:01.02 Matthew 1:1-8 Lineage of Fire",
+      "duration_s": 20.4,
+      "video_id": "fQGmVpcl7j8",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-30)",
+      "views": 47,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 56,
       "channel": "SFHW",
       "title": "40:001:02.01 Matthew 1:9-17 The Ledger of Grace",
@@ -2839,19 +3212,6 @@
       "pub_status": "Published (2026-12-29)",
       "views": 46,
       "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 65,
-      "channel": "SFHW",
-      "title": "01:001:03.01 Genesis 1:15-21 Architect of Endless Light",
-      "duration_s": 28.5,
-      "video_id": "R4jbKckCSoQ",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "Published (2026-12-30)",
-      "views": 46,
-      "likes": 1,
       "comments": 0
     },
     {
@@ -2868,6 +3228,19 @@
       "comments": 0
     },
     {
+      "id": 70,
+      "channel": "SFHW",
+      "title": "19:002:02.01 Psalms 2:10-12 Crowns Bow Before The King",
+      "duration_s": 28.4,
+      "video_id": "_LfAO05MdoA",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-30)",
+      "views": 44,
+      "likes": 1,
+      "comments": 0
+    },
+    {
       "id": 59,
       "channel": "SFHWW",
       "title": "19:001:01.01 Psalms 1:1-6 Planted By The River",
@@ -2881,17 +3254,30 @@
       "comments": 0
     },
     {
-      "id": 109,
+      "id": 111,
       "channel": "HWIRW",
-      "title": "HWIRW: 19:001:01.02 Psalms 1:1-6 Psalms 1:1-6",
-      "duration_s": 22.3,
-      "video_id": "m3lsXKnB7F4",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-30)",
+      "title": "01:001:02.01 Genesis 1:9-14 Genesis 1:9-14",
+      "duration_s": 29.3,
+      "video_id": "1IB_ci94ivQ",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-31)",
+      "views": 41,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 17,
+      "channel": "HWIR",
+      "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
+      "duration_s": 31.5,
+      "video_id": "Hv4k-3RpBAw",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-21)",
       "views": 40,
       "likes": 3,
-      "comments": 0
+      "comments": 1
     },
     {
       "id": 84,
@@ -2946,19 +3332,6 @@
       "comments": 0
     },
     {
-      "id": 61,
-      "channel": "SFHWW",
-      "title": "23:001:01.01 Isaiah 1:1-5 Wake Up Nation",
-      "duration_s": 26.4,
-      "video_id": "SdkNigwhrwY",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Published (2026-12-30)",
-      "views": 32,
-      "likes": 2,
-      "comments": 0
-    },
-    {
       "id": 99,
       "channel": "SFHWW",
       "title": "SFHWW: 19:001:01.02 Psalms 1:1-6 Planted By The River",
@@ -2972,15 +3345,28 @@
       "comments": 0
     },
     {
-      "id": 103,
+      "id": 61,
       "channel": "SFHWW",
-      "title": "SFHWW: 40:001:01.02 Matthew 1:1-8 Lineage of Fire",
-      "duration_s": 20.4,
-      "video_id": "fQGmVpcl7j8",
+      "title": "23:001:01.01 Isaiah 1:1-5 Wake Up Nation",
+      "duration_s": 26.4,
+      "video_id": "SdkNigwhrwY",
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-30)",
-      "views": 29,
+      "views": 31,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "id": 80,
+      "channel": "SFHW",
+      "title": "01:001:04.01 Genesis 1:22-26 Breath of the Maker",
+      "duration_s": 27.4,
+      "video_id": "Qs8GZbWwJTU",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-31)",
+      "views": 28,
       "likes": 0,
       "comments": 0
     },
@@ -2993,8 +3379,21 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published (2026-12-30)",
-      "views": 25,
+      "views": 28,
       "likes": 1,
+      "comments": 0
+    },
+    {
+      "id": 110,
+      "channel": "HWIRW",
+      "title": "HWIRW: 40:001:01.02 Matthew 1:1-8 Matthew 1:1-8",
+      "duration_s": 21.9,
+      "video_id": "80cPnHzmHDA",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-31)",
+      "views": 28,
+      "likes": 0,
       "comments": 0
     },
     {
@@ -3045,7 +3444,7 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-30)",
-      "views": 17,
+      "views": 19,
       "likes": 1,
       "comments": 0
     },
@@ -3071,6 +3470,19 @@
       "ab_order": "BA",
       "active_cover": "B",
       "pub_status": "Published (2026-12-28)",
+      "views": 15,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 63,
+      "channel": "HWIR",
+      "title": "01:001:03.01 Genesis 1:15-21 Passage from Genesis 1:15-21",
+      "duration_s": 27.1,
+      "video_id": "UyQjYrAQ6pQ",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-30)",
       "views": 15,
       "likes": 0,
       "comments": 0
@@ -3115,6 +3527,58 @@
       "comments": 0
     },
     {
+      "id": 21,
+      "channel": "HWIR",
+      "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
+      "duration_s": 31.5,
+      "video_id": "HygK8yapnf8",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-28)",
+      "views": 8,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "id": 78,
+      "channel": "HWIR",
+      "title": "01:001:04.01 Genesis 1:22-26 Praise and Adoration to the Lord",
+      "duration_s": 35.1,
+      "video_id": "zq5gTWAAFuE",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-31)",
+      "views": 8,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 82,
+      "channel": "HWIR",
+      "title": "HWIR: 01:001:04.02 Genesis 1:22-26 Praise and Adoration to the Lord",
+      "duration_s": 32.1,
+      "video_id": "oA-6KD5uF9g",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-31)",
+      "views": 8,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "id": 67,
+      "channel": "HWIR",
+      "title": "HWIR: 01:001:03.02 Genesis 1:15-21 Passage from Genesis 1:15-21",
+      "duration_s": 33.9,
+      "video_id": "mo_i8y47IRI",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-30)",
+      "views": 7,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 50,
       "channel": "HWIR",
       "title": "40:001:02.01 Matthew 1:9-17 Passage from Matthew 1:9-17",
@@ -3141,6 +3605,32 @@
       "comments": 0
     },
     {
+      "id": 73,
+      "channel": "HWIR",
+      "title": "23:001:03.01 Isaiah 1:11-16 Passage from Isaiah 1:11-16",
+      "duration_s": 27.3,
+      "video_id": "_y5KHkIcM1s",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-30)",
+      "views": 5,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 72,
+      "channel": "HWIR",
+      "title": "HWIR: 19:002:02.02 Psalms 2:10-12 Praise and Adoration to the Lord",
+      "duration_s": 28.0,
+      "video_id": "1Gw_tZ0rux0",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-30)",
+      "views": 4,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 4,
       "channel": "HWIRK",
       "title": "01:001:01.01 Genesis 1:1-8 God Makes the World",
@@ -3149,6 +3639,19 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-20)",
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": 31,
+      "channel": "HWIRK",
+      "title": "HWIRK: 19:001:01.02 Psalms 1:1-6 Bible Story: Psalms 1:1-6",
+      "duration_s": 21.5,
+      "video_id": "dBKs1611gbk",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Published (2026-12-24)",
       "views": 3,
       "likes": 0,
       "comments": 0
@@ -3180,6 +3683,19 @@
       "comments": 0
     },
     {
+      "id": 77,
+      "channel": "HWIR",
+      "title": "HWIR: 23:001:03.02 Isaiah 1:11-16 Passage from Isaiah 1:11-16",
+      "duration_s": 38.6,
+      "video_id": "38A0_JKs5W0",
+      "ab_order": "AB",
+      "active_cover": "A",
+      "pub_status": "Published (2026-12-31)",
+      "views": 2,
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "id": 9,
       "channel": "HWIR",
       "title": "HWIR: 40:001:01.02 Matthew 1:1-8 Passage from Matthew 1:1-8",
@@ -3189,45 +3705,6 @@
       "active_cover": "A",
       "pub_status": "Published (2026-12-20)",
       "views": 1,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 6,
-      "channel": "HWIR",
-      "title": "23:001:01.01 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
-      "duration_s": 27.2,
-      "video_id": "VYwBZ8ZWEng",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 7,
-      "channel": "HWIR",
-      "title": "HWIR: 23:001:01.02 Isaiah 1:1-5 Passage from Isaiah 1:1-5",
-      "duration_s": 33.0,
-      "video_id": "PhXXZZeDauw",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 8,
-      "channel": "HWIR",
-      "title": "40:001:01.01 Matthew 1:1-8 Passage from Matthew 1:1-8",
-      "duration_s": 30.6,
-      "video_id": "HixXABDJXgg",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
-      "views": 0,
       "likes": 0,
       "comments": 0
     },
@@ -3297,32 +3774,6 @@
       "comments": 0
     },
     {
-      "id": 16,
-      "channel": "HWIR",
-      "title": "HWIR: 01:001:02.02 Genesis 1:9-14 The Formation of Heaven and Earth",
-      "duration_s": 29.7,
-      "video_id": "vNfPrl7WjHs",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 17,
-      "channel": "HWIR",
-      "title": "19:002:01.01 Psalms 2:1-9 The Righteous Judgment of God",
-      "duration_s": 31.5,
-      "video_id": "Hv4k-3RpBAw",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 18,
       "channel": "HWIRK",
       "title": "19:002:01.01 Psalms 2:1-9 God's Warning",
@@ -3344,32 +3795,6 @@
       "ab_order": "AB",
       "active_cover": "A",
       "pub_status": "Published (2026-12-21)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 21,
-      "channel": "HWIR",
-      "title": "23:001:02.01 Isaiah 1:6-10 The Righteous Judgment of God",
-      "duration_s": 31.5,
-      "video_id": "HygK8yapnf8",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 23,
-      "channel": "SFHW",
-      "title": "01:001:01.01 Genesis 1:1-8 Breath Upon The Deep",
-      "duration_s": 25.6,
-      "video_id": "qsNC_rOJO78",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3408,20 +3833,7 @@
       "video_id": "1NTnRKFCtAo",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 31,
-      "channel": "HWIRK",
-      "title": "HWIRK: 19:001:01.02 Psalms 1:1-6 Bible Story: Psalms 1:1-6",
-      "duration_s": 21.5,
-      "video_id": "dBKs1611gbk",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-25)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3434,7 +3846,7 @@
       "video_id": "nQCyLeqiDvc",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-26)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3460,7 +3872,7 @@
       "video_id": "zVhLw7eBTXI",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-26)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3473,7 +3885,7 @@
       "video_id": "71tXHibhA1I",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-26)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3486,7 +3898,7 @@
       "video_id": "mO3uuqgLiSg",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-26)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3499,7 +3911,7 @@
       "video_id": "00FFTn_hMLE",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-27)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3531,19 +3943,6 @@
       "comments": 0
     },
     {
-      "id": 47,
-      "channel": "SFHW",
-      "title": "23:001:02.01 Isaiah 1:6-10 Mercy Amid The Ruins",
-      "duration_s": 26.1,
-      "video_id": "W18iuBraUSU",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 48,
       "channel": "SFHWK",
       "title": "23:001:02.01 Isaiah 1:6-10 Safe in Gods Great Love",
@@ -3564,7 +3963,7 @@
       "video_id": "ElZVSOfIFEE",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-28)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3590,33 +3989,7 @@
       "video_id": "Or8HeZuHJh4",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 58,
-      "channel": "HWIR",
-      "title": "HWIR: 40:001:02.02 Matthew 1:9-17 Passage from Matthew 1:9-17",
-      "duration_s": 33.4,
-      "video_id": "wDVBpGeFljM",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 63,
-      "channel": "HWIR",
-      "title": "01:001:03.01 Genesis 1:15-21 Passage from Genesis 1:15-21",
-      "duration_s": 27.1,
-      "video_id": "UyQjYrAQ6pQ",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-29)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3629,7 +4002,7 @@
       "video_id": "oJ_XCy0h_dg",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-30)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3642,33 +4015,7 @@
       "video_id": "zrYFojSPfjc",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 67,
-      "channel": "HWIR",
-      "title": "HWIR: 01:001:03.02 Genesis 1:15-21 Passage from Genesis 1:15-21",
-      "duration_s": 33.9,
-      "video_id": "mo_i8y47IRI",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 68,
-      "channel": "HWIR",
-      "title": "19:002:02.01 Psalms 2:10-12 Praise and Adoration to the Lord",
-      "duration_s": 30.3,
-      "video_id": "h0l0yLJt6cc",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-30)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3681,20 +4028,7 @@
       "video_id": "dgpQt6unlfQ",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 70,
-      "channel": "SFHW",
-      "title": "19:002:02.01 Psalms 2:10-12 Crowns Bow Before The King",
-      "duration_s": 28.4,
-      "video_id": "_LfAO05MdoA",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-30)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3707,33 +4041,7 @@
       "video_id": "s42mZRFGYDY",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 72,
-      "channel": "HWIR",
-      "title": "HWIR: 19:002:02.02 Psalms 2:10-12 Praise and Adoration to the Lord",
-      "duration_s": 28.0,
-      "video_id": "1Gw_tZ0rux0",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 73,
-      "channel": "HWIR",
-      "title": "23:001:03.01 Isaiah 1:11-16 Passage from Isaiah 1:11-16",
-      "duration_s": 27.3,
-      "video_id": "_y5KHkIcM1s",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-30)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3752,19 +4060,6 @@
       "comments": 0
     },
     {
-      "id": 75,
-      "channel": "SFHW",
-      "title": "23:001:03.01 Isaiah 1:11-16 The Weight of Ritual",
-      "duration_s": 35.0,
-      "video_id": "k8YFdJZdoNo",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-31)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 76,
       "channel": "SFHWK",
       "title": "23:001:03.01 Isaiah 1:11-16 Clean Hands Happy Heart",
@@ -3772,33 +4067,7 @@
       "video_id": "d_oO3zu8AX4",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 77,
-      "channel": "HWIR",
-      "title": "HWIR: 23:001:03.02 Isaiah 1:11-16 Passage from Isaiah 1:11-16",
-      "duration_s": 38.6,
-      "video_id": "38A0_JKs5W0",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 78,
-      "channel": "HWIR",
-      "title": "01:001:04.01 Genesis 1:22-26 Praise and Adoration to the Lord",
-      "duration_s": 35.1,
-      "video_id": "zq5gTWAAFuE",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-31)",
+      "pub_status": "Published (2026-12-31)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3811,20 +4080,7 @@
       "video_id": "OoZxt1CixOc",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 80,
-      "channel": "SFHW",
-      "title": "01:001:04.01 Genesis 1:22-26 Breath of the Maker",
-      "duration_s": 27.4,
-      "video_id": "Qs8GZbWwJTU",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Published (2026-12-31)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3837,33 +4093,7 @@
       "video_id": "y0pMFFn0ku8",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-31)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 82,
-      "channel": "HWIR",
-      "title": "HWIR: 01:001:04.02 Genesis 1:22-26 Praise and Adoration to the Lord",
-      "duration_s": 32.1,
-      "video_id": "oA-6KD5uF9g",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "-",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 86,
-      "channel": "SFHWL",
-      "title": "01:001:02.01 Genesis 1:9-14 Quiet Waters Soft Green",
-      "duration_s": 34.6,
-      "video_id": "ClNeOMSiHP0",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-31)",
+      "pub_status": "Published (2026-12-31)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3876,7 +4106,7 @@
       "video_id": "RV4rm-iGN7U",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3902,7 +4132,7 @@
       "video_id": "Q7YktZwNPS0",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3928,7 +4158,7 @@
       "video_id": "OlTNDofRsFY",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3954,7 +4184,7 @@
       "video_id": "c95PXXwZwWA",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3967,7 +4197,7 @@
       "video_id": "hapdGs5LNKs",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -3993,7 +4223,7 @@
       "video_id": "zqdee7MRGeE",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -4012,32 +4242,6 @@
       "comments": 0
     },
     {
-      "id": 110,
-      "channel": "HWIRW",
-      "title": "HWIRW: 40:001:01.02 Matthew 1:1-8 Matthew 1:1-8",
-      "duration_s": 21.9,
-      "video_id": "80cPnHzmHDA",
-      "ab_order": "AB",
-      "active_cover": "A",
-      "pub_status": "Scheduled (2026-12-31)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": 111,
-      "channel": "HWIRW",
-      "title": "01:001:02.01 Genesis 1:9-14 Genesis 1:9-14",
-      "duration_s": 29.3,
-      "video_id": "1IB_ci94ivQ",
-      "ab_order": "BA",
-      "active_cover": "B",
-      "pub_status": "Scheduled (2026-12-31)",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "id": 112,
       "channel": "SFHW",
       "title": "23:001:01.01 Isaiah 1:1-5 Heavens Listen and Earth Weep",
@@ -4045,7 +4249,7 @@
       "video_id": "hQxLNEV-HGw",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -4058,7 +4262,7 @@
       "video_id": "owunotQ5sL0",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -4123,7 +4327,7 @@
       "video_id": "5kHCCWXvhyE",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -4136,7 +4340,7 @@
       "video_id": "qgVC3WNGoX0",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -4149,7 +4353,7 @@
       "video_id": "M2DYkerkFAM",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -4162,7 +4366,7 @@
       "video_id": "Gj2vf3mOsTs",
       "ab_order": "BA",
       "active_cover": "B",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -4175,7 +4379,7 @@
       "video_id": "8iLN5ncQh3U",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -4240,7 +4444,7 @@
       "video_id": "GRMw9tS-pis",
       "ab_order": "AB",
       "active_cover": "A",
-      "pub_status": "-",
+      "pub_status": "Scheduled (2027-01-01)",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -4361,6 +4565,19 @@
       "views": 0,
       "likes": 0,
       "comments": 0
+    },
+    {
+      "id": 162,
+      "channel": "SFHWK",
+      "title": "19:001:01.02 Psalms 1:1-6 The Happy Tree Song",
+      "duration_s": 30.1,
+      "video_id": "2nMBcsfhOe0",
+      "ab_order": "BA",
+      "active_cover": "B",
+      "pub_status": "Scheduled (2027-01-02)",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     }
   ],
   "suno_staging": [
@@ -4372,11 +4589,11 @@
       },
       "to_record": {
         "songs": 2,
-        "duration_fmt": "08:40"
+        "duration_fmt": "04:59"
       },
       "master": {
-        "songs": 68,
-        "duration_fmt": "03:14:49"
+        "songs": 70,
+        "duration_fmt": "03:19:48"
       }
     },
     {
@@ -4387,41 +4604,41 @@
       },
       "to_record": {
         "songs": 2,
-        "duration_fmt": "02:12"
+        "duration_fmt": "04:26"
       },
       "master": {
-        "songs": 72,
-        "duration_fmt": "02:24:39"
+        "songs": 74,
+        "duration_fmt": "02:29:05"
       }
     },
     {
       "code": "SFHW",
       "staging": {
-        "songs": 0,
-        "duration_fmt": "00:00"
+        "songs": 2,
+        "duration_fmt": "07:34"
       },
       "to_record": {
         "songs": 0,
         "duration_fmt": "00:00"
       },
       "master": {
-        "songs": 72,
-        "duration_fmt": "04:23:07"
+        "songs": 74,
+        "duration_fmt": "04:30:41"
       }
     },
     {
       "code": "SFHWK",
       "staging": {
-        "songs": 0,
-        "duration_fmt": "00:00"
+        "songs": 2,
+        "duration_fmt": "04:19"
       },
       "to_record": {
         "songs": 0,
         "duration_fmt": "00:00"
       },
       "master": {
-        "songs": 72,
-        "duration_fmt": "01:56:57"
+        "songs": 74,
+        "duration_fmt": "02:01:16"
       }
     },
     {
@@ -4431,12 +4648,12 @@
         "duration_fmt": "00:00"
       },
       "to_record": {
-        "songs": 29,
-        "duration_fmt": "01:21:36"
+        "songs": 6,
+        "duration_fmt": "16:37"
       },
       "master": {
-        "songs": 60,
-        "duration_fmt": "02:47:14"
+        "songs": 62,
+        "duration_fmt": "02:52:57"
       }
     },
     {
@@ -4446,12 +4663,12 @@
         "duration_fmt": "00:00"
       },
       "to_record": {
-        "songs": 25,
-        "duration_fmt": "01:07:59"
+        "songs": 2,
+        "duration_fmt": "08:31"
       },
       "master": {
-        "songs": 52,
-        "duration_fmt": "02:21:34"
+        "songs": 54,
+        "duration_fmt": "02:30:06"
       }
     },
     {
@@ -4461,12 +4678,12 @@
         "duration_fmt": "00:00"
       },
       "to_record": {
-        "songs": 22,
-        "duration_fmt": "01:01:42"
+        "songs": 2,
+        "duration_fmt": "06:20"
       },
       "master": {
-        "songs": 52,
-        "duration_fmt": "02:25:06"
+        "songs": 54,
+        "duration_fmt": "02:31:26"
       }
     },
     {
@@ -4476,12 +4693,12 @@
         "duration_fmt": "00:00"
       },
       "to_record": {
-        "songs": 25,
-        "duration_fmt": "01:08:56"
+        "songs": 12,
+        "duration_fmt": "32:19"
       },
       "master": {
-        "songs": 52,
-        "duration_fmt": "02:24:13"
+        "songs": 54,
+        "duration_fmt": "02:29:40"
       }
     }
   ],
@@ -4489,11 +4706,11 @@
     "long_form": [
       {
         "code": "HWIR",
-        "total": 5655,
-        "ready_for_suno": 5342,
+        "total": 5656,
+        "ready_for_suno": 5341,
         "suno_submitted": 2,
-        "audio_ready": 20,
-        "rendered": 10,
+        "audio_ready": 21,
+        "rendered": 11,
         "yt_uploaded": 10,
         "yt_enriched": 26,
         "failed": 0,
@@ -4501,85 +4718,85 @@
       },
       {
         "code": "HWIRK",
-        "total": 5657,
-        "ready_for_suno": 5340,
+        "total": 5658,
+        "ready_for_suno": 5339,
         "suno_submitted": 2,
-        "audio_ready": 29,
-        "rendered": 11,
-        "yt_uploaded": 9,
-        "yt_enriched": 21,
+        "audio_ready": 27,
+        "rendered": 14,
+        "yt_uploaded": 8,
+        "yt_enriched": 23,
         "failed": 0,
         "cancelled": 245
       },
       {
         "code": "SFHW",
-        "total": 5655,
-        "ready_for_suno": 5343,
-        "suno_submitted": 0,
-        "audio_ready": 26,
-        "rendered": 11,
-        "yt_uploaded": 8,
-        "yt_enriched": 21,
+        "total": 5656,
+        "ready_for_suno": 5342,
+        "suno_submitted": 2,
+        "audio_ready": 22,
+        "rendered": 13,
+        "yt_uploaded": 9,
+        "yt_enriched": 22,
         "failed": 0,
         "cancelled": 246
       },
       {
         "code": "SFHWK",
-        "total": 5658,
-        "ready_for_suno": 5340,
-        "suno_submitted": 0,
-        "audio_ready": 30,
-        "rendered": 13,
+        "total": 5659,
+        "ready_for_suno": 5339,
+        "suno_submitted": 2,
+        "audio_ready": 27,
+        "rendered": 15,
         "yt_uploaded": 9,
-        "yt_enriched": 20,
+        "yt_enriched": 21,
         "failed": 0,
         "cancelled": 246
       },
       {
         "code": "HWIRW",
         "total": 5405,
-        "ready_for_suno": 5349,
-        "suno_submitted": 29,
-        "audio_ready": 15,
-        "rendered": 0,
-        "yt_uploaded": 3,
-        "yt_enriched": 9,
+        "ready_for_suno": 5348,
+        "suno_submitted": 16,
+        "audio_ready": 24,
+        "rendered": 5,
+        "yt_uploaded": 2,
+        "yt_enriched": 10,
         "failed": 0,
         "cancelled": 0
       },
       {
         "code": "SFHWW",
-        "total": 5402,
-        "ready_for_suno": 5350,
-        "suno_submitted": 25,
-        "audio_ready": 12,
-        "rendered": 1,
-        "yt_uploaded": 2,
-        "yt_enriched": 12,
+        "total": 5403,
+        "ready_for_suno": 5349,
+        "suno_submitted": 12,
+        "audio_ready": 20,
+        "rendered": 7,
+        "yt_uploaded": 1,
+        "yt_enriched": 14,
         "failed": 0,
         "cancelled": 0
       },
       {
         "code": "HWIRL",
-        "total": 5402,
-        "ready_for_suno": 5350,
-        "suno_submitted": 22,
-        "audio_ready": 10,
-        "rendered": 0,
-        "yt_uploaded": 0,
-        "yt_enriched": 20,
+        "total": 5403,
+        "ready_for_suno": 5349,
+        "suno_submitted": 2,
+        "audio_ready": 20,
+        "rendered": 8,
+        "yt_uploaded": 1,
+        "yt_enriched": 23,
         "failed": 0,
         "cancelled": 0
       },
       {
         "code": "SFHWL",
-        "total": 5402,
-        "ready_for_suno": 5350,
-        "suno_submitted": 25,
-        "audio_ready": 12,
-        "rendered": 1,
-        "yt_uploaded": 2,
-        "yt_enriched": 12,
+        "total": 5403,
+        "ready_for_suno": 5349,
+        "suno_submitted": 12,
+        "audio_ready": 20,
+        "rendered": 8,
+        "yt_uploaded": 0,
+        "yt_enriched": 14,
         "failed": 0,
         "cancelled": 0
       }
@@ -4587,74 +4804,74 @@
     "shorts": [
       {
         "code": "HWIR",
-        "total": 35,
+        "total": 36,
         "audio_cut": 0,
-        "rendered": 5,
-        "yt_uploaded": 4,
-        "yt_enriched": 26,
+        "rendered": 6,
+        "yt_uploaded": 2,
+        "yt_enriched": 28,
         "failed": 0
       },
       {
         "code": "HWIRK",
-        "total": 28,
+        "total": 30,
         "audio_cut": 0,
-        "rendered": 6,
-        "yt_uploaded": 2,
-        "yt_enriched": 20,
+        "rendered": 8,
+        "yt_uploaded": 0,
+        "yt_enriched": 22,
         "failed": 0
       },
       {
         "code": "SFHW",
-        "total": 27,
-        "audio_cut": 1,
-        "rendered": 8,
-        "yt_uploaded": 2,
-        "yt_enriched": 16,
+        "total": 29,
+        "audio_cut": 0,
+        "rendered": 11,
+        "yt_uploaded": 1,
+        "yt_enriched": 17,
         "failed": 0
       },
       {
         "code": "SFHWK",
-        "total": 26,
+        "total": 29,
         "audio_cut": 0,
-        "rendered": 8,
-        "yt_uploaded": 3,
-        "yt_enriched": 15,
+        "rendered": 10,
+        "yt_uploaded": 1,
+        "yt_enriched": 18,
         "failed": 0
       },
       {
         "code": "HWIRW",
-        "total": 10,
+        "total": 12,
         "audio_cut": 0,
-        "rendered": 0,
-        "yt_uploaded": 1,
-        "yt_enriched": 9,
+        "rendered": 2,
+        "yt_uploaded": 0,
+        "yt_enriched": 10,
         "failed": 0
       },
       {
         "code": "SFHWW",
-        "total": 12,
+        "total": 14,
         "audio_cut": 0,
-        "rendered": 0,
-        "yt_uploaded": 1,
-        "yt_enriched": 11,
+        "rendered": 2,
+        "yt_uploaded": 0,
+        "yt_enriched": 12,
         "failed": 0
       },
       {
         "code": "HWIRL",
-        "total": 20,
+        "total": 21,
         "audio_cut": 0,
-        "rendered": 14,
-        "yt_uploaded": 4,
-        "yt_enriched": 2,
+        "rendered": 15,
+        "yt_uploaded": 0,
+        "yt_enriched": 6,
         "failed": 0
       },
       {
         "code": "SFHWL",
-        "total": 12,
+        "total": 14,
         "audio_cut": 0,
-        "rendered": 0,
-        "yt_uploaded": 2,
-        "yt_enriched": 10,
+        "rendered": 2,
+        "yt_uploaded": 0,
+        "yt_enriched": 12,
         "failed": 0
       }
     ],
@@ -4669,56 +4886,56 @@
       },
       {
         "code": "HWIRK",
-        "total": 7,
-        "rendered": 0,
+        "total": 8,
+        "rendered": 1,
         "yt_uploaded": 0,
         "yt_enriched": 7,
         "failed": 0
       },
       {
         "code": "SFHW",
-        "total": 4,
-        "rendered": 1,
+        "total": 7,
+        "rendered": 4,
         "yt_uploaded": 0,
         "yt_enriched": 3,
         "failed": 0
       },
       {
         "code": "SFHWK",
-        "total": 4,
-        "rendered": 1,
+        "total": 7,
+        "rendered": 4,
         "yt_uploaded": 0,
         "yt_enriched": 3,
         "failed": 0
       },
       {
         "code": "HWIRW",
-        "total": 5,
-        "rendered": 1,
+        "total": 6,
+        "rendered": 2,
         "yt_uploaded": 0,
         "yt_enriched": 4,
         "failed": 0
       },
       {
         "code": "SFHWW",
-        "total": 6,
-        "rendered": 1,
+        "total": 7,
+        "rendered": 2,
         "yt_uploaded": 0,
         "yt_enriched": 5,
         "failed": 0
       },
       {
         "code": "HWIRL",
-        "total": 8,
-        "rendered": 7,
+        "total": 10,
+        "rendered": 9,
         "yt_uploaded": 0,
         "yt_enriched": 1,
         "failed": 0
       },
       {
         "code": "SFHWL",
-        "total": 6,
-        "rendered": 0,
+        "total": 7,
+        "rendered": 1,
         "yt_uploaded": 0,
         "yt_enriched": 6,
         "failed": 0
@@ -4743,7 +4960,7 @@
       "p01": "10292 (yt_enriched)",
       "p02": "22519 (yt_enriched)",
       "s01": "14 (yt_enriched)",
-      "s02": "162 (rendered)",
+      "s02": "162 (yt_enriched)",
       "battle": "#0004 (rendered)"
     },
     {
@@ -4784,7 +5001,7 @@
       "p02": "22523 (yt_enriched)",
       "s01": "30 (yt_enriched)",
       "s02": "165 (rendered)",
-      "battle": "\u2014"
+      "battle": "#0005 (rendered)"
     },
     {
       "sched": 4,
@@ -4794,7 +5011,7 @@
       "p02": "44256 (yt_enriched)",
       "s01": "169 (rendered)",
       "s02": "170 (rendered)",
-      "battle": "\u2014"
+      "battle": "#0009 (rendered)"
     },
     {
       "sched": 4,
@@ -4804,7 +5021,7 @@
       "p02": "44285 (yt_enriched)",
       "s01": "119 (yt_enriched)",
       "s02": "171 (rendered)",
-      "battle": "\u2014"
+      "battle": "#0006 (rendered)"
     },
     {
       "sched": 5,
@@ -4814,7 +5031,7 @@
       "p02": "44257 (yt_enriched)",
       "s01": "173 (rendered)",
       "s02": "174 (rendered)",
-      "battle": "\u2014"
+      "battle": "#0010 (rendered)"
     },
     {
       "sched": 5,
@@ -4824,7 +5041,7 @@
       "p02": "44290 (yt_enriched)",
       "s01": "113 (yt_enriched)",
       "s02": "175 (rendered)",
-      "battle": "\u2014"
+      "battle": "#0007 (rendered)"
     },
     {
       "sched": 5,
@@ -4834,15 +5051,15 @@
       "p02": "22515 (yt_enriched)",
       "s01": "15 (yt_enriched)",
       "s02": "172 (rendered)",
-      "battle": "\u2014"
+      "battle": "#0006 (rendered)"
     },
     {
       "sched": 6,
       "segment_id": "19:002:01",
       "code": "HWIRL",
-      "p01": "22633 (suno_submitted)",
-      "p02": "44258 (suno_submitted)",
-      "s01": "\u2014",
+      "p01": "22633 (yt_enriched)",
+      "p02": "44258 (yt_enriched)",
+      "s01": "178 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -4851,9 +5068,9 @@
       "segment_id": "19:002:01",
       "code": "HWIRW",
       "p01": "22631 (yt_enriched)",
-      "p02": "44238 (yt_uploaded)",
+      "p02": "44238 (yt_enriched)",
       "s01": "148 (yt_enriched)",
-      "s02": "156 (yt_uploaded)",
+      "s02": "156 (yt_enriched)",
       "battle": "#0005 (rendered)"
     },
     {
@@ -4863,15 +5080,25 @@
       "p01": "22632 (yt_enriched)",
       "p02": "44228 (yt_enriched)",
       "s01": "149 (yt_enriched)",
-      "s02": "155 (yt_uploaded)",
+      "s02": "155 (yt_enriched)",
       "battle": "#0006 (rendered)"
     },
     {
       "sched": 7,
       "segment_id": "23:001:02",
       "code": "HWIRL",
-      "p01": "22637 (suno_submitted)",
-      "p02": "44259 (suno_submitted)",
+      "p01": "22637 (yt_enriched)",
+      "p02": "44259 (yt_uploaded)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 7,
+      "segment_id": "23:001:02",
+      "code": "HWIRW",
+      "p01": "22635 (suno_submitted)",
+      "p02": "44239 (suno_submitted)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -4883,8 +5110,8 @@
       "p01": "12431 (yt_enriched)",
       "p02": "22534 (yt_enriched)",
       "s01": "47 (yt_enriched)",
-      "s02": "176 (audio_cut)",
-      "battle": "\u2014"
+      "s02": "176 (rendered)",
+      "battle": "#0008 (rendered)"
     },
     {
       "sched": 7,
@@ -4893,45 +5120,45 @@
       "p01": "12432 (yt_enriched)",
       "p02": "22535 (yt_enriched)",
       "s01": "48 (yt_enriched)",
-      "s02": "\u2014",
-      "battle": "\u2014"
+      "s02": "179 (rendered)",
+      "battle": "#0007 (rendered)"
     },
     {
       "sched": 7,
       "segment_id": "23:001:02",
       "code": "SFHWL",
-      "p01": "22638 (yt_uploaded)",
-      "p02": "44219 (yt_uploaded)",
-      "s01": "\u2014",
-      "s02": "\u2014",
-      "battle": "\u2014"
+      "p01": "22638 (yt_enriched)",
+      "p02": "44219 (yt_enriched)",
+      "s01": "181 (rendered)",
+      "s02": "182 (rendered)",
+      "battle": "#0007 (rendered)"
     },
     {
       "sched": 7,
       "segment_id": "23:001:02",
       "code": "SFHWW",
-      "p01": "22636 (yt_uploaded)",
-      "p02": "44229 (yt_uploaded)",
-      "s01": "\u2014",
-      "s02": "\u2014",
-      "battle": "\u2014"
+      "p01": "22636 (yt_enriched)",
+      "p02": "44229 (yt_enriched)",
+      "s01": "180 (rendered)",
+      "s02": "183 (rendered)",
+      "battle": "#0007 (rendered)"
     },
     {
       "sched": 8,
       "segment_id": "40:001:02",
       "code": "HWIRK",
       "p01": "17182 (yt_enriched)",
-      "p02": "22537 (yt_uploaded)",
+      "p02": "22537 (yt_enriched)",
       "s01": "55 (yt_enriched)",
-      "s02": "\u2014",
-      "battle": "\u2014"
+      "s02": "184 (rendered)",
+      "battle": "#0008 (rendered)"
     },
     {
       "sched": 8,
       "segment_id": "40:001:02",
       "code": "HWIRL",
-      "p01": "22641 (suno_submitted)",
-      "p02": "44260 (suno_submitted)",
+      "p01": "22641 (rendered)",
+      "p02": "44260 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -4942,16 +5169,16 @@
       "code": "HWIRW",
       "p01": "22639 (yt_uploaded)",
       "p02": "44240 (yt_uploaded)",
-      "s01": "\u2014",
-      "s02": "\u2014",
-      "battle": "\u2014"
+      "s01": "185 (rendered)",
+      "s02": "186 (rendered)",
+      "battle": "#0006 (rendered)"
     },
     {
       "sched": 8,
       "segment_id": "40:001:02",
       "code": "SFHW",
       "p01": "17183 (yt_enriched)",
-      "p02": "22538 (rendered)",
+      "p02": "22538 (yt_enriched)",
       "s01": "56 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -4961,7 +5188,7 @@
       "segment_id": "40:001:02",
       "code": "SFHWK",
       "p01": "17184 (yt_enriched)",
-      "p02": "22539 (rendered)",
+      "p02": "22539 (yt_enriched)",
       "s01": "57 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -4971,7 +5198,7 @@
       "segment_id": "40:001:02",
       "code": "SFHWL",
       "p01": "22642 (rendered)",
-      "p02": "44220 (audio_ready)",
+      "p02": "44220 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -4980,8 +5207,8 @@
       "sched": 8,
       "segment_id": "40:001:02",
       "code": "SFHWW",
-      "p01": "22640 (rendered)",
-      "p02": "44230 (audio_ready)",
+      "p01": "22640 (yt_uploaded)",
+      "p02": "44230 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -4991,7 +5218,7 @@
       "segment_id": "01:001:03",
       "code": "HWIRK",
       "p01": "30 (yt_enriched)",
-      "p02": "22541 (audio_ready)",
+      "p02": "22541 (yt_enriched)",
       "s01": "64 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5000,8 +5227,8 @@
       "sched": 9,
       "segment_id": "01:001:03",
       "code": "HWIRL",
-      "p01": "22645 (suno_submitted)",
-      "p02": "44261 (suno_submitted)",
+      "p01": "22645 (rendered)",
+      "p02": "44261 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5010,8 +5237,8 @@
       "sched": 9,
       "segment_id": "01:001:03",
       "code": "HWIRW",
-      "p01": "22643 (audio_ready)",
-      "p02": "44241 (audio_ready)",
+      "p01": "\u2014",
+      "p02": "44241 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5021,7 +5248,7 @@
       "segment_id": "01:001:03",
       "code": "SFHW",
       "p01": "31 (yt_enriched)",
-      "p02": "22542 (audio_ready)",
+      "p02": "22542 (yt_uploaded)",
       "s01": "65 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5031,7 +5258,7 @@
       "segment_id": "01:001:03",
       "code": "SFHWK",
       "p01": "32 (yt_enriched)",
-      "p02": "22543 (audio_ready)",
+      "p02": "22543 (rendered)",
       "s01": "66 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5040,8 +5267,8 @@
       "sched": 9,
       "segment_id": "01:001:03",
       "code": "SFHWL",
-      "p01": "22646 (audio_ready)",
-      "p02": "44221 (audio_ready)",
+      "p01": "22646 (rendered)",
+      "p02": "44221 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5050,8 +5277,8 @@
       "sched": 9,
       "segment_id": "01:001:03",
       "code": "SFHWW",
-      "p01": "22644 (audio_ready)",
-      "p02": "44231 (audio_ready)",
+      "p01": "22644 (rendered)",
+      "p02": "44231 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5061,7 +5288,7 @@
       "segment_id": "19:002:02",
       "code": "HWIRK",
       "p01": "10298 (yt_enriched)",
-      "p02": "22545 (audio_ready)",
+      "p02": "22545 (rendered)",
       "s01": "69 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5070,8 +5297,8 @@
       "sched": 10,
       "segment_id": "19:002:02",
       "code": "HWIRL",
-      "p01": "22649 (suno_submitted)",
-      "p02": "44262 (suno_submitted)",
+      "p01": "22649 (rendered)",
+      "p02": "44262 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5080,8 +5307,8 @@
       "sched": 10,
       "segment_id": "19:002:02",
       "code": "HWIRW",
-      "p01": "22647 (audio_ready)",
-      "p02": "44242 (audio_ready)",
+      "p01": "22647 (rendered)",
+      "p02": "44242 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5091,7 +5318,7 @@
       "segment_id": "19:002:02",
       "code": "SFHW",
       "p01": "10299 (yt_enriched)",
-      "p02": "22546 (audio_ready)",
+      "p02": "22546 (rendered)",
       "s01": "70 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5101,7 +5328,7 @@
       "segment_id": "19:002:02",
       "code": "SFHWK",
       "p01": "10300 (yt_enriched)",
-      "p02": "22547 (audio_ready)",
+      "p02": "22547 (rendered)",
       "s01": "71 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5110,8 +5337,8 @@
       "sched": 10,
       "segment_id": "19:002:02",
       "code": "SFHWL",
-      "p01": "22650 (audio_ready)",
-      "p02": "44222 (audio_ready)",
+      "p01": "22650 (rendered)",
+      "p02": "44222 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5120,8 +5347,8 @@
       "sched": 10,
       "segment_id": "19:002:02",
       "code": "SFHWW",
-      "p01": "22648 (audio_ready)",
-      "p02": "44232 (audio_ready)",
+      "p01": "22648 (rendered)",
+      "p02": "44232 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5131,7 +5358,7 @@
       "segment_id": "23:001:03",
       "code": "HWIRK",
       "p01": "12434 (yt_enriched)",
-      "p02": "22549 (audio_ready)",
+      "p02": "22549 (rendered)",
       "s01": "74 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5140,8 +5367,8 @@
       "sched": 11,
       "segment_id": "23:001:03",
       "code": "HWIRL",
-      "p01": "22653 (suno_submitted)",
-      "p02": "44307 (suno_submitted)",
+      "p01": "22653 (rendered)",
+      "p02": "44307 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5150,8 +5377,8 @@
       "sched": 11,
       "segment_id": "23:001:03",
       "code": "HWIRW",
-      "p01": "22651 (audio_ready)",
-      "p02": "44243 (audio_ready)",
+      "p01": "22651 (rendered)",
+      "p02": "44243 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5161,7 +5388,7 @@
       "segment_id": "23:001:03",
       "code": "SFHW",
       "p01": "12435 (yt_enriched)",
-      "p02": "22550 (audio_ready)",
+      "p02": "22550 (rendered)",
       "s01": "75 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5171,7 +5398,7 @@
       "segment_id": "23:001:03",
       "code": "SFHWK",
       "p01": "12436 (yt_enriched)",
-      "p02": "22551 (audio_ready)",
+      "p02": "22551 (rendered)",
       "s01": "76 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5180,8 +5407,8 @@
       "sched": 11,
       "segment_id": "23:001:03",
       "code": "SFHWL",
-      "p01": "22654 (audio_ready)",
-      "p02": "44263 (audio_ready)",
+      "p01": "22654 (rendered)",
+      "p02": "44263 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5190,8 +5417,8 @@
       "sched": 11,
       "segment_id": "23:001:03",
       "code": "SFHWW",
-      "p01": "22652 (audio_ready)",
-      "p02": "44273 (audio_ready)",
+      "p01": "22652 (rendered)",
+      "p02": "44273 (rendered)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5201,7 +5428,7 @@
       "segment_id": "40:001:03",
       "code": "HWIR",
       "p01": "17185 (yt_enriched)",
-      "p02": "22552 (audio_ready)",
+      "p02": "22552 (rendered)",
       "s01": "120 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5211,8 +5438,8 @@
       "segment_id": "40:001:03",
       "code": "HWIRK",
       "p01": "17186 (yt_enriched)",
-      "p02": "22553 (audio_ready)",
-      "s01": "121 (yt_uploaded)",
+      "p02": "22553 (rendered)",
+      "s01": "121 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -5220,8 +5447,8 @@
       "sched": 12,
       "segment_id": "40:001:03",
       "code": "HWIRL",
-      "p01": "22657 (suno_submitted)",
-      "p02": "44314 (suno_submitted)",
+      "p01": "22657 (audio_ready)",
+      "p02": "44314 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5241,8 +5468,8 @@
       "segment_id": "40:001:03",
       "code": "SFHW",
       "p01": "17187 (yt_enriched)",
-      "p02": "22554 (audio_ready)",
-      "s01": "122 (yt_uploaded)",
+      "p02": "22554 (rendered)",
+      "s01": "122 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -5252,7 +5479,7 @@
       "code": "SFHWK",
       "p01": "17188 (yt_enriched)",
       "p02": "22555 (audio_ready)",
-      "s01": "123 (yt_uploaded)",
+      "s01": "123 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -5290,8 +5517,8 @@
       "sched": 13,
       "segment_id": "01:001:04",
       "code": "HWIRL",
-      "p01": "22661 (suno_submitted)",
-      "p02": "44322 (suno_submitted)",
+      "p01": "22661 (audio_ready)",
+      "p02": "44322 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5353,7 +5580,7 @@
       "p01": "10301 (yt_enriched)",
       "p02": "22562 (yt_uploaded)",
       "s01": "87 (yt_enriched)",
-      "s02": "94 (yt_uploaded)",
+      "s02": "94 (yt_enriched)",
       "battle": "#0013 (rendered)"
     },
     {
@@ -5370,8 +5597,8 @@
       "sched": 14,
       "segment_id": "19:003:01",
       "code": "HWIRL",
-      "p01": "22665 (suno_submitted)",
-      "p02": "44330 (suno_submitted)",
+      "p01": "22665 (audio_ready)",
+      "p02": "44330 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5411,7 +5638,7 @@
       "segment_id": "19:003:01",
       "code": "SFHWL",
       "p01": "22666 (audio_ready)",
-      "p02": "44266 (suno_submitted)",
+      "p02": "44266 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5421,7 +5648,7 @@
       "segment_id": "19:003:01",
       "code": "SFHWW",
       "p01": "22664 (audio_ready)",
-      "p02": "44276 (suno_submitted)",
+      "p02": "44276 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5432,7 +5659,7 @@
       "code": "HWIR",
       "p01": "12437 (yt_uploaded)",
       "p02": "22564 (yt_uploaded)",
-      "s01": "95 (yt_uploaded)",
+      "s01": "95 (yt_enriched)",
       "s02": "104 (yt_uploaded)",
       "battle": "#0014 (rendered)"
     },
@@ -5442,7 +5669,7 @@
       "code": "HWIRK",
       "p01": "12438 (yt_uploaded)",
       "p02": "22565 (audio_ready)",
-      "s01": "96 (yt_uploaded)",
+      "s01": "96 (yt_enriched)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -5450,8 +5677,8 @@
       "sched": 15,
       "segment_id": "23:001:04",
       "code": "HWIRL",
-      "p01": "22669 (suno_submitted)",
-      "p02": "44338 (suno_submitted)",
+      "p01": "22669 (audio_ready)",
+      "p02": "44338 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5490,8 +5717,8 @@
       "sched": 15,
       "segment_id": "23:001:04",
       "code": "SFHWL",
-      "p01": "22670 (suno_submitted)",
-      "p02": "44267 (suno_submitted)",
+      "p01": "22670 (audio_ready)",
+      "p02": "44267 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5500,8 +5727,8 @@
       "sched": 15,
       "segment_id": "23:001:04",
       "code": "SFHWW",
-      "p01": "22668 (suno_submitted)",
-      "p02": "44277 (suno_submitted)",
+      "p01": "22668 (audio_ready)",
+      "p02": "44277 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5530,8 +5757,8 @@
       "sched": 17,
       "segment_id": "01:001:05",
       "code": "HWIRL",
-      "p01": "22673 (suno_submitted)",
-      "p02": "44345 (suno_submitted)",
+      "p01": "22673 (audio_ready)",
+      "p02": "44345 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5541,7 +5768,7 @@
       "segment_id": "01:001:05",
       "code": "HWIRW",
       "p01": "22671 (audio_ready)",
-      "p02": "44248 (suno_submitted)",
+      "p02": "44248 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5570,8 +5797,8 @@
       "sched": 17,
       "segment_id": "01:001:05",
       "code": "SFHWL",
-      "p01": "22674 (suno_submitted)",
-      "p02": "44268 (suno_submitted)",
+      "p01": "22674 (audio_ready)",
+      "p02": "44268 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5580,8 +5807,8 @@
       "sched": 17,
       "segment_id": "01:001:05",
       "code": "SFHWW",
-      "p01": "22672 (suno_submitted)",
-      "p02": "44278 (suno_submitted)",
+      "p01": "22672 (audio_ready)",
+      "p02": "44278 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5609,9 +5836,19 @@
     {
       "sched": 18,
       "segment_id": "19:004:01",
+      "code": "HWIRL",
+      "p01": "22677 (suno_submitted)",
+      "p02": "44352 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 18,
+      "segment_id": "19:004:01",
       "code": "HWIRW",
-      "p01": "22675 (suno_submitted)",
-      "p02": "44249 (suno_submitted)",
+      "p01": "22675 (audio_ready)",
+      "p02": "44249 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5640,8 +5877,8 @@
       "sched": 18,
       "segment_id": "19:004:01",
       "code": "SFHWL",
-      "p01": "22678 (suno_submitted)",
-      "p02": "44269 (suno_submitted)",
+      "p01": "22678 (audio_ready)",
+      "p02": "44269 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5680,8 +5917,8 @@
       "sched": 19,
       "segment_id": "23:001:05",
       "code": "HWIRW",
-      "p01": "22679 (suno_submitted)",
-      "p02": "44250 (suno_submitted)",
+      "p01": "22679 (audio_ready)",
+      "p02": "44250 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5710,8 +5947,8 @@
       "sched": 19,
       "segment_id": "23:001:05",
       "code": "SFHWL",
-      "p01": "22682 (suno_submitted)",
-      "p02": "44270 (suno_submitted)",
+      "p01": "22682 (audio_ready)",
+      "p02": "44270 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5780,8 +6017,8 @@
       "sched": 20,
       "segment_id": "40:002:01",
       "code": "SFHWL",
-      "p01": "22686 (suno_submitted)",
-      "p02": "44271 (suno_submitted)",
+      "p01": "22686 (audio_ready)",
+      "p02": "44271 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5850,8 +6087,8 @@
       "sched": 21,
       "segment_id": "01:002:01",
       "code": "SFHWL",
-      "p01": "22690 (suno_submitted)",
-      "p02": "44272 (suno_submitted)",
+      "p01": "22690 (audio_ready)",
+      "p02": "44272 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5892,8 +6129,8 @@
       "code": "HWIRL",
       "p01": "22693 (yt_enriched)",
       "p02": "44203 (yt_enriched)",
-      "s01": "129 (yt_uploaded)",
-      "s02": "130 (yt_uploaded)",
+      "s01": "129 (yt_enriched)",
+      "s02": "130 (yt_enriched)",
       "battle": "#0002 (rendered)"
     },
     {
@@ -5912,7 +6149,7 @@
       "code": "SFHW",
       "p01": "12447 (yt_uploaded)",
       "p02": "22596 (audio_ready)",
-      "s01": "\u2014",
+      "s01": "187 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -5922,7 +6159,7 @@
       "code": "SFHWK",
       "p01": "12448 (yt_uploaded)",
       "p02": "22597 (audio_ready)",
-      "s01": "\u2014",
+      "s01": "188 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -5930,8 +6167,8 @@
       "sched": 23,
       "segment_id": "23:001:06",
       "code": "SFHWL",
-      "p01": "22694 (suno_submitted)",
-      "p02": "44308 (suno_submitted)",
+      "p01": "22694 (audio_ready)",
+      "p02": "44308 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -5952,7 +6189,7 @@
       "code": "HWIR",
       "p01": "17197 (yt_uploaded)",
       "p02": "22598 (audio_ready)",
-      "s01": "\u2014",
+      "s01": "189 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -5962,7 +6199,7 @@
       "code": "HWIRK",
       "p01": "17198 (yt_uploaded)",
       "p02": "22599 (audio_ready)",
-      "s01": "\u2014",
+      "s01": "190 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -5972,8 +6209,8 @@
       "code": "HWIRL",
       "p01": "22697 (yt_enriched)",
       "p02": "44204 (yt_enriched)",
-      "s01": "131 (yt_uploaded)",
-      "s02": "132 (yt_uploaded)",
+      "s01": "131 (yt_enriched)",
+      "s02": "132 (yt_enriched)",
       "battle": "#0003 (rendered)"
     },
     {
@@ -5992,7 +6229,7 @@
       "code": "SFHW",
       "p01": "17199 (yt_uploaded)",
       "p02": "22600 (audio_ready)",
-      "s01": "\u2014",
+      "s01": "191 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -6002,7 +6239,7 @@
       "code": "SFHWK",
       "p01": "17200 (yt_uploaded)",
       "p02": "22601 (audio_ready)",
-      "s01": "\u2014",
+      "s01": "192 (rendered)",
       "s02": "\u2014",
       "battle": "\u2014"
     },
@@ -6020,8 +6257,8 @@
       "sched": 24,
       "segment_id": "40:002:02",
       "code": "SFHWW",
-      "p01": "22696 (suno_submitted)",
-      "p02": "44313 (suno_submitted)",
+      "p01": "22696 (audio_ready)",
+      "p02": "44313 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6060,8 +6297,8 @@
       "sched": 25,
       "segment_id": "01:002:02",
       "code": "HWIRW",
-      "p01": "22699 (suno_submitted)",
-      "p02": "44301 (suno_submitted)",
+      "p01": "22699 (audio_ready)",
+      "p02": "44301 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6100,8 +6337,8 @@
       "sched": 25,
       "segment_id": "01:002:02",
       "code": "SFHWW",
-      "p01": "22700 (suno_submitted)",
-      "p02": "44321 (suno_submitted)",
+      "p01": "22700 (audio_ready)",
+      "p02": "44321 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6140,8 +6377,8 @@
       "sched": 26,
       "segment_id": "19:005:01",
       "code": "HWIRW",
-      "p01": "22703 (suno_submitted)",
-      "p02": "44305 (suno_submitted)",
+      "p01": "22703 (audio_ready)",
+      "p02": "44305 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6180,8 +6417,8 @@
       "sched": 26,
       "segment_id": "19:005:01",
       "code": "SFHWW",
-      "p01": "22704 (suno_submitted)",
-      "p02": "44329 (suno_submitted)",
+      "p01": "22704 (audio_ready)",
+      "p02": "44329 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6220,8 +6457,8 @@
       "sched": 27,
       "segment_id": "23:002:01",
       "code": "HWIRW",
-      "p01": "22707 (suno_submitted)",
-      "p02": "44312 (suno_submitted)",
+      "p01": "22707 (audio_ready)",
+      "p02": "44312 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6260,8 +6497,8 @@
       "sched": 27,
       "segment_id": "23:002:01",
       "code": "SFHWW",
-      "p01": "22708 (suno_submitted)",
-      "p02": "44337 (suno_submitted)",
+      "p01": "22708 (audio_ready)",
+      "p02": "44337 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6300,8 +6537,8 @@
       "sched": 28,
       "segment_id": "40:002:03",
       "code": "HWIRW",
-      "p01": "22711 (suno_submitted)",
-      "p02": "44320 (suno_submitted)",
+      "p01": "22711 (audio_ready)",
+      "p02": "44320 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6340,8 +6577,8 @@
       "sched": 28,
       "segment_id": "40:002:03",
       "code": "SFHWW",
-      "p01": "22712 (suno_submitted)",
-      "p02": "44344 (suno_submitted)",
+      "p01": "22712 (audio_ready)",
+      "p02": "44344 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6380,8 +6617,8 @@
       "sched": 29,
       "segment_id": "01:002:03",
       "code": "HWIRW",
-      "p01": "22715 (suno_submitted)",
-      "p02": "44328 (suno_submitted)",
+      "p01": "22715 (audio_ready)",
+      "p02": "44328 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6402,6 +6639,26 @@
       "code": "SFHWK",
       "p01": "52 (rendered)",
       "p02": "44286 (audio_ready)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 29,
+      "segment_id": "01:002:03",
+      "code": "SFHWL",
+      "p01": "22718 (suno_submitted)",
+      "p02": "44353 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 29,
+      "segment_id": "01:002:03",
+      "code": "SFHWW",
+      "p01": "22716 (suno_submitted)",
+      "p02": "44351 (suno_submitted)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6470,8 +6727,8 @@
       "sched": 31,
       "segment_id": "23:002:02",
       "code": "HWIR",
-      "p01": "12453 (suno_submitted)",
-      "p02": "44288 (suno_submitted)",
+      "p01": "12453 (audio_ready)",
+      "p02": "44288 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6719,9 +6976,29 @@
     {
       "sched": 36,
       "segment_id": "40:003:01",
+      "code": "SFHW",
+      "p01": "17211 (suno_submitted)",
+      "p02": "44349 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 36,
+      "segment_id": "40:003:01",
       "code": "SFHWK",
       "p01": "17212 (audio_ready)",
       "p02": "44327 (audio_ready)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 37,
+      "segment_id": "01:003:01",
+      "code": "HWIR",
+      "p01": "57 (suno_submitted)",
+      "p02": "44347 (suno_submitted)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6750,8 +7027,8 @@
       "sched": 39,
       "segment_id": "23:002:04",
       "code": "HWIRK",
-      "p01": "12462 (suno_submitted)",
-      "p02": "44340 (suno_submitted)",
+      "p01": "12462 (audio_ready)",
+      "p02": "44340 (audio_ready)",
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
@@ -6765,6 +7042,26 @@
       "s01": "\u2014",
       "s02": "\u2014",
       "battle": "\u2014"
+    },
+    {
+      "sched": 40,
+      "segment_id": "40:003:02",
+      "code": "HWIRK",
+      "p01": "17214 (suno_submitted)",
+      "p02": "44348 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
+    },
+    {
+      "sched": 40,
+      "segment_id": "40:003:02",
+      "code": "SFHWK",
+      "p01": "17216 (suno_submitted)",
+      "p02": "44350 (suno_submitted)",
+      "s01": "\u2014",
+      "s02": "\u2014",
+      "battle": "\u2014"
     }
   ],
   "pipeline_peek": {
@@ -6772,23 +7069,9 @@
       "ready_for_suno": [
         {
           "code": "HWIRW",
-          "id": 22635,
-          "title": "23:001:02.01 Isaiah 1:6-10 Isaiah 1:6-10",
-          "suno_clip_id": null,
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIRW",
-          "id": 44239,
-          "title": "HWIRW: 23:001:02.02 Isaiah 1:6-10 Isaiah 1:6-10",
-          "suno_clip_id": null,
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIRL",
-          "id": 22677,
-          "title": "19:004:01.01 Psalms 4:1-8 Psalms 4:1-7",
-          "suno_clip_id": null,
+          "id": 22643,
+          "title": "01:001:03.01 Genesis 1:15-21 Genesis 1:15-21",
+          "suno_clip_id": "99ab2db4-9706-4bf7-ad1f-d57dea4a262b",
           "youtube_video_id": null
         },
         {
@@ -6802,6 +7085,20 @@
           "code": "HWIRL",
           "id": 22685,
           "title": "40:002:01.01 Matthew 2:1-7 Matthew 2:1-7",
+          "suno_clip_id": null,
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIRL",
+          "id": 22689,
+          "title": "01:002:01.01 Genesis 2:1-7 Genesis 2:1-7",
+          "suno_clip_id": null,
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWW",
+          "id": 22720,
+          "title": "19:005:02.01 Psalms 5:8-12 Straight Path Strong Shield",
           "suno_clip_id": null,
           "youtube_video_id": null
         }
@@ -6822,47 +7119,33 @@
           "youtube_video_id": null
         },
         {
-          "code": "HWIRL",
-          "id": 22633,
-          "title": "19:002:01.01 Psalms 2:1-9 Psalms 2:1-9",
-          "suno_clip_id": "c3cc850f-322f-4d22-9e99-620285ec588a",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIRL",
-          "id": 44258,
-          "title": "HWIRL: 19:002:01.02 Psalms 2:1-9 Psalms 2:1-9",
-          "suno_clip_id": "74df852a-266f-4b9d-a42f-91538b439b05",
-          "youtube_video_id": null
-        },
-        {
-          "code": "HWIRL",
-          "id": 22637,
+          "code": "HWIRW",
+          "id": 22635,
           "title": "23:001:02.01 Isaiah 1:6-10 Isaiah 1:6-10",
-          "suno_clip_id": "9833daef-c534-4fbe-9d8a-3549482fde1b",
+          "suno_clip_id": "fff0f40d-5307-4472-892c-d08d620f6348",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIRW",
+          "id": 44239,
+          "title": "HWIRW: 23:001:02.02 Isaiah 1:6-10 Isaiah 1:6-10",
+          "suno_clip_id": "4d4758ea-6036-45a9-8e93-de65b99f252b",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWW",
+          "id": 22676,
+          "title": "19:004:01.01 Psalms 4:1-8 Joy In The Heart",
+          "suno_clip_id": "fe24ac65-92ee-4a63-aaf9-f49aca2b7a43",
           "youtube_video_id": null
         }
       ],
       "rendered": [
         {
-          "code": "SFHW",
-          "id": 22538,
-          "title": "SFHW: 40:001:02.02 Matthew 1:9-17 The Ledger of Grace",
-          "suno_clip_id": "ef00bb6f-b192-428d-8ce1-5d50cbe164bd",
-          "youtube_video_id": null
-        },
-        {
-          "code": "SFHWK",
-          "id": 22539,
-          "title": "SFHWK: 40:001:02.02 Matthew 1:9-17 God Keeps Every Promise",
-          "suno_clip_id": "c1a28165-28bf-4e24-9652-fa42ef4ffa70",
-          "youtube_video_id": null
-        },
-        {
-          "code": "SFHWW",
-          "id": 22640,
-          "title": "40:001:02.01 Matthew 1:9-17 Fourteen Generations Fast Track",
-          "suno_clip_id": "a89e2064-37ce-4ef9-aa97-620d6496eb73",
+          "code": "HWIRL",
+          "id": 22641,
+          "title": "40:001:02.01 Matthew 1:9-17 Matthew 1:9-17",
+          "suno_clip_id": "cb02cb35-d213-4147-95f8-bc76ea015e97",
           "youtube_video_id": null
         },
         {
@@ -6873,10 +7156,24 @@
           "youtube_video_id": null
         },
         {
-          "code": "HWIR",
-          "id": 45,
-          "title": "01:002:02.01 Genesis 2:8-14 Passage from Genesis 2:8-14",
-          "suno_clip_id": "216d2b27-88cd-4849-afb4-7b21186c650d",
+          "code": "SFHWL",
+          "id": 44220,
+          "title": "SFHWL: 40:001:02.02 Matthew 1:9-17 Fourteen Whispers in Time",
+          "suno_clip_id": "02bc3171-9c39-49c5-b66c-bfa7d89db262",
+          "youtube_video_id": null
+        },
+        {
+          "code": "SFHWW",
+          "id": 44230,
+          "title": "SFHWW: 40:001:02.02 Matthew 1:9-17 Fourteen Generations Fast Track",
+          "suno_clip_id": "7b37699e-40d5-45d7-b7e2-ed3061137881",
+          "youtube_video_id": null
+        },
+        {
+          "code": "HWIRL",
+          "id": 44260,
+          "title": "HWIRL: 40:001:02.02 Matthew 1:9-17 Matthew 1:9-17",
+          "suno_clip_id": "17061a8e-5652-453f-a25d-4da5a7f7832e",
           "youtube_video_id": null
         }
       ],
@@ -6956,23 +7253,8 @@
       ]
     },
     "shorts": {
-      "audio_cut": [
-        {
-          "code": "SFHW",
-          "id": 176,
-          "title": "SFHW: 23:001:02.02 Isaiah 1:6-10 Mercy Amid The Ruins",
-          "suno_clip_id": "e44d0d15-b18d-4e37-88db-f691c719c2bc",
-          "youtube_video_id": null
-        }
-      ],
+      "audio_cut": [],
       "rendered": [
-        {
-          "code": "SFHWK",
-          "id": 162,
-          "title": "19:001:01.02 Psalms 1:1-6 The Happy Tree Song",
-          "suno_clip_id": "a0d43fda-5d23-4d4c-8c16-0ce80170daf2",
-          "youtube_video_id": null
-        },
         {
           "code": "HWIRL",
           "id": 163,
@@ -7000,9 +7282,46 @@
           "title": "23:001:01.01 Isaiah 1:1-5 Isaiah 1:1-5",
           "suno_clip_id": "26034010-534f-460f-b704-2107cef77da4",
           "youtube_video_id": null
+        },
+        {
+          "code": "SFHW",
+          "id": 167,
+          "title": "SFHW: 23:001:01.02 Isaiah 1:1-5 Heavens Listen and Earth Weep",
+          "suno_clip_id": "796a152f-5c79-4168-889c-2afd6872933b",
+          "youtube_video_id": null
         }
       ],
       "yt_uploaded": [
+        {
+          "code": "HWIR",
+          "id": 105,
+          "title": "01:001:05.01 Genesis 1:27-31 Praise and Adoration to the Lord",
+          "suno_clip_id": "68dacb26-d193-4ab4-8ef2-cb10b1eb9000",
+          "youtube_video_id": "xsX_caLUQTQ"
+        },
+        {
+          "code": "HWIR",
+          "id": 104,
+          "title": "HWIR: 23:001:04.02 Isaiah 1:17-22 Passage from Isaiah 1:17-22",
+          "suno_clip_id": "6e24b9fc-036c-46dc-92e9-e4248a2917fc",
+          "youtube_video_id": "zqdee7MRGeE"
+        },
+        {
+          "code": "SFHWK",
+          "id": 98,
+          "title": "23:001:04.01 Isaiah 1:17-22 Snow White And Shiny",
+          "suno_clip_id": "e8b6f701-f7d6-4931-8f43-86f6b3850b0a",
+          "youtube_video_id": "aOKwEx3G-VA"
+        },
+        {
+          "code": "SFHW",
+          "id": 97,
+          "title": "23:001:04.01 Isaiah 1:17-22 Wash Us White As Snow",
+          "suno_clip_id": "b27228c6-86a9-464f-96c6-00499b844f2f",
+          "youtube_video_id": "hapdGs5LNKs"
+        }
+      ],
+      "yt_enriched": [
         {
           "code": "HWIRL",
           "id": 132,
@@ -7032,48 +7351,11 @@
           "youtube_video_id": "A6j3-Il4GeQ"
         },
         {
-          "code": "HWIR",
-          "id": 105,
-          "title": "01:001:05.01 Genesis 1:27-31 Praise and Adoration to the Lord",
-          "suno_clip_id": "68dacb26-d193-4ab4-8ef2-cb10b1eb9000",
-          "youtube_video_id": "xsX_caLUQTQ"
-        }
-      ],
-      "yt_enriched": [
-        {
-          "code": "SFHWK",
-          "id": 90,
-          "title": "19:003:01.01 Psalms 3:1-8 God Lifts My Head",
-          "suno_clip_id": "1b02c138-beb4-4211-a55f-546d22a14d4b",
-          "youtube_video_id": "AhvZNugIEvE"
-        },
-        {
-          "code": "SFHW",
-          "id": 89,
-          "title": "19:003:01.01 Psalms 3:1-8 Shield Around My Soul",
-          "suno_clip_id": "91404c84-d969-49b8-b087-5857b531ba17",
-          "youtube_video_id": "Q7YktZwNPS0"
-        },
-        {
           "code": "HWIRK",
-          "id": 88,
-          "title": "19:003:01.01 Psalms 3:1-8 Let's Praise God Together",
-          "suno_clip_id": "4676fbb3-f7bd-4838-b5b0-c922d65198fa",
-          "youtube_video_id": "hIgNnTdO2iY"
-        },
-        {
-          "code": "HWIR",
-          "id": 87,
-          "title": "19:003:01.01 Psalms 3:1-8 Praise and Adoration to the Lord",
-          "suno_clip_id": "48f93a2e-7cdb-4cdb-927d-615f652d2603",
-          "youtube_video_id": "RV4rm-iGN7U"
-        },
-        {
-          "code": "HWIR",
-          "id": 82,
-          "title": "HWIR: 01:001:04.02 Genesis 1:22-26 Praise and Adoration to the Lord",
-          "suno_clip_id": "30532902-be5c-4866-8f3b-bde422aab96e",
-          "youtube_video_id": "oA-6KD5uF9g"
+          "id": 96,
+          "title": "23:001:04.01 Isaiah 1:17-22 Bible Story: Isaiah 1:17-22",
+          "suno_clip_id": "90deb929-fa98-4b0a-a8ce-a883c7f92551",
+          "youtube_video_id": "c95PXXwZwWA"
         }
       ]
     },
@@ -7108,9 +7390,9 @@
           "youtube_video_id": null
         },
         {
-          "code": "HWIRW",
-          "id": 59,
-          "title": "Battle #0005 (19:002:01)",
+          "code": "SFHWK",
+          "id": 72,
+          "title": "Battle #0005 (23:001:01)",
           "suno_clip_id": null,
           "youtube_video_id": null
         }
@@ -7172,9 +7454,9 @@
         "OT3": 3,
         "NT4": 3,
         "done_segments": 14,
-        "pace_per_day": 0.41,
+        "pace_per_day": 0.4,
         "start_date": "2026-11-28",
-        "est_finish": "2062-08-26"
+        "est_finish": "2063-09-14"
       },
       {
         "code": "HWIRK",
@@ -7183,9 +7465,9 @@
         "OT3": 3,
         "NT4": 3,
         "done_segments": 14,
-        "pace_per_day": 0.41,
+        "pace_per_day": 0.4,
         "start_date": "2026-11-28",
-        "est_finish": "2062-08-26"
+        "est_finish": "2063-09-14"
       },
       {
         "code": "SFHW",
@@ -7194,9 +7476,9 @@
         "OT3": 3,
         "NT4": 3,
         "done_segments": 14,
-        "pace_per_day": 0.41,
+        "pace_per_day": 0.4,
         "start_date": "2026-11-28",
-        "est_finish": "2062-08-26"
+        "est_finish": "2063-09-14"
       },
       {
         "code": "SFHWK",
@@ -7205,9 +7487,9 @@
         "OT3": 3,
         "NT4": 3,
         "done_segments": 13,
-        "pace_per_day": 0.38,
+        "pace_per_day": 0.37,
         "start_date": "2026-11-28",
-        "est_finish": "2065-05-26"
+        "est_finish": "2066-07-14"
       },
       {
         "code": "HWIRW",
@@ -7216,42 +7498,42 @@
         "OT3": 0,
         "NT4": 1,
         "done_segments": 5,
-        "pace_per_day": 0.5,
+        "pace_per_day": 0.45,
         "start_date": "2026-12-22",
-        "est_finish": "2056-05-29"
+        "est_finish": "2059-05-09"
       },
       {
         "code": "SFHWW",
         "OT1": 2,
         "OT2": 2,
-        "OT3": 1,
+        "OT3": 2,
         "NT4": 1,
-        "done_segments": 6,
-        "pace_per_day": 0.6,
+        "done_segments": 7,
+        "pace_per_day": 0.64,
         "start_date": "2026-12-22",
-        "est_finish": "2051-07-03"
+        "est_finish": "2050-02-06"
       },
       {
         "code": "HWIRL",
         "OT1": 3,
-        "OT2": 2,
-        "OT3": 3,
+        "OT2": 3,
+        "OT3": 4,
         "NT4": 2,
-        "done_segments": 10,
-        "pace_per_day": 1.0,
+        "done_segments": 12,
+        "pace_per_day": 1.09,
         "start_date": "2026-12-22",
-        "est_finish": "2041-09-09"
+        "est_finish": "2040-06-18"
       },
       {
         "code": "SFHWL",
         "OT1": 2,
         "OT2": 2,
-        "OT3": 1,
+        "OT3": 2,
         "NT4": 1,
-        "done_segments": 6,
-        "pace_per_day": 0.6,
+        "done_segments": 7,
+        "pace_per_day": 0.64,
         "start_date": "2026-12-22",
-        "est_finish": "2051-07-03"
+        "est_finish": "2050-02-06"
       }
     ]
   }
