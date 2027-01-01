@@ -65,6 +65,7 @@
     details.sec > summary::-webkit-details-marker { display:none; }
     details.sec > summary::before { content:"▾"; color:var(--muted); font-size:0.9rem; transition:transform 0.15s; }
     details.sec:not([open]) > summary::before { transform:rotate(-90deg); }
+    .chart-tip { position:fixed; z-index:50; pointer-events:none; display:none; background:#0f1623; border:1px solid #334155; border-radius:8px; padding:8px 10px; font-size:0.78rem; color:var(--text); box-shadow:0 8px 24px rgba(0,0,0,0.65); }
   </style>
 </head>
 <body>
@@ -395,6 +396,13 @@
       }
       if (d.history && document.getElementById('history-chart')) {
         const hist = d.history;
+        let chartTip = document.getElementById('chart-tip');
+        if (!chartTip) {
+          chartTip = document.createElement('div');
+          chartTip.id = 'chart-tip';
+          chartTip.className = 'chart-tip';
+          document.body.appendChild(chartTip);
+        }
         const renderLineSvg = (elId, series, getVal) => {
           const el = document.getElementById(elId);
           if (!el) return;
@@ -409,8 +417,14 @@
           const yAt = v => padT + (1 - (v / maxV)) * (H - padT - padB);
           const paths = series.map(s => {
             const pts = hist.map((h, i) => `${xAt(i).toFixed(1)},${yAt(getVal(h, s) || 0).toFixed(1)}`).join(' ');
-            const dots = hist.map((h, i) => `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(getVal(h, s) || 0).toFixed(1)}" r="3" fill="${s.color}"><title>${h.ts}: ${s.label} = ${getVal(h, s) || 0}</title></circle>`).join('');
+            const dots = hist.map((h, i) => `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(getVal(h, s) || 0).toFixed(1)}" r="3.5" fill="${s.color}"/>`).join('');
             return `<polyline fill="none" stroke="${s.color}" stroke-width="2" points="${pts}"/>${dots}`;
+          }).join('');
+          const colW = (W - padL - padR) / Math.max(1, hist.length - 1);
+          const hitZones = hist.map((h, i) => {
+            const hx = Math.max(padL, xAt(i) - colW / 2);
+            const hw = (i === 0 || i === hist.length - 1) ? colW / 2 : colW;
+            return `<rect x="${hx.toFixed(1)}" y="${padT}" width="${hw.toFixed(1)}" height="${H - padT - padB}" fill="transparent" data-idx="${i}" style="cursor:crosshair"/>`;
           }).join('');
           const legend = series.map(s => `<span><i class="dot" style="background:${s.color}"></i>${s.label}</span>`).join('');
           el.innerHTML =
@@ -422,7 +436,19 @@
             `<text x="${padL-6}" y="${H-padB}" text-anchor="end" fill="#8b949e" font-size="11">0</text>` +
             `<text x="${padL}" y="${H-8}" fill="#8b949e" font-size="10">${hist[0].ts.slice(5,16)}</text>` +
             `<text x="${W-padR}" y="${H-8}" text-anchor="end" fill="#8b949e" font-size="10">${hist[hist.length-1].ts.slice(5,16)}</text>` +
-            paths + `</svg>`;
+            paths + hitZones + `</svg>`;
+          el.querySelectorAll('rect[data-idx]').forEach(rect => {
+            rect.addEventListener('mousemove', e => {
+              const h = hist[Number(rect.dataset.idx)];
+              if (!h) return;
+              const rows = series.map(s => `<div style="display:flex;justify-content:space-between;gap:12px"><span><i class="dot" style="background:${s.color};margin-right:5px"></i>${s.label}</span><b>${getVal(h, s) || 0}</b></div>`).join('');
+              chartTip.innerHTML = `<div style="color:var(--muted);margin-bottom:4px;font-size:0.72rem">${h.ts}</div>${rows}`;
+              chartTip.style.display = 'block';
+              chartTip.style.left = Math.min(window.innerWidth - 220, e.clientX + 12) + 'px';
+              chartTip.style.top = Math.max(8, e.clientY - 20) + 'px';
+            });
+            rect.addEventListener('mouseleave', () => { chartTip.style.display = 'none'; });
+          });
         };
         renderLineSvg('history-chart', [
           {key: 'all_views', label: 'ALL Views', color: '#e6edf3'},
