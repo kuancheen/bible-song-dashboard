@@ -66,6 +66,13 @@
     details.sec > summary::before { content:"▾"; color:var(--muted); font-size:0.9rem; transition:transform 0.15s; }
     details.sec:not([open]) > summary::before { transform:rotate(-90deg); }
     .chart-tip { position:fixed; z-index:50; pointer-events:none; display:none; background:#0f1623; border:1px solid #334155; border-radius:8px; padding:8px 10px; font-size:0.78rem; color:var(--text); box-shadow:0 8px 24px rgba(0,0,0,0.65); }
+    .ch-filter { position:relative; margin-left:auto; }
+    .ch-filter-btn { background:#1f2a3d; color:var(--text); border:1px solid #334155; border-radius:6px; padding:4px 10px; font-size:0.8rem; font-weight:600; cursor:pointer; }
+    .ch-filter-menu { display:none; position:absolute; right:0; top:calc(100% + 4px); z-index:30; min-width:210px; background:#0f1623; border:1px solid #334155; border-radius:8px; padding:8px; box-shadow:0 12px 32px rgba(0,0,0,0.7); font-weight:400; }
+    .ch-filter.open .ch-filter-menu { display:block; }
+    .ch-filter-acts { display:flex; gap:6px; margin-bottom:6px; padding-bottom:6px; border-bottom:1px solid #243044; }
+    .ch-filter-acts button { flex:1; background:#1f2a3d; color:var(--text); border:1px solid #334155; border-radius:4px; padding:3px 6px; font-size:0.75rem; cursor:pointer; }
+    .ch-filter-item { display:flex; align-items:center; gap:8px; padding:4px 2px; cursor:pointer; font-size:0.8rem; }
   </style>
 </head>
 <body>
@@ -85,7 +92,7 @@
       <thead><tr><th data-sort="str">Channel</th><th data-sort="num">Subscribers</th><th data-sort="num">Published</th><th data-sort="num">Enriched</th><th data-sort="num">Phase 1</th><th data-sort="num">Phase 2</th><th data-sort="num">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr></thead>
       <tbody id="channel-summary"></tbody>
     </table>
-    <details class="sec" open><summary>🎵 Long-Form Videos</summary>
+    <details class="sec" open><summary><span>🎵 Long-Form Videos</span><span class="ch-filter" data-target="rows"></span></summary>
     <table>
       <thead>
         <tr><th>Channel</th><th data-sort="num">ID</th><th>Title</th><th>Video</th><th>Order</th><th>Cover</th><th data-sort="str">Pub</th><th data-sort="num" aria-sort="descending">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr>
@@ -93,14 +100,14 @@
       <tbody id="rows"></tbody>
     </table>
     </details>
-  <details class="sec" open><summary>📱 YouTube Shorts</summary>
+  <details class="sec" open><summary><span>📱 YouTube Shorts</span><span class="ch-filter" data-target="shorts-rows"></span></summary>
   <table>
     <thead><tr><th>Channel</th><th data-sort="num">ID</th><th>Title</th><th>Dur</th><th>Short</th><th>Order</th><th>Cover</th><th data-sort="str">Pub</th><th data-sort="num" aria-sort="descending">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr></thead>
     <tbody id="shorts-rows"></tbody>
   </table>
   </details>
 
-  <details class="sec" open><summary>⚔️ Battle Shorts</summary>
+  <details class="sec" open><summary><span>⚔️ Battle Shorts</span><span class="ch-filter" data-target="battle-rows"></span></summary>
   <table>
     <thead><tr><th>Channel</th><th data-sort="num">Battle #</th><th>Segment</th><th>Status</th><th>Short</th><th>Order</th><th>Cover</th><th data-sort="str">Pub</th><th data-sort="num" aria-sort="descending">Views</th><th data-sort="num">Likes</th><th data-sort="num">Comments</th></tr></thead>
     <tbody id="battle-rows"></tbody>
@@ -288,7 +295,7 @@
         }).join('');
       }
       document.getElementById('rows').innerHTML = d.videos.map(v => `
-        <tr>
+        <tr data-ch="${String(v.channel || '').toUpperCase()}">
           <td>${chPill(v.channel)}</td>
           <td>#${v.id ?? '-'}</td>
           <td>${v.title}</td>
@@ -304,7 +311,7 @@
       const battleEl = document.getElementById('battle-rows');
       if (battleEl && d.battle_shorts) {
         battleEl.innerHTML = d.battle_shorts.map(b => `
-          <tr>
+          <tr data-ch="${String(b.channel || '').toUpperCase()}">
             <td>${chPill(b.channel)}</td>
             <td>#${String(b.battle_number).padStart(4, '0')}</td>
             <td>${b.segment_id}</td>
@@ -322,7 +329,7 @@
       const shortsEl = document.getElementById('shorts-rows');
       if (shortsEl && d.shorts) {
         shortsEl.innerHTML = d.shorts.map(s => `
-          <tr>
+          <tr data-ch="${String(s.channel || '').toUpperCase()}">
             <td>${chPill(s.channel)}</td>
             <td>#${s.id ?? '-'}</td>
             <td>${s.title}</td>
@@ -337,6 +344,47 @@
           </tr>
         `).join('');
       }
+      document.querySelectorAll('.ch-filter[data-target]').forEach(wrap => {
+        const tbodyId = wrap.dataset.target;
+        const allChs = Object.keys(chEmoji);
+        wrap.innerHTML = `
+          <button type="button" class="ch-filter-btn">Channels (All) ▾</button>
+          <div class="ch-filter-menu">
+            <div class="ch-filter-acts">
+              <button type="button" data-act="all">All</button>
+              <button type="button" data-act="none">None</button>
+            </div>
+            ${allChs.map(c => `<label class="ch-filter-item"><input type="checkbox" value="${c}" checked />${chPill(c)}</label>`).join('')}
+          </div>
+        `;
+        const btn = wrap.querySelector('.ch-filter-btn');
+        const cbs = Array.from(wrap.querySelectorAll('input[type="checkbox"]'));
+        const applyFilter = () => {
+          const sel = new Set(cbs.filter(cb => cb.checked).map(cb => cb.value));
+          btn.textContent = sel.size === allChs.length ? 'Channels (All) ▾' : `Channels (${sel.size}/${allChs.length}) ▾`;
+          const tbody = document.getElementById(tbodyId);
+          if (!tbody) return;
+          tbody.querySelectorAll('tr').forEach(tr => {
+            tr.style.display = sel.has(tr.dataset.ch) ? '' : 'none';
+          });
+        };
+        wrap.addEventListener('click', e => { e.stopPropagation(); });
+        btn.addEventListener('click', e => {
+          e.preventDefault();
+          document.querySelectorAll('.ch-filter.open').forEach(o => { if (o !== wrap) o.classList.remove('open'); });
+          wrap.classList.toggle('open');
+        });
+        cbs.forEach(cb => cb.addEventListener('change', applyFilter));
+        wrap.querySelectorAll('[data-act]').forEach(ab => ab.addEventListener('click', e => {
+          e.preventDefault();
+          const check = ab.dataset.act === 'all';
+          cbs.forEach(cb => { cb.checked = check; });
+          applyFilter();
+        }));
+      });
+      document.addEventListener('click', () => {
+        document.querySelectorAll('.ch-filter.open').forEach(o => o.classList.remove('open'));
+      });
       if (d.suno_staging && document.getElementById('suno-staging')) {
         const fmtPl = p => p ? `<b>${p.songs}</b> <span style="font-size:0.8rem;color:#94a3b8">(${p.duration_fmt})</span>` : '—';
         document.getElementById('suno-staging').innerHTML = d.suno_staging.map(x => `
