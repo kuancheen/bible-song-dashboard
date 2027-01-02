@@ -651,8 +651,8 @@
             const av = (a.children[idx]?.textContent || '').trim();
             const bv = (b.children[idx]?.textContent || '').trim();
             if (isNum) {
-              const an = parseFloat(av.replace(/[^0-9.-]/g, '')) || 0;
-              const bn = parseFloat(bv.replace(/[^0-9.-]/g, '')) || 0;
+              const an = parseFloat(av.replace(/,/g, '')) || 0;
+              const bn = parseFloat(bv.replace(/,/g, '')) || 0;
               return dir === 'ascending' ? an - bn : bn - an;
             }
             return dir === 'ascending' ? av.localeCompare(bv) : bv.localeCompare(av);
