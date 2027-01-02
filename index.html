@@ -154,15 +154,7 @@
       <details class="sec" open><summary>💬 Likes, Comments &amp; Subscribers Over Time</summary>
       <div class="card" id="engagement-chart" style="margin-bottom:12px"></div>
       </details>
-      <details class="sec" open><summary>📊 Per-Channel Trends Over Time</summary>
-      <div style="display:flex;justify-content:flex-end;margin-bottom:8px">
-        <select id="ch-trend-metric" style="background:var(--card);color:var(--text);border:1px solid #334155;border-radius:6px;padding:4px 10px;font-size:0.85rem">
-          <option value="views">Views</option>
-          <option value="likes">Likes</option>
-          <option value="comments">Comments</option>
-          <option value="subs">Subscribers</option>
-        </select>
-      </div>
+      <details class="sec" open><summary><span>📊 Per-Channel Trends Over Time</span><span class="ch-filter" id="ch-metric-wrap"></span></summary>
       <div class="card" id="channel-history-chart" style="margin-bottom:12px"></div>
       </details>
       <details class="sec" open><summary>🥧 Active Production Status by Channel (Long-Form + Shorts + Battle Shorts)</summary>
@@ -489,7 +481,8 @@
             rect.addEventListener('mousemove', e => {
               const h = hist[Number(rect.dataset.idx)];
               if (!h) return;
-              const rows = series.map(s => `<div style="display:flex;justify-content:space-between;gap:12px"><span><i class="dot" style="background:${s.color};margin-right:5px"></i>${s.label}</span><b>${getVal(h, s) || 0}</b></div>`).join('');
+              const sorted = [...series].sort((a, b) => (getVal(h, b) || 0) - (getVal(h, a) || 0));
+              const rows = sorted.map(s => `<div style="display:flex;justify-content:space-between;gap:12px"><span><i class="dot" style="background:${s.color};margin-right:5px"></i>${s.label}</span><b>${getVal(h, s) || 0}</b></div>`).join('');
               chartTip.innerHTML = `<div style="color:var(--muted);margin-bottom:4px;font-size:0.72rem">${h.ts}</div>${rows}`;
               chartTip.style.display = 'block';
               chartTip.style.left = Math.min(window.innerWidth - 220, e.clientX + 12) + 'px';
@@ -519,13 +512,41 @@
           {key: 'HWIRL', label: 'HWIRL', color: '#a3714d'},
           {key: 'SFHWL', label: 'SFHWL', color: '#e6edf3'},
         ];
-        const selEl = document.getElementById('ch-trend-metric');
+        const metricWrap = document.getElementById('ch-metric-wrap');
+        let activeMetric = 'views';
+        const metricOpts = [['views','Views'],['likes','Likes'],['comments','Comments'],['subs','Subscribers']];
         const drawChChart = () => {
-          const m = selEl ? selEl.value : 'views';
-          renderLineSvg('channel-history-chart', chSeries, (h, s) => ((h.channels || {})[s.key] || {})[m] || 0);
+          renderLineSvg('channel-history-chart', chSeries, (h, s) => ((h.channels || {})[s.key] || {})[activeMetric] || 0);
         };
+        if (metricWrap) {
+          metricWrap.innerHTML = `
+            <button type="button" class="ch-filter-btn">Views ▾</button>
+            <div class="ch-filter-menu" style="min-width:150px">
+              ${metricOpts.map(([val, lbl]) => `<button type="button" data-val="${val}" style="display:block;width:100%;text-align:left;background:none;border:none;color:var(--text);padding:5px 8px;border-radius:4px;cursor:pointer;font-size:0.82rem">${val === activeMetric ? '✓ ' : '  '}${lbl}</button>`).join('')}
+            </div>
+          `;
+          const mBtn = metricWrap.querySelector('.ch-filter-btn');
+          const mBtns = Array.from(metricWrap.querySelectorAll('[data-val]'));
+          metricWrap.addEventListener('click', e => { e.stopPropagation(); });
+          mBtn.addEventListener('click', e => {
+            e.preventDefault();
+            document.querySelectorAll('.ch-filter.open').forEach(o => { if (o !== metricWrap) o.classList.remove('open'); });
+            metricWrap.classList.toggle('open');
+          });
+          mBtns.forEach(b => b.addEventListener('click', e => {
+            e.preventDefault();
+            activeMetric = b.dataset.val;
+            const lbl = metricOpts.find(x => x[0] === activeMetric)[1];
+            mBtn.textContent = `${lbl} ▾`;
+            mBtns.forEach(x => {
+              const xl = metricOpts.find(o => o[0] === x.dataset.val)[1];
+              x.textContent = `${x.dataset.val === activeMetric ? '✓ ' : '  '}${xl}`;
+            });
+            metricWrap.classList.remove('open');
+            drawChChart();
+          }));
+        }
         drawChChart();
-        if (selEl) selEl.onchange = drawChChart;
       }
       if (d.db_status && document.getElementById('channel-pies')) {
         const lfMap = Object.fromEntries((d.db_status.long_form || []).map(r => [r.code, r]));
